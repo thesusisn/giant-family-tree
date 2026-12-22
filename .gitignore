@@ -1,0 +1,7 @@
+# Private: raw Ancestry export, full tree with living people, caches
+private/
+work/
+*.ged
+.env
+__pycache__/
+node_modules/
