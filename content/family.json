@@ -33,9 +33,10 @@
    "fc": [
     "Birth year: he was 25 in September 1872 and 27 in April 1875, so he was born about 1847 or 1848.",
     "Death: the state archives give 3 September 1887. His will or estate was granted probate on 16 February 1888.",
-    "Ship: not found. No Dominick Sullivan is in the assisted immigrant indexes for New South Wales or Queensland before his 1872 wedding, in Victoria’s index of arrivals and departures, or in the transcribed Sydney ship lists for 1862 to 1872. Many ship lists give only an initial or a surname.",
+    "Ship: not found. No Dominick Sullivan is in the assisted immigrant indexes for New South Wales or Queensland before his 1872 wedding, in Victoria’s index of arrivals and departures, or by full name in any transcribed Sydney ship list up to his wedding. Many of those lists give only an initial or a surname, so he may be on one without his first name. South Australia’s passenger database is offline, and Tasmania’s and New Zealand’s could not be searched.",
     "New Zealand: possible, not shown. A D. O’Sullivan came from Auckland to Sydney in third class on the Nevada, on a list dated 15 December 1871, four months after the New South Wales Artillery was formed. The list gives no first name, age or birthplace. The Nevada also carried mail and passengers from Honolulu, so he may have boarded there instead.",
-    "Army: the artillery’s roll from 1871 is at the Australian War Memorial in Canberra (AWM1, item 9/1). It has not been checked for him. He is not expected in the service book that is online, which starts in 1874.",
+    "Army: he could have been in either new force, the artillery or the infantry. Neither roll has been found online with his name. The artillery’s roll from 1871 is at the Australian War Memorial in Canberra (AWM1, item 9/1). The Memorial’s online service book starts with a man who joined in April 1874 and jumps to one who joined in December 1876. Dominick is not among the men in it who joined before 1885.",
+    "Best next step: registers of marriages, births and baptisms for the New South Wales forces were microfilmed (AWM1, items 1/1 to 1/6). FamilySearch lists images of military registers for 1850 to 1942, probably the same film. They may give his unit. They have not been checked, because they need a free FamilySearch account.",
     "Baptism: not found yet. The best place to look is the Catholic registers of Mellifont, the parish of Tullyallen near Drogheda. They run from December 1821 to October 1848 and from January 1849 to 1881, so they cover every likely year."
    ],
    "d": [
@@ -168,7 +169,7 @@
   "37": [
    [
     "Dominick Sullivan was born in County Louth, Ireland, in the late 1840s, the son of a farmer, Bernard Sullivan, and Mary Creegan.",
-    "By 1872 he was a soldier in Sydney. He married Margaret McNeil, a servant from County Cavan, at St Patrick’s, Church Hill, on 5 September 1872. Both had been single. In 1875 he was working as a labourer. His regiment is not known. The last British infantry had left Sydney in 1870 and New South Wales raised its own full-time artillery in August 1871, so he was very likely in that new force. The army rolls would settle it.",
+    "By 1872 he was a soldier in Sydney. He married Margaret McNeil, a servant from County Cavan, at St Patrick’s, Church Hill, on 5 September 1872. Both had been single. In 1875 he was working as a labourer. His regiment is not known. The last British infantry had left Sydney in 1870 and New South Wales raised its own full-time force in August 1871: a battery of artillery and two companies of infantry. He was very likely in one of them. The infantry were disbanded on 31 December 1872, which would fit his being a labourer by 1875. The army rolls would settle it.",
     "He died in Sydney on 3 September 1887."
    ],
    [
@@ -196,6 +197,10 @@
      "Australian War Memorial, series AWM1",
      "https://www.awm.gov.au/collection/C247186"
     ],
+    ["Army Museum of New South Wales: Henry Green, first man of the 1871 artillery", "https://www.armymuseumnsw.com.au/Henry_Green.php"],
+    ["Army Museum of New South Wales: Alfred Heathcote, captain in the 1871 infantry", "https://www.armymuseumnsw.com.au/Alfred_Heathcote.php"],
+    ["Service book of the New South Wales Artillery, 1874 to 1903 (AWM1, 9/4)", "https://www.awm.gov.au/collection/C2613676"],
+    ["Military marriage, birth and baptism registers on microfilm (AWM1, 1/1 to 1/6)", "https://www.awm.gov.au/collection/LIB148250"],
     [
      "Captain Blethen and the steamship Nevada (Maritime Heritage Project)",
      "https://maritimeheritage.org/captains/blethenJH.html"
