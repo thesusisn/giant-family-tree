@@ -215,6 +215,16 @@
 "x": "Dominick Sullivan, a soldier from County Louth, married Margaret McNeil, a servant from County Cavan, at St Patrick’s, Church Hill, in Sydney on 5 September 1872. Both were children of farmers."
 },
 {
+"y": "1878",
+"t": "A wedding at St Andrew’s Cathedral",
+"p": [
+2315,
+2100,
+2101
+],
+"x": "On 10 July 1878 John Kerr, whose father Henry lived at Strawberry Hill, married Annetta Thomas of Forest Lodge. They were Beatrice Ford’s grandparents."
+},
+{
 "y": "1903",
 "t": "D. S. Ford, printer",
 "p": [
@@ -445,8 +455,8 @@
 }
 ],
 "stat": {
-"": 278,
-"c": 28,
+"": 275,
+"c": 31,
 "v": 273,
 "r": 155,
 "w": 5081,

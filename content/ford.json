@@ -182,9 +182,9 @@
    ],
    "fc": [
     "Death: a John Kerr, aged 52, died on 9 April 1908 at his home at 173 Miller Street, North Sydney, according to the Sydney Mail. The street name is hard to read. An Ancestry tree says 10 April. The age is close, so this is very likely him.",
-    "His birth and marriage dates come from the same Ancestry tree.",
-    "The Ancestry tree says they married in Sydney on 10 July 1878."
-   ]
+    "His birth date comes from the same Ancestry tree."
+   ],
+   "st": "c"
   },
   "2382": {
    "n": "Annetta Ellen Thomas",
@@ -208,8 +208,7 @@
    ],
    "fc": [
     "Her death notice in the Sydney Morning Herald names Alice, Mrs W. L. Ford, among her children.",
-    "Her birth and marriage dates come from an Ancestry family tree.",
-    "The Ancestry tree says they married in Sydney on 10 July 1878."
+    "Her birth date comes from an Ancestry family tree."
    ]
   }
  },
@@ -249,9 +248,11 @@
     ]
    ],
    "fc": [
-    "From an Ancestry family tree. No record found yet.",
+    "The 1878 marriage notice names him as John’s father and says he was of Strawberry Hill, Sydney. So he had left Ireland by then.",
+    "His birth date and place come from an Ancestry family tree. No record found yet.",
     "That tree gives his parents as Francis Kerr and Mary Lingham, who settled in Québec. They are left out here. A researcher of that family lists three children and could not say whether a Henry was theirs."
-   ]
+   ],
+   "st": "c"
   },
   {
    "n": "Jane Thompson",
@@ -269,7 +270,7 @@
     "Jane Tomson"
    ],
    "fc": [
-    "From an Ancestry family tree. No record found yet."
+    "From an Ancestry family tree. The 1878 marriage notice names only John’s father. No record found yet."
    ]
   },
   {
@@ -295,9 +296,11 @@
     "John Thomas"
    ],
    "fc": [
+    "The 1878 marriage notice names John Thomas of Forest Lodge, Sydney, as Annetta’s father.",
     "He changed his surname from Green to Thomas some time after he married. A descendant on RootsChat gives his marriage to Ellen Dunning as 14 September 1847 at Harborne.",
     "His birth and death dates come from an Ancestry family tree. That tree also dates his marriage to 1832 in Hobart, when he was 11, which cannot be right."
-   ]
+   ],
+   "st": "c"
   },
   {
    "n": "Ellen Dunning",
@@ -1298,7 +1301,7 @@
   "10": [
    [
     "Beatrice May Ford was born on 20 April 1913 in Australia, a daughter of William Lawrence Ford, a Sydney printer, and Alice Annetta Kerr.",
-    "Her father’s family ran the printing firm D. S. Ford, first in Hay Street and later in Reservoir Street, Surry Hills. Her mother’s parents were John Kerr, from County Antrim in Ireland, and Annetta Thomas, born in Sydney.",
+    "Her father’s family ran the printing firm D. S. Ford, first in Hay Street and later in Reservoir Street, Surry Hills. Her mother’s parents were John Kerr, from County Antrim in Ireland, and Annetta Thomas, born in Sydney. Through them her uncles and aunt were Henry, Arthur and Violet Kerr.",
     "She lost her grandmother Annetta in August 1939 and her father that November. She married Alban John Sullivan in Mosman in 1941.",
     "She died on 23 October 1999 at Seaforth, New South Wales, aged 86."
    ],
@@ -1345,7 +1348,7 @@
   ],
   "22": [
    [
-    "Alice Annetta Kerr was a daughter of John Kerr and Annetta Ellen Thomas. She lived in Balmain in 1905 and married William Lawrence Ford in 1906. By 1930 they lived in Mosman. She outlived him by 33 years and died on 9 April 1973."
+    "Alice Annetta Kerr was a daughter of John Kerr and Annetta Ellen Thomas. She had two brothers, Henry and Arthur, and a sister, Violet. She lived in Balmain in 1905 and married William Lawrence Ford in 1906. By 1930 they lived in Mosman. She outlived him by 33 years and died on 9 April 1973."
    ],
    [
     [
@@ -1360,10 +1363,18 @@
   ],
   "2382": [
    [
-    "Annetta Ellen Thomas was born in Sydney in September 1857. Her father had been born John Green in England and changed his name to Thomas. She married John Kerr, from County Antrim, in 1878.",
-    "John died in 1908. Annetta lived another 31 years and died at Mosman on 23 August 1939."
+    "Annetta Ellen Thomas was born in Sydney in September 1857, the eldest daughter of John Thomas. He had been born John Green in England and changed his name. She married John Kerr at St Andrew’s Cathedral, Sydney, on 10 July 1878, when her family lived at Forest Lodge.",
+    "John died in 1908. Annetta lived another 31 years and died at Mosman on 23 August 1939. Her death notice names her children Henry, Alice (Mrs W. L. Ford), Violet (Mrs H. Henry) and Arthur."
    ],
    [
+    [
+     "Marriage of John Kerr and Annetta Ellen Thomas, Australian Town and Country Journal, 27 July 1878",
+     "https://trove.nla.gov.au/newspaper/article/70593365"
+    ],
+    [
+     "Marriage of John Kerr and Annetta Ellen Thomas, Sydney Morning Herald, 2 August 1878",
+     "https://trove.nla.gov.au/newspaper/article/13417976"
+    ],
     [
      "Death notice of Annetta Ellen Kerr, Sydney Morning Herald, 24 August 1939",
      "https://trove.nla.gov.au/newspaper/article/17609617"
@@ -1446,6 +1457,26 @@
      "https://search.records.nsw.gov.au/primo-explore/search?vid=61SRA&lang=en_US&query=any,contains,Faulkner%20Sarah%20Wellington"
     ]
    ]
+  ],
+  "2381": [
+   [
+    "John Kerr was the third son of Henry Kerr of Strawberry Hill, Sydney. On 10 July 1878 he married Annetta Ellen Thomas at St Andrew’s Cathedral, Sydney. Dean Cowper performed the wedding.",
+    "They had at least four children: Henry, Alice, Violet and Arthur."
+   ],
+   [
+    [
+     "Marriage of John Kerr and Annetta Ellen Thomas, Australian Town and Country Journal, 27 July 1878",
+     "https://trove.nla.gov.au/newspaper/article/70593365"
+    ],
+    [
+     "Marriage of John Kerr and Annetta Ellen Thomas, Sydney Morning Herald, 2 August 1878",
+     "https://trove.nla.gov.au/newspaper/article/13417976"
+    ],
+    [
+     "Death notice of Annetta Ellen Kerr, Sydney Morning Herald, 24 August 1939",
+     "https://trove.nla.gov.au/newspaper/article/17609617"
+    ]
+   ]
   ]
  },
  "addbio": {
@@ -1475,12 +1506,16 @@
   "+3": [
    [
     "John Green was born in 1820 in England and married Ellen Dunning at Harborne in 1847. They sailed to Victoria, where Ellen had relatives at Williamstown, and he took the surname Thomas.",
-    "Their son James Augustus Thomas was born in Collingwood on 28 December 1851. The family later moved to Sydney, where Annetta was born in 1857. John died on 13 August 1887 on the North Shore."
+    "Their son James Augustus Thomas was born in Collingwood on 28 December 1851. The family later moved to Sydney, where Annetta was born in 1857. They lived at Forest Lodge in 1878. John died on 13 August 1887 on the North Shore."
    ],
    [
     [
      "Looking for the father of John Green (RootsChat)",
      "https://www.rootschat.com/forum/index.php?topic=225703.0"
+    ],
+    [
+     "Marriage of John Kerr and Annetta Ellen Thomas, Australian Town and Country Journal, 27 July 1878",
+     "https://trove.nla.gov.au/newspaper/article/70593365"
     ]
    ]
   ],
@@ -1492,6 +1527,17 @@
     [
      "Looking for the father of John Green (RootsChat)",
      "https://www.rootschat.com/forum/index.php?topic=225703.0"
+    ]
+   ]
+  ],
+  "+1": [
+   [
+    "Henry Kerr was living at Strawberry Hill, now the Strawberry Hills part of Surry Hills in Sydney, when his third son John married at St Andrew’s Cathedral in July 1878."
+   ],
+   [
+    [
+     "Marriage of John Kerr and Annetta Ellen Thomas, Australian Town and Country Journal, 27 July 1878",
+     "https://trove.nla.gov.au/newspaper/article/70593365"
     ]
    ]
   ]
@@ -1506,6 +1552,12 @@
   ],
   "2380": [
    "Checked again in December 2026: no record found yet gives her maiden name. William’s birth or marriage certificate should name her."
+  ],
+  "2381": [
+   "Two newspapers of 1878 confirm the wedding date of 10 July 1878 and the church."
+  ],
+  "2382": [
+   "The marriage notice calls her the eldest daughter of John Thomas of Forest Lodge, Sydney."
   ]
  },
  "stories": [
@@ -1574,6 +1626,16 @@
     29
    ],
    "x": "Martin Hamm, a preacher and brother of David Hamm, was killed with many of his neighbours on 1 December 1919, when Makhno’s men raided Schönau in Zagradovka during the Russian Civil War."
+  },
+  {
+   "y": "1878",
+   "t": "A wedding at St Andrew’s Cathedral",
+   "p": [
+    "+1",
+    2381,
+    2382
+   ],
+   "x": "On 10 July 1878 John Kerr, whose father Henry lived at Strawberry Hill, married Annetta Thomas of Forest Lodge. They were Beatrice Ford’s grandparents."
   }
  ]
 }
