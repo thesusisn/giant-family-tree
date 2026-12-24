@@ -24,6 +24,7 @@ FD=json.load(open('content/ford.json'));n0=len(P);fx=lambda c:n0+int(c) if isins
 for e in FD['add']:P.append(dict(dict(l=1,b=[],d=[],u=[],by=None,dy=None,sib=[],f=[],a=[],st='',fc=[]),**{**e,'c':fx(e['c'])}))
 for i,e in FD['edit'].items():P[int(i)].update(e)
 for i,n in FD['note'].items():P[int(i)]['fc']=P[int(i)]['fc']+n
+for i,n in X.get('late',{}).items():P[int(i)]['fc']=P[int(i)].get('fc',[])+n  # family notes for people whose notes ford.json replaces
 L.update({k:v for k,v in FD['places'].items() if k not in L})
 X.setdefault('bios',{}).update({**FD['bios'],**{str(fx(i)):b for i,b in FD['addbio'].items()}})
 # mom's Lausier and Dionne side, and corrections to her grandparents
