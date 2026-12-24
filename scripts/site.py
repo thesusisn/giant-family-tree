@@ -6,13 +6,29 @@ d=json.load(open('work/data3.json'));P=d['p']
 if pub:
     from publish import redact;redact(d)
 L=json.load(open('work/loc.json'));T=json.load(open('work/text.json'));S=json.load(open('work/sel.json'))
+for f,o in(('work/newtext.json',T),('work/newloc.json',L)):
+    if os.path.exists(f):o.update(json.load(open(f)))
 # facts from family papers: edits by person index, new people, texts, scans, stories, chapters. The public build reads only content/family.json
 F='content/family.json' if pub else 'private/family.json';X=json.load(open(F)) if os.path.exists(F) else {}
 for i,e in X.get('edit',{}).items():P[int(i)].update(e)
 for e in X.get('add',[]):P.append(dict(dict(b=[],d=[],u=[],by=None,dy=None,sib=[],f=[],a=[],st='c',fc=[]),**e))
+for i,n in X.get('note',{}).items():P[int(i)]['fc']=P[int(i)]['fc']+n
 L.update(X.get('places',{}))
-if X:d['s']=dict(collections.Counter(p['st'] for p in P[1:]))
 u=lambda s:(s or '').replace(' ','_')
+# people found in the second check (work/ext.py); a child is an index or a WikiTree name, so it is looked up once everyone is in
+al=[]
+for f in['work/more.json']+([] if pub else ['private/more.json']):
+    if os.path.exists(f):m=json.load(open(f));P+=m['add'];al+=m['also']
+key={}
+for i,p in enumerate(P):
+    if p.get('wt') and p['st']!='x':key.setdefault(u(p['wt']),i)
+at=lambda c:key[u(c)] if isinstance(c,str) else c
+for p in P:p['c']=at(p['c'])
+for k,c in al:
+    p=P[at(k)];c=at(c)
+    if c!=p['c'] and c not in p.setdefault('also',[]):p['also'].append(c)
+for i,p in enumerate(P):assert i==0 or P[p['c']]['g']==p['g']-1,(i,p['n'],p['g'],P[p['c']]['g'])
+d['s']=dict(collections.Counter(p['st'] for p in P[1:]))
 by={}
 for i,p in enumerate(P):
     if p.get('wt') and p['st'] in('v','w'):by.setdefault(u(p['wt']),i)

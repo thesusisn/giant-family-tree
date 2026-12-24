@@ -94,7 +94,7 @@ const tip = (html, e) => { const t = $('tip'); t.hidden = !html; if (html) { t.i
 const R0 = 62, W = 62, SPAN = 3.75, A0 = -Math.PI / 2 - SPAN / 2
 let cells = [], rings = [], cellOf = [], fan, depth = 99, tone = 'family', hot = -1, trail = new Set(), maxG = 0
 const layout = () => {
-  const size = P.map(() => 1); for (let i = P.length - 1; i > 0; i--) if (P[i].c >= 0) size[P[i].c] += size[i]
+  const size = P.map(() => 1); P.map((p, i) => i).sort((x, y) => P[y].g - P[x].g).forEach(i => { if (P[i].c >= 0) size[P[i].c] += size[i] })
   const wt = size.map(s => s ** .74), todo = [[0, A0, A0 + SPAN]]
   while (todo.length) {
     const [i, a, b] = todo.pop(), c = {i, g: P[i].g, a, b}

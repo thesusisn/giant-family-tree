@@ -1,6 +1,6 @@
 # giant-family-tree
 
-An interactive family tree app with 2,375 direct ancestors: a fan chart, records, a timeline, a map and a written history. Serve the folder with any web server, such as `python3 -m http.server`, and open it.
+An interactive family tree app with 2,548 direct ancestors: a fan chart, records, a timeline, a map and a written history. Serve the folder with any web server, such as `python3 -m http.server`, and open it.
 
 Living relatives are hidden. The raw Ancestry export, the full tree, the record scans and the biographies are not in this repository. Records and people link to WikiTree instead.
 
@@ -34,6 +34,7 @@ python3 scripts/ext.py && python3 scripts/ext2.py      # further ancestors
 python3 scripts/r2.py && python3 scripts/r3.py         # second matching round
 python3 scripts/merge.py                               # add them to the tree
 python3 scripts/photos.py && python3 scripts/sel.py && python3 scripts/dl2.py   # record scans
+python3 scripts/check2.py                               # second fact check: corrections from records
 python3 scripts/geo.py && python3 scripts/clean.py      # map points, biographies
 python3 scripts/mapdata.py <geojson dir> data/map.json    # Natural Earth outlines
 python3 scripts/site.py <scan dir>                     # full private version, in private/site

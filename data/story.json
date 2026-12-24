@@ -166,7 +166,7 @@
 "t": "How you got here",
 "b": [
 "You come from four families that had nothing to do with each other for most of their history. The Hamms were Mennonites in what is now Ukraine. The Sullivans were in Sydney. The Depreys and Lausiers were French-speaking farmers on the river between Maine and New Brunswick.",
-"This tree holds 2,379 of your direct ancestors. The oldest dates reach back to about 1500. The story below follows the people whose lives left the most behind."
+"This tree holds 2,548 of your direct ancestors. The oldest dates reach back to about 1500. The story below follows the people whose lives left the most behind."
 ]
 },
 {
@@ -213,7 +213,7 @@
 "k": "Sydney · 1806",
 "t": "A girl transported for theft",
 "b": [
-"[Mary Geer|160] was 14 when an English court sentenced her to hang for housebreaking. The sentence was changed to transportation, and she reached Sydney in 1806. She married William Davis, who had come as a convict in 1800. Their son James was born at Parramatta in 1809.",
+"[Mary Geer|160] was 14 when an English court sentenced her to hang for housebreaking. The sentence was changed to transportation, and she reached Sydney in 1806. [William Davis|159] had come as a convict in 1800, sentenced at Hereford for breaking into a shop at Ross. Their son [James|103] was born at Parramatta in 1809, and they married there in 1815.",
 "The Lees, Young and Sullivan families joined that line in Sydney later on. English branches behind them reach into Sussex and Cambridgeshire. The link to the baronets of Albyns does not hold up, so it is marked doubtful in the tree."
 ]
 },
@@ -328,11 +328,11 @@
 "n": 6
 },
 "stat": {
-"": 329,
-"v": 268,
+"": 211,
+"v": 275,
 "c": 6,
-"x": 89,
-"w": 1687
+"x": 200,
+"w": 1856
 },
 "bad": [
 334,
@@ -347,7 +347,32 @@
 528,
 205,
 566,
-306
+306,
+350,
+351,
+352,
+355,
+356,
+264,
+265,
+513,
+514,
+653,
+654,
+87,
+98,
+216,
+217,
+235,
+236,
+344,
+345,
+346,
+347,
+340,
+341,
+580,
+581
 ],
 "img": false
 }
