@@ -36,7 +36,7 @@
     "Ship: not found. No Dominick Sullivan is in the assisted immigrant indexes for New South Wales or Queensland before his 1872 wedding, in Victoria’s index of arrivals and departures, or in the transcribed Sydney ship lists for 1862 to 1872. Many ship lists give only an initial or a surname.",
     "New Zealand: possible, not shown. A D. O’Sullivan came from Auckland to Sydney in third class on the Nevada, on a list dated 15 December 1871, four months after the New South Wales Artillery was formed. The list gives no first name, age or birthplace. The Nevada also carried mail and passengers from Honolulu, so he may have boarded there instead.",
     "Army: the artillery’s roll from 1871 is at the Australian War Memorial in Canberra (AWM1, item 9/1). It has not been checked for him. He is not expected in the service book that is online, which starts in 1874.",
-    "No baptism has been found in Louth yet."
+    "Baptism: not found yet. The best place to look is the Catholic registers of Mellifont, the parish of Tullyallen near Drogheda. They run from December 1821 to October 1848 and from January 1849 to 1881, so they cover every likely year."
    ],
    "d": [
     [
@@ -83,7 +83,8 @@
    "l": 1,
    "fc": [
     "Known only from the marriage certificate.",
-    "Lead, not proof: the 1850s land valuation lists no Bernard Sullivan in Louth, but two entries for a Bryan Sullivan, at Mellifont and at Killineer, both near Drogheda. Bryan and Bernard were often used for the same man. Both may be one person."
+    "Lead, not proof: the 1850s land valuation lists no Bernard Sullivan in Louth, but two entries for a Bryan Sullivan, at Mellifont and at Killineer, both near Drogheda. Bryan and Bernard were often used for the same man. Both may be one person. Most of Louth’s Sullivan entries are in the parish of Tullyallen, which includes Mellifont.",
+    "Sullivans were still farming at Begrath, which the valuation puts in the same parish, in the 1901 and 1911 censuses. No link to them is shown."
    ]
   },
   {
@@ -97,7 +98,8 @@
    ],
    "fc": [
     "Known only from the marriage certificate.",
-    "Lead, not proof: the land valuation has four Cregan households in Louth, two of them in Carlingford parish. None is near the Bryan Sullivans."
+    "Lead, not proof: the land valuation has four Cregan households in Louth, two of them in Carlingford parish. None is near the Bryan Sullivans.",
+    "The spelling Creegan turns up in Dundalk, where a family of that name appears in the 1901 and 1911 censuses. No link to them is shown."
    ]
   },
   {
@@ -205,6 +207,10 @@
     [
      "Victoria’s unassisted passenger lists",
      "https://prov.vic.gov.au/explore-collection/explore-topic/passenger-records-and-immigration/unassisted-passenger-lists"
+    ],
+    [
+     "Mellifont Catholic registers (National Library of Ireland)",
+     "https://registers.nli.ie/parishes/0231"
     ]
    ]
   ],
@@ -246,6 +252,18 @@
     [
      "Griffith’s Valuation, Bryan Sullivan, County Louth",
      "https://griffiths.librariesireland.ie/search/name/results?surname=sullivan&firstname=bryan&county=LOUTH"
+    ],
+    [
+     "Mellifont Catholic registers (National Library of Ireland)",
+     "https://registers.nli.ie/parishes/0231"
+    ],
+    [
+     "Census of Ireland, 1901 and 1911",
+     "https://nationalarchives.ie/collections/search-the-census/"
+    ],
+    [
+     "Louth gravestone index (J. B. Hall, County Louth Archaeological and Historical Society)",
+     "https://jbhall.clahs.ie/skeffington_-_townley.htm"
     ]
    ]
   ],
@@ -261,6 +279,10 @@
     [
      "Griffith’s Valuation, Cregan, County Louth",
      "https://griffiths.librariesireland.ie/search/name/results?surname=cregan&firstname=&county=LOUTH"
+    ],
+    [
+     "Census of Ireland, 1901 and 1911",
+     "https://nationalarchives.ie/collections/search-the-census/"
     ]
    ]
   ],

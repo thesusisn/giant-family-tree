@@ -1,6 +1,6 @@
 """Build the site's data files in private/site (or, with --public, data with living people hidden)."""
 import json,sys,os,re,hashlib,shutil,collections
-sys.path.insert(0,'scripts')
+sys.path.insert(0,'scripts');import tidy
 pub='--public' in sys.argv;out='data' if pub else 'private/site/data';os.makedirs(out,exist_ok=True)
 d=json.load(open('work/data3.json'));P=d['p']
 if pub:
@@ -40,7 +40,7 @@ def place(s):
     k=(round(la/.02),round(lo/.03)) if '(region)' not in n else n
     if k not in ix:ix[k]=len(PL);PL.append([n,la,lo])
     return ix[k]
-def ev(l):return [[a,b,place(b)] for a,b in l]
+def ev(l):return [[a,tidy.spot(b),place(b)] for a,b in l]
 def line(f,rows):open(f'{out}/{f}','w').write('[\n'+',\n'.join(json.dumps(r,ensure_ascii=False,separators=(',',':')) for r in rows)+'\n]\n')
 R=[];rec=collections.defaultdict(list)
 name=lambda x:hashlib.md5(x['ImageName'].encode()).hexdigest()[:10]+'.webp'
@@ -62,19 +62,25 @@ for x in X.get('scans',[]):
     for w in x['who']:rec[w].append(len(R))
     img[x['file']]=len(R);R.append([x['file'],x['t'],x['kind'],x['date'],*x['size'],x['who'],''])
 line('records.json',R)
+shown=lambda n:tidy.name(n.replace('✔',' ').replace('💍','').replace('  ',' ').split(';')[0].strip(' #'))
+old={p['n']:shown(p['n']) for p in P if tidy.name(p['n'])!=p['n'] and len(p['n'])>8}
+def note(t):
+    for a,b in old.items():t=t.replace(a,b)
+    return re.sub(r"(?<=\w)'(?=\w)",'’',t)
 rows=[]
 for i,p in enumerate(P):
-    q=dict(n=p['n'].replace('✔',' ').replace('💍','').replace('  ',' ').split(';')[0].strip(' #'),s=p['s'],g=p['g'],c=p['c'],l=p['l'],by=p['by'],dy=p['dy'],st=p['st'],b=ev(p['b']),d=ev(p['d']),u=ev(p['u']))
+    q=dict(n=shown(p['n']),s=p['s'],g=p['g'],c=p['c'],l=p['l'],by=p['by'],dy=p['dy'],st=p['st'],b=ev(p['b']),d=ev(p['d']),u=ev(p['u']))
     if p.get('hid'):q['hid']=1
     for k in('sib','a','wt','also'):
         if p.get(k):q[k]=p[k]
     f=p['fc']+p['f']
-    if f:q['fc']=f
+    if f:q['fc']=[note(t) for t in f]
     if rec.get(i):q['r']=rec[i]
     rows.append(q)
 line('people.json',rows);line('places.json',PL)
 B=X.get('bios',{})
-if not pub:line('bios.json',[B[str(i)] if str(i) in B else T.get(u(p.get('wt')),[[],[]]) if p['st'] in('v','w') else [[],[]] for i,p in enumerate(P)])
+neat=lambda x:[[tidy.text(t) for t in x[0]],*x[1:]]
+if not pub:line('bios.json',[B[str(i)] if str(i) in B else neat(T.get(u(p.get('wt')),[[],[]])) if p['st'] in('v','w') else [[],[]] for i,p in enumerate(P)])
 if pub:json.dump(B,open(f'{out}/bios.json','w'),ensure_ascii=False,indent=0)
 st=json.load(open('content/stories.json'));ch=json.load(open('content/chapters.json'))
 st+=X.get('stories',[]);st.sort(key=lambda s:s['y'])
