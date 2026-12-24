@@ -316,8 +316,9 @@ const summary = () => {
   $('sum').querySelectorAll('section').forEach(s => io.observe(s))
 }
 const royal = () => {
-  cur = -1; pick = -1; const r = ST.royal
-  show(`<h2>Your line to Philip II of France</h2><p class="sub" style="margin:10px 0 14px">One of ${r.n} routes through Catherine Baillon. The older part comes from WikiTree and published research on her family. I did not read the original papers.</p>${[...r.high].reverse().map(([n, b, d, w]) => `<a class="row" style="text-decoration:none" href="https://www.wikitree.com/wiki/${encodeURIComponent(w)}"><span class="av s" aria-hidden="true">${esc(initials(n))}</span><span><b>${esc(n)}</b><small>${b || '?'} – ${d || '?'}</small></span></a>`).join('')}${[...r.low].reverse().map(i => row(i)).join('')}`)
+  cur = -1; pick = -1
+  const old = ([n, b, d, w]) => { const t = `<span class="av s" aria-hidden="true">${esc(initials(n))}</span><span><b>${esc(n)}</b>${b || d ? `<small>${b || '?'} – ${d || '?'}</small>` : ''}</span>`; return w ? `<a class="row" style="text-decoration:none" href="https://www.wikitree.com/wiki/${encodeURIComponent(w)}">${t}</a>` : `<div class="row" style="cursor:default">${t}</div>` }
+  show(`<h2>Your royal lines</h2><p class="sub" style="margin:10px 0 14px">The older part of each line comes from published research. I did not read the original papers.</p>${ST.royal.map((r, i) => `<details${i ? '' : ' open'} style="margin:0 0 14px"><summary>${esc(r.t)}</summary><p class="sub">${r.low.length + r.high.length - 1} generations back</p><p style="margin:8px 0">${esc(r.p)}</p><p><a class="link" href="${r.src[1]}">${esc(r.src[0])}</a></p>${[...r.high].reverse().map(old).join('')}${[...r.low].reverse().map(j => row(j)).join('')}</details>`).join('')}`)
 }
 
 /* ---------- search ---------- */

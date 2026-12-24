@@ -16,7 +16,7 @@
 521,
 522
 ],
-"i": 571,
+"i": 565,
 "x": "Louis Hébert, a grocer and apothecary, married Marie Rollet at Saint-Sulpice on 19 February 1601. He first crossed the Atlantic in 1606, on a one-year contract worth 100 livres. The family later became some of the first French settlers of Québec."
 },
 {
@@ -62,11 +62,10 @@
 "t": "The soldiers land by night",
 "p": [
 1747,
-742,
 1599,
 1850
 ],
-"x": "Several of your ancestors came as soldiers with the Carignan-Salières regiment in the summer of 1665. Jean Soucy and André Barsa landed at Québec in the night of 18 to 19 August, on a ship from Brouage. Many of these men stayed, took land and married."
+"x": "Several of your ancestors came as soldiers with the Carignan-Salières regiment in the summer of 1665. Jean Soucy landed at Québec in the night of 18 to 19 August, on a ship from Brouage. Many of these men stayed, took land and married."
 },
 {
 "y": "1669",
@@ -92,7 +91,7 @@
 1211,
 1212
 ],
-"i": 400,
+"i": 396,
 "x": "Jacques Miville and Catherine Baillon died within hours of each other on 27 January 1688, during a smallpox epidemic that is said to have killed 1,400 people in the colony that winter. The priest at Rivière-Ouelle recorded them together."
 },
 {
@@ -101,7 +100,7 @@
 "p": [
 1054
 ],
-"i": 428,
+"i": 424,
 "x": "Pierre Thibodeau, a miller, was one of the pioneers of Acadia. In 1690 the English took Port-Royal and forced the settlers to swear loyalty. This oath is dated 16 August 1695."
 },
 {
@@ -121,7 +120,7 @@
 385,
 296
 ],
-"i": 515,
+"i": 509,
 "x": "The British began expelling the Acadians in 1755. Jean-Baptiste Cyr and Marguerite Cormier fled up the Saint John River and were prisoners there with 11 children in 1763. Marguerite Thibodeau’s husband was shipped to Georgia alone. By 1756 he had made it back as far as New York, where he was arrested. The picture is Marguerite Cormier’s baptism in 1718."
 },
 {
@@ -130,7 +129,7 @@
 "p": [
 192
 ],
-"i": 556,
+"i": 550,
 "x": "After the American Revolution, Loyalist settlers took over land the Acadian families had cleared on the lower Saint John River. Pierre Cyr’s family moved upriver to Madawaska. This land grant is dated 15 October 1790."
 },
 {
@@ -200,17 +199,26 @@
 {
 "k": "Rivière-Ouelle · 1669",
 "t": "A nobleman’s daughter on a farm",
-"i": 400,
+"i": 396,
 "c": "Jacques Miville and Catherine Baillon, buried in January 1688",
 "b": [
 "[Catherine Baillon|1212] had noble relatives in France and a dowry of 1,000 livres. She married [Jacques Miville|1211] in 1669. In the 1681 census they had four children at home, two guns and seven cattle.",
-"They died within hours of each other in January 1688, probably of smallpox. Through her, published research and WikiTree take your line back to the French kings. [See the full line|royal]"
+"They died within hours of each other in January 1688, probably of smallpox. Through her, published research and WikiTree take your line back to the French kings."
+]
+},
+{
+"k": "Royal lines · 742–1272",
+"t": "How you connect to kings",
+"b": [
+"Two women who crossed to New France carry your best royal lines. [Catherine Baillon|1212] descends from Philip II of France and Charlemagne. [Marguerite Boileau|1355], whose family became Acadian, descends from Henry III of England.",
+"A third woman, [Anne Couvent|2031], also descends from kings, but one link between her and you is not proven. Lines like these are common: one estimate says about 84 percent of a sample of Québec couples from 1939 and 1940 have one. [See each line|royal]",
+"Several others did not hold up. [Charles Garnier|1513] has royal ancestors, but he is probably not yours. [Olivier Morel|1835] is yours, but has no proven royal line. The baronets of Albyns and a princess of Hesse-Homburg sit behind links marked doubtful."
 ]
 },
 {
 "k": "Acadia · 1755",
 "t": "The people who would not leave",
-"i": 556,
+"i": 550,
 "c": "A land grant on the upper Saint John River, 15 October 1790",
 "b": [
 "Your Acadian ancestors farmed around Port-Royal, Grand-Pré and Beaubassin until the British began deporting them in 1755. Several of your families escaped by going up the Saint John River. [Jean-Baptiste Cyr|292] and [Marguerite Cormier|293] were held as prisoners there with 11 children.",
@@ -243,7 +251,16 @@
 ]
 }
 ],
-"royal": {
+"royal": [
+{
+"id": "Baillon",
+"t": "Philip II of France",
+"by": "Baillon-1",
+"src": [
+"Jetté, DuLong, Gagné, Moreau and Dubé, 1997 to 2001",
+"https://habitant.org/baillon/table2.htm"
+],
+"p": "Strongest line. Catherine Baillon’s descent is accepted by the main list of royal lines in Québec, and WikiTree gives six routes from her to you. The same line goes on from Philip II to Charlemagne.",
 "low": [
 0,
 2,
@@ -334,15 +351,211 @@
 1223,
 "Capet-12"
 ]
-],
-"n": 6
+]
 },
+{
+"id": "Boileau",
+"t": "Henry III of England",
+"top": "De_Cochefilet-3",
+"high": [
+[
+"Jacques de Cochefilet and Catherine de Mauny",
+0,
+0,
+""
+],
+[
+"Guillaume de Mauny",
+0,
+0,
+""
+],
+[
+"Hervé III de Mauny",
+0,
+0,
+""
+],
+[
+"Marie de Craon",
+0,
+0,
+""
+],
+[
+"Marguerite de Dampierre de Flandre",
+0,
+0,
+""
+],
+[
+"Béatrice de Châtillon",
+0,
+0,
+""
+],
+[
+"Marie de Bretagne",
+0,
+0,
+""
+],
+[
+"Beatrice of England",
+1242,
+1275,
+""
+],
+[
+"Henry III of England",
+1207,
+1272,
+""
+]
+],
+"src": [
+"Chénier-Daoust, Delaney and DuLong, 2023",
+"https://habitant.org/boyleau/index.htm"
+],
+"p": "Strong line. Marguerite Boileau’s descent was published in 2023, and WikiTree gives two routes from her to you. Henry III was the son of King John and a descendant of William the Conqueror. A second line from the same family reaches Louis VII of France and Eleanor of Aquitaine.",
+"low": [
+0,
+2,
+6,
+14,
+28,
+52,
+85,
+135,
+207,
+315,
+784,
+1021,
+1355,
+1702,
+1952,
+2142,
+2264,
+2313
+]
+},
+{
+"id": "Couvent",
+"t": "Louis VIII of France",
+"top": "De_Joyeuse-3",
+"high": [
+[
+"Robert de Joyeuse and Marguerite de Barbançon",
+0,
+0,
+""
+],
+[
+"François de Barbançon",
+0,
+0,
+""
+],
+[
+"Jeanne de Sarrebruche",
+0,
+0,
+""
+],
+[
+"Robert I de Sarrebruche",
+0,
+0,
+""
+],
+[
+"Marie de Châteauvillain",
+0,
+0,
+""
+],
+[
+"Jeanne de Grancey",
+0,
+0,
+""
+],
+[
+"Yolande de Bar",
+0,
+0,
+""
+],
+[
+"Marie of Namur",
+0,
+0,
+""
+],
+[
+"Marie d’Artois",
+0,
+0,
+""
+],
+[
+"Philippe d’Artois",
+0,
+0,
+""
+],
+[
+"Robert II of Artois",
+1250,
+1302,
+""
+],
+[
+"Robert I of Artois",
+1216,
+1250,
+""
+],
+[
+"Louis VIII of France",
+1187,
+1226,
+""
+]
+],
+"src": [
+"Gagné and Kokanosky, 2007",
+"https://habitant.org/couvent/index.htm"
+],
+"p": "Possible line, with one gap. I found no record that names Sara LaPointe’s parents, so the link from her to Charles Audet dit Lapointe is not proven. One historian also questions the Joyeuse family part. If the line holds, it reaches Emperor Frederick Barbarossa and Saint Ferdinand III of Castile as well.",
+"low": [
+0,
+2,
+5,
+11,
+24,
+44,
+73,
+118,
+181,
+883,
+1171,
+1516,
+1811,
+2031,
+2200,
+2293,
+2334,
+2358
+]
+}
+],
 "stat": {
-"": 214,
-"v": 275,
+"": 212,
+"v": 274,
 "c": 6,
-"x": 200,
-"w": 1871
+"x": 253,
+"w": 1821
 },
 "bad": [
 334,
@@ -382,7 +595,8 @@
 340,
 341,
 580,
-581
+581,
+114
 ],
 "img": false
 }

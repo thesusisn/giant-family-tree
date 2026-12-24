@@ -19,6 +19,9 @@ u=lambda s:(s or '').replace(' ','_')
 al=[]
 for f in['work/more.json','private/more.json']:
     if os.path.exists(f):m=json.load(open(f));P+=m['add'];al+=m['also']
+CH=json.load(open('content/checks.json'))
+for i,(w,n) in CH['match'].items():P[int(i)].update(wt=w,st='v');P[int(i)].setdefault('fc',[]).append(n)
+for i,n in CH['note'].items():P[int(i)].setdefault('fc',[]).append(n)
 key={}
 for i,p in enumerate(P):
     if p.get('wt') and p['st']!='x':key.setdefault(u(p['wt']),i)
@@ -28,6 +31,13 @@ for k,c in al:
     p=P[at(k)];c=at(c)
     if c!=p['c'] and c not in p.setdefault('also',[]):p['also'].append(c)
 for i,p in enumerate(P):assert i==0 or P[p['c']]['g']==p['g']-1,(i,p['n'],p['g'],P[p['c']]['g'])
+# a doubtful link makes everyone behind it doubtful, unless they are also reached another way
+for r,n in CH['doubt'].items():
+    r=int(r);P[r].update(st='x',fc=[n]);d['bad'].append(r);hit=True
+    while hit:
+        hit=False
+        for i,p in enumerate(P):
+            if i and p['st'] in('v','w','') and all(P[c]['st']=='x' for c in[p['c'],*p.get('also',[])]) and any(c==r or P[c].get('via')==r for c in[p['c'],*p.get('also',[])]):p.update(st='x',via=r,fc=[f"This branch hangs on a doubtful link at {P[r]['n']}."]);hit=True
 d['s']=dict(collections.Counter(p['st'] for p in P[1:]))
 by={}
 for i,p in enumerate(P):
@@ -85,6 +95,8 @@ if pub:json.dump(B,open(f'{out}/bios.json','w'),ensure_ascii=False,indent=0)
 st=json.load(open('content/stories.json'));ch=json.load(open('content/chapters.json'))
 st+=X.get('stories',[]);st.sort(key=lambda s:s['y'])
 for c in X.get('chapters',[]):ch.insert(c.pop('at'),c)
+# leave out stories about people who turned out to be doubtful
+out_={u(p.get('wt')) for p in P if p['st']=='x'}-set(by);gone=[s for s in st if any(isinstance(k,str) and k in out_ for k in s['p'])];st=[s for s in st if s not in gone];print('stories left out',[(s['y'],s['t'],s['p']) for s in gone])
 for s in st:
     miss=[k for k in s['p'] if isinstance(k,str) and k not in by];assert not miss,miss
     s['p']=[by[k] if isinstance(k,str) else k for k in s['p']]
@@ -94,8 +106,13 @@ for s in st:
 for c in ch:
     if c.get('i'):
         assert c['i'] in img,c['i'];c['i']=img[c['i']]
-    c['b']=[re.sub(r'\[([^|\]]+)\|([^\]]+)\]',lambda m:f"[{m[1]}|{m[2][1:] if m[2][0]=='#' else by[m[2]]}]",t).replace('{N}',format(len(P)-1,',')).replace('{johann}','[Johann Hamm|7]').replace('{elizabeth}','[Elizabeth Wiens|8]').replace('{royal}','[See the full line|royal]') for t in c['b']]
-json.dump(dict(stories=st,chapters=ch,royal=d['royal'],stat=d['s'],bad=d['bad'],img=not pub),open(f'{out}/story.json','w'),ensure_ascii=False,indent=0)
+    c['b']=[re.sub(r'\[([^|\]]+)\|([^\]]+)\]',lambda m:f"[{m[1]}|{m[2][1:] if m[2][0]=='#' else by[m[2]]}]",t).replace('{N}',format(len(P)-1,',')).replace('{johann}','[Johann Hamm|7]').replace('{elizabeth}','[Elizabeth Wiens|8]').replace('{royal}','[See each line|royal]') for t in c['b']]
+def low(i):
+    o=[]
+    while i:o.append(i);i=P[i]['c']
+    return [0]+o[::-1]
+old_=d['royal'];RY=[dict(r,low=old_['low'] if r['id']=='Baillon' else low(by[r['top']]),high=old_['high'] if r['id']=='Baillon' else r['high']) for r in json.load(open('content/royal.json'))]
+json.dump(dict(stories=st,chapters=ch,royal=RY,stat=d['s'],bad=d['bad'],img=not pub),open(f'{out}/story.json','w'),ensure_ascii=False,indent=0)
 if not pub:
     import base64
     os.makedirs('private/site/img',exist_ok=True)

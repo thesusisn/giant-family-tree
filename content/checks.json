@@ -1,0 +1,20 @@
+{
+ "match": {
+  "85": [
+   "Levesque-3208",
+   "Lambert Lévesque’s daughter, born on 5 January 1830. She married Théodore Ouellet on 3 November 1857, according to WikiTree."
+  ],
+  "73": [
+   "Lapointe-1930",
+   "Born on 23 June 1798 at Saint-Henri, son of Jean-Baptiste and Brigitte Lebrun. He married Marie Julie Ouellet on 1 February 1820, according to WikiTree. No record found yet names Sara as their daughter."
+  ]
+ },
+ "note": {
+  "43": "Marriage indexes show Bruno Laplante marrying Sara Audet-Lapointe at Saint-André in 1852. They do not name his parents.",
+  "71": "A marriage index shows Antoine Labourlière-Laplante marrying Julie Lévesque at Kamouraska in 1824. A birth in Yamaska in 1772 does not fit him well.",
+  "72": "Married Antoine Labourlière-Laplante at Kamouraska in 1824, according to a marriage index. It does not name her parents."
+ },
+ "doubt": {
+  "114": "Probably not Antoine’s mother. Her husband was François Badaillac dit Laplante of Yamaska. Antoine was a Labourlière dit Laplante, a different family from Kamouraska with the same nickname."
+ }
+}
