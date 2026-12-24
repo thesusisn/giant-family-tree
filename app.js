@@ -7,7 +7,7 @@ const calm = matchMedia('(prefers-reduced-motion:reduce)')
 const isDark = () => getComputedStyle($('panel')).colorScheme.trim() == 'dark' || (document.documentElement.dataset.theme || (matchMedia('(prefers-color-scheme:dark)').matches ? 'dark' : 'light')) == 'dark'
 const LINES = ['Hamm', 'Sullivan', 'Deprey', 'Lausier']
 const HUE = [[214, 190, 160], [160, 205, 158], [160, 190, 218], [218, 166, 176]]
-const STATUS = {v: 'Matched to a WikiTree profile', w: 'Added from WikiTree', x: 'Doubtful link', m: 'Too early to prove', c: 'Shown by a certificate', '': 'Not confirmed yet'}
+const STATUS = {v: 'Matched to a WikiTree profile', w: 'Added from WikiTree', x: 'Doubtful link', m: 'Too early to prove', c: 'Shown by a certificate', r: 'Named in a parish register index', '': 'Not confirmed yet'}
 let P = [], PL = [], REC = [], ST, BIO, kids, view = 'tree', cur = -1, dark = isDark()
 
 /* ---------- people helpers ---------- */
@@ -108,7 +108,7 @@ const layout = () => {
 const shade = c => {
   const p = P[c.i], bg = dark ? [21, 23, 20] : [248, 248, 243]
   let h = HUE[Math.max(0, p.l)], f = p.l < 0 ? .3 : Math.max(.3, .95 - .045 * c.g)
-  if (tone == 'proof') { h = {v: [98, 160, 140], w: [150, 185, 205], x: [222, 128, 88], m: [205, 175, 215], c: [98, 160, 140], '': [190, 190, 180]}[p.st]; f = .85 }
+  if (tone == 'proof') { h = {v: [98, 160, 140], w: [150, 185, 205], x: [222, 128, 88], m: [205, 175, 215], r: [120, 180, 150], c: [98, 160, 140], '': [190, 190, 180]}[p.st]; f = .85 }
   if (p.k && tone == 'family') { h = [226, 178, 60]; f = p.st == 'w' ? .95 : .5 } // rulers in gold
   if (dark) f *= .62
   if (trail.has(c.i)) f = Math.min(1, f + .35)
@@ -309,7 +309,7 @@ const fitMap = z => { z.min = Math.max(z.w / 360, z.h / 300); const [x, y] = mer
 const summary = () => {
   const link = t => esc(t).replace(/\[([^|\]]+)\|(\w+)\]/g, (m, a, b) => b == 'royal' ? `<button class="link" data-royal>${a}</button>` : `<button class="link" data-p="${b}">${a}</button>`)
   $('sum').innerHTML = '<h1>The Hamm family</h1>' + ST.chapters.map((c, i) => `<section id="ch${i}"><span class="k">${esc(c.k)}</span><h2>${esc(c.t)}</h2>${c.i != null && ST.img ? `<figure><button data-r="${c.i}" aria-label="Open the record"><img data-i="${c.i}" alt="${esc(c.c)}"></button><figcaption>${esc(c.c)}</figcaption></figure>` : ''}${c.b.map(t => `<p>${link(t)}</p>`).join('')}</section>`).join('')
-    + `<section id="ch${ST.chapters.length}"><span class="k">Fact check</span><h2>How sure is this?</h2><div class="facts">${[['v', 'from your tree, matched to WikiTree'], ['w', 'more, added from WikiTree'], ...(ST.stat.c ? [['c', 'shown by a certificate']] : []), ['', 'not confirmed yet'], ['x', 'doubtful'], ['m', 'too early to prove']].map(([k, t]) => `<div><b>${(ST.stat[k] || 0).toLocaleString()}</b><span>${t}</span></div>`).join('')}</div>
+    + `<section id="ch${ST.chapters.length}"><span class="k">Fact check</span><h2>How sure is this?</h2><div class="facts">${[['v', 'from your tree, matched to WikiTree'], ['w', 'more, added from WikiTree'], ...(ST.stat.c ? [['c', 'shown by a certificate']] : []), ...(ST.stat.r ? [['r', 'named in a parish register index']] : []), ['', 'not confirmed yet'], ['x', 'doubtful'], ['m', 'too early to prove']].map(([k, t]) => `<div><b>${(ST.stat[k] || 0).toLocaleString()}</b><span>${t}</span></div>`).join('')}</div>
     <p>A match means a WikiTree profile agrees with your tree on name, dates and family. It does not mean I read the original record. The links below look wrong. Everyone behind them is marked doubtful.</p>${ST.bad.map(i => row(i)).join('')}
     <p style="margin-top:22px">Biographies and scans come from WikiTree and its volunteers. Map points are the town or parish, not the exact address.</p></section>`
   wire($('sum'))
@@ -319,10 +319,10 @@ const summary = () => {
 }
 const royal = () => {
   cur = -1; pick = -1
-  const sure = i => ({x: ' · uncertain link', m: ' · too early to prove'})[P[i].st] || (P[i].fc?.some(t => t.includes('Anne Couvent')) ? ' · one gap' : '')
+  const sure = i => ({x: ' · uncertain link', m: ' · too early to prove'})[P[i].st] || (P[i].fc?.some(t => t.includes('Anne Couvent')) ? ' · one part questioned' : '')
   const all = P.map((p, i) => i).filter(i => P[i].k).sort((a, b) => (P[b].by || P[b].dy) - (P[a].by || P[a].dy))
   show(`<h2>Your royal lines</h2><p class="sub" style="margin:10px 0 14px">The older part of each line comes from published research and WikiTree. I did not read the original papers.</p>${ST.royal.map((r, i) => `<details${i ? '' : ' open'} style="margin:0 0 14px"><summary>${esc(r.t)}</summary><p class="sub">${r.low.length - 1} generations back</p><p style="margin:8px 0">${esc(r.p)}</p><p><a class="link" href="${r.src[1]}">${esc(r.src[0])}</a></p>${[...r.low].reverse().map(j => row(j)).join('')}</details>`).join('')}
-    <details style="margin:0 0 14px"><summary>${all.length} kings, queens and emperors</summary><p class="sub" style="margin:8px 0">The best-known rulers behind these lines, newest first. They are gold in the tree. “One gap” means the line runs only through Anne Couvent.</p>${all.map(i => row(i, `${life(P[i])} · ${P[i].g} generations back${sure(i)}`)).join('')}</details>`)
+    <details style="margin:0 0 14px"><summary>${all.length} kings, queens and emperors</summary><p class="sub" style="margin:8px 0">The best-known rulers behind these lines, newest first. They are gold in the tree. “One part questioned” means the line runs only through Anne Couvent.</p>${all.map(i => row(i, `${life(P[i])} · ${P[i].g} generations back${sure(i)}`)).join('')}</details>`)
 }
 
 /* ---------- search ---------- */

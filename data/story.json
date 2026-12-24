@@ -173,7 +173,7 @@
 "t": "How you got here",
 "b": [
 "You come from four families that had nothing to do with each other for most of their history. The Hamms were Mennonites in what is now Ukraine. The Sullivans were in Sydney. The Depreys and Lausiers were French-speaking farmers on the river between Maine and New Brunswick.",
-"This tree holds 6,898 of your direct ancestors. The oldest dates reach back to about 1500. The story below follows the people whose lives left the most behind."
+"This tree holds 6,926 of your direct ancestors. The oldest dates reach back to about 1500. The story below follows the people whose lives left the most behind."
 ]
 },
 {
@@ -211,7 +211,7 @@
 "t": "How you connect to kings",
 "b": [
 "Two women who crossed to New France carry your best royal lines. [Catherine Baillon|1212] descends from Philip II of France and Charlemagne. [Marguerite Boileau|1355], whose family became Acadian, descends from Henry III of England.",
-"A third woman, [Anne Couvent|2031], also descends from kings, but one link between her and you is not proven. Lines like these are common: one estimate says about 84 percent of a sample of Québec couples from 1939 and 1940 have one. [See each line|royal]",
+"A third woman, [Anne Couvent|2031], also descends from kings. The missing link in her line was [Sara LaPointe|44]. An index of her 1852 marriage in Saint-André now names her parents. Lines like these are common: one estimate says about 84 percent of a sample of Québec couples from 1939 and 1940 have one. [See each line|royal]",
 "Several others did not hold up. [Charles Garnier|1513] has royal ancestors, but he is probably not yours. [Olivier Morel|1835] is yours, but has no proven royal line. The baronets of Albyns and a princess of Hesse-Homburg sit behind links marked doubtful.",
 "The tree now follows these lines past the kings, as far back as WikiTree goes: 67 generations. The main royal families are well known to historians, but I did not check each medieval link, and about 750 people sit behind a link that is uncertain or has clashing dates. Before about the year 600, records and legend run together, so those names are kept but marked as too early to prove."
 ]
@@ -279,18 +279,18 @@
 1573,
 1870,
 2073,
-2571,
-2578,
-2592,
-2604,
-2615,
-2633,
-2656,
-2691,
-2743,
-2812,
-2884,
-2980
+2599,
+2606,
+2620,
+2632,
+2643,
+2661,
+2684,
+2719,
+2771,
+2840,
+2912,
+3008
 ]
 },
 {
@@ -322,15 +322,15 @@
 2142,
 2264,
 2313,
-2609,
-2621,
-2638,
-2664,
-2698,
-2753,
-2825,
-2904,
-3015
+2637,
+2649,
+2666,
+2692,
+2726,
+2781,
+2853,
+2932,
+3043
 ]
 },
 {
@@ -342,7 +342,7 @@
 "Gagné and Kokanosky, 2007",
 "https://habitant.org/couvent/index.htm"
 ],
-"p": "Possible line, with one gap. I found no record that names Sara LaPointe’s parents, so the link from her to Charles Audet dit Lapointe is not proven. One historian also questions the Joyeuse family part. If the line holds, it reaches Emperor Frederick Barbarossa and Saint Ferdinand III of Castile as well.",
+"p": "Good line, with one question. Nos Origines now names Sara LaPointe’s parents, from her 1852 marriage in Saint-André, which closes the old gap. One historian still questions the Joyeuse family part. The same family reaches Emperor Frederick Barbarossa and Saint Ferdinand III of Castile as well.",
 "low": [
 0,
 2,
@@ -362,28 +362,29 @@
 2293,
 2334,
 2358,
-2611,
-2625,
-2645,
-2675,
-2720,
-2788,
-2859,
-2947,
-3069,
-3186,
-3335,
-3519,
-3783
+2641,
+2655,
+2676,
+2707,
+2755,
+2821,
+2891,
+2979,
+3103,
+3214,
+3363,
+3547,
+3811
 ]
 }
 ],
 "stat": {
-"": 212,
+"": 208,
 "v": 274,
 "c": 6,
+"r": 4,
 "x": 1003,
-"w": 5033,
+"w": 5061,
 "m": 370
 },
 "bad": [

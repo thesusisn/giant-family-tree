@@ -17,11 +17,12 @@ L.update(X.get('places',{}))
 u=lambda s:(s or '').replace(' ','_')
 # people found in the second check (work/ext.py); a child is an index or a WikiTree name, so it is looked up once everyone is in
 al=[]
-for f in['work/more.json','private/more.json']:
+for f in['work/more.json','private/more.json','work/more2.json']:
     if os.path.exists(f):m=json.load(open(f));P+=m['add'];al+=m['also']
 CH=json.load(open('content/checks.json'))
 for i,(w,n) in CH['match'].items():P[int(i)].update(wt=w,st='v');P[int(i)].setdefault('fc',[]).append(n)
 for i,n in CH['note'].items():P[int(i)].setdefault('fc',[]).append(n)
+for i,e in CH['fix'].items():P[int(i)].update(e)
 key={}
 for i,p in enumerate(P):
     if p.get('wt') and p['st']!='x':key.setdefault(u(p['wt']),i)
@@ -30,6 +31,11 @@ for p in P:p['c']=at(p['c'])
 for k,c in al:
     p=P[at(k)];c=at(c)
     if c!=p['c'] and c not in p.setdefault('also',[]):p['also'].append(c)
+# a closer route was found: hang the person there, keep the old route as a second one
+for w,c in CH['move']:
+    i=key[w];o=P[i]['c'];P[i]['c']=c;P[i].setdefault('also',[]).append(o);todo=[(i,P[c]['g']+1)]
+    while todo:
+        j,g=todo.pop();P[j]['g']=g;todo+=[(k,g+1) for k,q in enumerate(P) if k and q['c']==j]
 for i,p in enumerate(P):assert i==0 or P[p['c']]['g']==p['g']-1,(i,p['n'],p['g'],P[p['c']]['g'])
 # a doubtful link makes everyone behind it doubtful, unless they are also reached another way
 for r,n in CH['doubt'].items():
@@ -37,12 +43,14 @@ for r,n in CH['doubt'].items():
     while hit:
         hit=False
         for i,p in enumerate(P):
-            if i and p['st'] in('v','w','') and all(P[c]['st']=='x' for c in[p['c'],*p.get('also',[])]) and any(c==r or P[c].get('via')==r for c in[p['c'],*p.get('also',[])]):p.update(st='x',via=r,fc=[f"This branch hangs on a doubtful link at {P[r]['n']}."]);hit=True
+            if i and p['st'] in('v','w','','r') and all(P[c]['st']=='x' for c in[p['c'],*p.get('also',[])]) and any(c==r or P[c].get('via')==r for c in[p['c'],*p.get('also',[])]):p.update(st='x',via=r,fc=[f"This branch hangs on a doubtful link at {P[r]['n']}."]);hit=True
 # the lines behind the oldest nobles, followed to their end (scripts/deep.py)
 DP=json.load(open('work/deep.json'));sp={}
 for i,p in enumerate(P):
     if p.get('wt') and p['st']!='x':sp.setdefault(u(p['wt']),i)
 for p in DP['add']:sp[p['id']]=len(P);P.append(dict(p,far=1))
+for p in P:
+    if p.get('far'):q=P[sp[p['c']]] if isinstance(p['c'],str) else P[p['c']];p['g']=q['g']+1
 for p in P:
     if p.get('far'):p['c']=sp[p['c']];assert P[p['c']]['g']==p['g']-1,p['n']
 for k,c in DP['also']:

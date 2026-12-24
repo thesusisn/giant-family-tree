@@ -6,15 +6,64 @@
   ],
   "73": [
    "Lapointe-1930",
-   "Born on 23 June 1798 at Saint-Henri, son of Jean-Baptiste and Brigitte Lebrun. He married Marie Julie Ouellet on 1 February 1820, according to WikiTree. No record found yet names Sara as their daughter."
+   "Born on 23 June 1798 at Saint-Henri, son of Jean-Baptiste and Brigitte Lebrun. He married Marie Julie Ouellet on 1 February 1820. Nos Origines lists four children: Julie, Hélène, Charles and Sara. Julie and Charles married in Saint-Pascal, next to Saint-André, where Sara married."
   ]
  },
  "note": {
-  "43": "Marriage indexes show Bruno Laplante marrying Sara Audet-Lapointe at Saint-André in 1852. They do not name his parents.",
-  "71": "A marriage index shows Antoine Labourlière-Laplante marrying Julie Lévesque at Kamouraska in 1824. A birth in Yamaska in 1772 does not fit him well.",
-  "72": "Married Antoine Labourlière-Laplante at Kamouraska in 1824, according to a marriage index. It does not name her parents."
+  "24": "Your tree gives her parents as Bruno Madore and Sara LaPointe. No online record found yet names them. Her 1878 marriage in northern Maine may."
  },
  "doubt": {
   "114": "Probably not Antoine’s mother. Her husband was François Badaillac dit Laplante of Yamaska. Antoine was a Labourlière dit Laplante, a different family from Kamouraska with the same nickname."
- }
+ },
+ "fix": {
+  "44": {
+   "st": "r",
+   "fc": [
+    "Her parents are now known. Nos Origines names them as Charles Audet dit Lapointe and Julie Ouellet, from her marriage to Bruno Labourlière on 13 January 1852 in Saint-André de Kamouraska. It cites the St-André register, 1852, page 4. I read the index entry, not the page itself. It gives her birth as about 1826."
+   ]
+  },
+  "43": {
+   "st": "r",
+   "b": [
+    [
+     "1 Jun 1826",
+     "Saint-Louis-de-Kamouraska, Bas-Saint-Laurent, Québec, Canada"
+    ]
+   ],
+   "by": 1826,
+   "fc": [
+    "Son of Antoine Labourlière and Julie Lévesque, baptized on 1 June 1826 at Kamouraska, according to Nos Origines. Your tree had May 1825. He married Sara on 13 January 1852 in Saint-André.",
+    "Your tree has him still alive in Rivière-Ouelle after 1900. That may be another Bruno Madore, who married Flavie Lévesque there in 1851."
+   ]
+  },
+  "71": {
+   "st": "r",
+   "b": [
+    [
+     "5 Feb 1787",
+     "Saint-Louis-de-Kamouraska, Bas-Saint-Laurent, Québec, Canada"
+    ]
+   ],
+   "by": 1787,
+   "fc": [
+    "Corrected. Your tree had a birth in Yamaska in 1772. Nos Origines has him baptized on 6 February 1787 at Kamouraska, son of Jean-Baptiste Labourlière and Marie-Anne Ouellet. He married Charlotte Thériault in 1808, Julie Lévesque on 21 June 1824 and Modeste Bourgoin in 1844."
+   ]
+  },
+  "72": {
+   "st": "r",
+   "fc": [
+    "Born on 28 January 1797 at Rivière-Ouelle, daughter of Pierre-Bernard Lévesque and Marie-Anne Hudon. She married Antoine on 21 June 1824 at Kamouraska, according to Nos Origines."
+   ]
+  }
+ },
+ "move": [
+  [
+   "Labourliere-1",
+   71
+  ],
+  [
+   "Ouellet-637",
+   71
+  ]
+ ]
 }

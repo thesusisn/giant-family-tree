@@ -38,6 +38,7 @@ python3 scripts/check2.py                               # second fact check: cor
 python3 scripts/geo.py && python3 scripts/clean.py      # map points, biographies
 python3 scripts/mapdata.py <geojson dir> data/map.json    # Natural Earth outlines
 python3 scripts/site.py <scan dir>                     # full private version, in private/site
+python3 scripts/sara.py                                # Sara LaPointe’s mother’s family
 python3 scripts/deep_fetch.py                        # medieval ancestors from WikiTree
 python3 scripts/deep.py                              # sort them into certain, uncertain and too early to prove
 python3 scripts/site.py --public                       # living people hidden, in data/

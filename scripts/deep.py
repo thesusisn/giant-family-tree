@@ -29,7 +29,7 @@ while todo:
     n=todo.pop()
     if n in cou:continue
     cou.add(n);v=D[id_[n]];todo+=[u(D[str(v[f])]['Name']) for f in('Father','Mother') if str(v.get(f)) in D and u(D[str(v[f])]['Name']) in key]
-out={};also=[];gap='Reached only through Anne Couvent, whose own link to you has one gap.'
+out={};also=[];gap='Reached only through Anne Couvent. One historian questions the Joyeuse family part of her line.'
 def links(n):
     for h in byc.get(n,[]):yield h['id'],h,''
     for t in H.get(n,{}).get('to',[]):yield t,D[id_[t]],''
