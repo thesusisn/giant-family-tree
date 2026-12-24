@@ -98,6 +98,39 @@
    "fc": [
     "Known only from the marriage certificate."
    ]
+  },
+  {
+   "n": "Jane Ford",
+   "s": "F",
+   "g": 5,
+   "c": 21,
+   "l": 1,
+   "st": "",
+   "fc": [
+    "Known only from a caption in a family photo album. Ford is her married name. Her maiden name is not known."
+   ]
+  },
+  {
+   "n": "John Kerr",
+   "s": "M",
+   "g": 5,
+   "c": 22,
+   "l": 1,
+   "st": "",
+   "fc": [
+    "Known only from a captioned wedding photo in a family album."
+   ]
+  },
+  {
+   "n": "Annetta Kerr",
+   "s": "F",
+   "g": 5,
+   "c": 22,
+   "l": 1,
+   "st": "",
+   "fc": [
+    "Known only from a captioned wedding photo in a family album. Kerr is her married name."
+   ]
   }
  ],
  "bios": {
@@ -202,5 +235,10 @@
     "[Dominick Sullivan|#37] was a soldier in Sydney and [Margaret McNeil|#38] a servant when they married at St Patrick’s, Church Hill, on 5 September 1872. He was from County Louth and she was from County Cavan. The certificate names their parents too: [Bernard Sullivan|#2376] and [Mary Creegan|#2377], [David McNeil|#2378] and [Margaret Fagan|#2379]."
    ]
   }
- ]
+ ],
+ "note": {
+  "32": [
+   "Her father’s name, Wilhelm Voth, comes from family papers. He is matched here to the Mennonite elder of that name, who led the church at Zagradovka from 1874. The match fits place and dates, but no record naming her has been seen."
+  ]
+ }
 }

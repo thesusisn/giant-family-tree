@@ -17,7 +17,7 @@ L.update(X.get('places',{}))
 u=lambda s:(s or '').replace(' ','_')
 # people found in the second check (work/ext.py); a child is an index or a WikiTree name, so it is looked up once everyone is in
 al=[]
-for f in['work/more.json']+([] if pub else ['private/more.json']):
+for f in['work/more.json','private/more.json']:
     if os.path.exists(f):m=json.load(open(f));P+=m['add'];al+=m['also']
 key={}
 for i,p in enumerate(P):
