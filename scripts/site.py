@@ -38,6 +38,15 @@ for r,n in CH['doubt'].items():
         hit=False
         for i,p in enumerate(P):
             if i and p['st'] in('v','w','') and all(P[c]['st']=='x' for c in[p['c'],*p.get('also',[])]) and any(c==r or P[c].get('via')==r for c in[p['c'],*p.get('also',[])]):p.update(st='x',via=r,fc=[f"This branch hangs on a doubtful link at {P[r]['n']}."]);hit=True
+# the lines behind the oldest nobles, followed to their end (scripts/deep.py)
+DP=json.load(open('work/deep.json'));sp={}
+for i,p in enumerate(P):
+    if p.get('wt') and p['st']!='x':sp.setdefault(u(p['wt']),i)
+for p in DP['add']:sp[p['id']]=len(P);P.append(dict(p,far=1))
+for p in P:
+    if p.get('far'):p['c']=sp[p['c']];assert P[p['c']]['g']==p['g']-1,p['n']
+for k,c in DP['also']:
+    if sp[c]!=P[sp[k]]['c']:P[sp[k]].setdefault('also',[]).append(sp[c])
 d['s']=dict(collections.Counter(p['st'] for p in P[1:]))
 by={}
 for i,p in enumerate(P):
@@ -81,6 +90,8 @@ rows=[]
 for i,p in enumerate(P):
     q=dict(n=shown(p['n']),s=p['s'],g=p['g'],c=p['c'],l=p['l'],by=p['by'],dy=p['dy'],st=p['st'],b=ev(p['b']),d=ev(p['d']),u=ev(p['u']))
     if p.get('hid'):q['hid']=1
+    for k in('far','k'):
+        if p.get(k):q[k]=1
     for k in('sib','a','wt','also'):
         if p.get(k):q[k]=p[k]
     f=p['fc']+p['f']
@@ -106,12 +117,14 @@ for s in st:
 for c in ch:
     if c.get('i'):
         assert c['i'] in img,c['i'];c['i']=img[c['i']]
-    c['b']=[re.sub(r'\[([^|\]]+)\|([^\]]+)\]',lambda m:f"[{m[1]}|{m[2][1:] if m[2][0]=='#' else by[m[2]]}]",t).replace('{N}',format(len(P)-1,',')).replace('{johann}','[Johann Hamm|7]').replace('{elizabeth}','[Elizabeth Wiens|8]').replace('{royal}','[See each line|royal]') for t in c['b']]
+    c['b']=[re.sub(r'\[([^|\]]+)\|([^\]]+)\]',lambda m:f"[{m[1]}|{m[2][1:] if m[2][0]=='#' else by[m[2]]}]",t).replace('{N}',format(len(P)-1,',')).replace('{johann}','[Johann Hamm|7]').replace('{elizabeth}','[Elizabeth Wiens|8]').replace('{deep}',str(max(p['g'] for p in P))).replace('{royal}','[See each line|royal]') for t in c['b']]
 def low(i):
     o=[]
     while i:o.append(i);i=P[i]['c']
     return [0]+o[::-1]
-old_=d['royal'];RY=[dict(r,low=old_['low'] if r['id']=='Baillon' else low(by[r['top']]),high=old_['high'] if r['id']=='Baillon' else r['high']) for r in json.load(open('content/royal.json'))]
+RY=[dict(r,low=low(by[r['top']])+[sp[w] for w in r['high']],high=[]) for r in json.load(open('content/royal.json'))]
+for r in RY:
+    for a,b in zip(r['low'],r['low'][1:]):assert a in[P[b]['c'],*P[b].get('also',[])],(P[a]['n'],P[b]['n'])
 json.dump(dict(stories=st,chapters=ch,royal=RY,stat=d['s'],bad=d['bad'],img=not pub),open(f'{out}/story.json','w'),ensure_ascii=False,indent=0)
 if not pub:
     import base64

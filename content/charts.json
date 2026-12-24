@@ -1,0 +1,62 @@
+[
+{
+"id": "b1",
+"n": "Jacques de Cochefilet",
+"s": "M",
+"c": "De_Cochefilet-3",
+"fc": "From “Les sœurs Boyleau” (Chénier-Daoust, Delaney and DuLong, 2023). I read their published chart, not the original papers."
+},
+{
+"id": "b2",
+"n": "Catherine de Mauny",
+"s": "F",
+"c": "De_Cochefilet-3",
+"fc": "From “Les sœurs Boyleau” (Chénier-Daoust, Delaney and DuLong, 2023). I read their published chart, not the original papers."
+},
+{
+"id": "b3",
+"n": "Guillaume de Mauny",
+"s": "M",
+"c": "b2",
+"fc": "From “Les sœurs Boyleau” (Chénier-Daoust, Delaney and DuLong, 2023). I read their published chart, not the original papers."
+},
+{
+"id": "b4",
+"n": "Marie de Beauvoisien",
+"s": "F",
+"c": "b2",
+"fc": "From “Les sœurs Boyleau” (Chénier-Daoust, Delaney and DuLong, 2023). I read their published chart, not the original papers."
+},
+{
+"id": "b5",
+"n": "Hervé III de Mauny",
+"s": "M",
+"c": "b3",
+"fc": "From “Les sœurs Boyleau” (Chénier-Daoust, Delaney and DuLong, 2023). I read their published chart, not the original papers."
+},
+{
+"id": "b6",
+"n": "Isabeau d’Usages",
+"s": "F",
+"c": "b3",
+"fc": "From “Les sœurs Boyleau” (Chénier-Daoust, Delaney and DuLong, 2023). I read their published chart, not the original papers."
+},
+{
+"id": "b7",
+"n": "Hervé II de Mauny",
+"s": "M",
+"c": "b5",
+"fc": "From “Les sœurs Boyleau” (Chénier-Daoust, Delaney and DuLong, 2023). I read their published chart, not the original papers."
+},
+{
+"id": "b8",
+"n": "Marie de Craon",
+"s": "F",
+"c": "b5",
+"fc": "From “Les sœurs Boyleau” (Chénier-Daoust, Delaney and DuLong, 2023). I read their published chart, not the original papers.",
+"to": [
+"Craon-3",
+"De_Flandres-2"
+]
+}
+]

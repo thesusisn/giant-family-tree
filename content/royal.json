@@ -2,72 +2,41 @@
  {
   "id": "Baillon",
   "t": "Philip II of France",
-  "by": "Baillon-1",
   "src": [
    "Jetté, DuLong, Gagné, Moreau and Dubé, 1997 to 2001",
    "https://habitant.org/baillon/table2.htm"
   ],
-  "p": "Strongest line. Catherine Baillon’s descent is accepted by the main list of royal lines in Québec, and WikiTree gives six routes from her to you. The same line goes on from Philip II to Charlemagne."
+  "p": "Strongest line. Catherine Baillon’s descent is accepted by the main list of royal lines in Québec, and WikiTree gives six routes from her to you. The same line goes on from Philip II to Charlemagne.",
+  "top": "Maillard-4",
+  "high": [
+   "Le_Bouteillier-1",
+   "Le_Bouteiller-1",
+   "Le_Bouteillier-3",
+   "De_Gavre_d'Escornaix-1",
+   "Ghistelles-6",
+   "De_Ghistelles-2",
+   "De_Ghistelles-3",
+   "Luxembourg-116",
+   "Kleve-81",
+   "Brabant-257",
+   "Capet-668",
+   "Capet-12"
+  ]
  },
  {
   "id": "Boileau",
   "t": "Henry III of England",
   "top": "De_Cochefilet-3",
   "high": [
-   [
-    "Jacques de Cochefilet and Catherine de Mauny",
-    0,
-    0,
-    ""
-   ],
-   [
-    "Guillaume de Mauny",
-    0,
-    0,
-    ""
-   ],
-   [
-    "Hervé III de Mauny",
-    0,
-    0,
-    ""
-   ],
-   [
-    "Marie de Craon",
-    0,
-    0,
-    ""
-   ],
-   [
-    "Marguerite de Dampierre de Flandre",
-    0,
-    0,
-    ""
-   ],
-   [
-    "Béatrice de Châtillon",
-    0,
-    0,
-    ""
-   ],
-   [
-    "Marie de Bretagne",
-    0,
-    0,
-    ""
-   ],
-   [
-    "Beatrice of England",
-    1242,
-    1275,
-    ""
-   ],
-   [
-    "Henry III of England",
-    1207,
-    1272,
-    ""
-   ]
+   "b2",
+   "b3",
+   "b5",
+   "b8",
+   "De_Flandres-2",
+   "Châtillon-60",
+   "Dreux-37",
+   "Plantagenet-175",
+   "Plantagenet-167"
   ],
   "src": [
    "Chénier-Daoust, Delaney and DuLong, 2023",
@@ -80,84 +49,19 @@
   "t": "Louis VIII of France",
   "top": "De_Joyeuse-3",
   "high": [
-   [
-    "Robert de Joyeuse and Marguerite de Barbançon",
-    0,
-    0,
-    ""
-   ],
-   [
-    "François de Barbançon",
-    0,
-    0,
-    ""
-   ],
-   [
-    "Jeanne de Sarrebruche",
-    0,
-    0,
-    ""
-   ],
-   [
-    "Robert I de Sarrebruche",
-    0,
-    0,
-    ""
-   ],
-   [
-    "Marie de Châteauvillain",
-    0,
-    0,
-    ""
-   ],
-   [
-    "Jeanne de Grancey",
-    0,
-    0,
-    ""
-   ],
-   [
-    "Yolande de Bar",
-    0,
-    0,
-    ""
-   ],
-   [
-    "Marie of Namur",
-    0,
-    0,
-    ""
-   ],
-   [
-    "Marie d’Artois",
-    0,
-    0,
-    ""
-   ],
-   [
-    "Philippe d’Artois",
-    0,
-    0,
-    ""
-   ],
-   [
-    "Robert II of Artois",
-    1250,
-    1302,
-    ""
-   ],
-   [
-    "Robert I of Artois",
-    1216,
-    1250,
-    ""
-   ],
-   [
-    "Louis VIII of France",
-    1187,
-    1226,
-    ""
-   ]
+   "De_Barbancon-1",
+   "De_Barbancon-2",
+   "De_Sarrebruche-1",
+   "De_Sarrebruche-2",
+   "De_Chateauvillain-1",
+   "Grancey-3",
+   "D'Ancerville-1",
+   "Dampierre-27",
+   "D'Artois-18",
+   "Capet-670",
+   "Capet-533",
+   "Capet-662",
+   "Capet-11"
   ],
   "src": [
    "Gagné and Kokanosky, 2007",

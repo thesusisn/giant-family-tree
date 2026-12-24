@@ -7,7 +7,7 @@ const calm = matchMedia('(prefers-reduced-motion:reduce)')
 const isDark = () => getComputedStyle($('panel')).colorScheme.trim() == 'dark' || (document.documentElement.dataset.theme || (matchMedia('(prefers-color-scheme:dark)').matches ? 'dark' : 'light')) == 'dark'
 const LINES = ['Hamm', 'Sullivan', 'Deprey', 'Lausier']
 const HUE = [[214, 190, 160], [160, 205, 158], [160, 190, 218], [218, 166, 176]]
-const STATUS = {v: 'Matched to a WikiTree profile', w: 'Added from WikiTree', x: 'Doubtful link', c: 'Shown by a certificate', '': 'Not confirmed yet'}
+const STATUS = {v: 'Matched to a WikiTree profile', w: 'Added from WikiTree', x: 'Doubtful link', m: 'Too early to prove', c: 'Shown by a certificate', '': 'Not confirmed yet'}
 let P = [], PL = [], REC = [], ST, BIO, kids, view = 'tree', cur = -1, dark = isDark()
 
 /* ---------- people helpers ---------- */
@@ -91,7 +91,8 @@ const zoomable = (cv, o) => {
 const tip = (html, e) => { const t = $('tip'); t.hidden = !html; if (html) { t.innerHTML = html; const w = t.offsetWidth; t.style.left = Math.min(innerWidth - w - 8, Math.max(8, e.clientX - w / 2)) + 'px'; t.style.top = (e.clientY > 80 ? e.clientY - t.offsetHeight - 14 : e.clientY + 22) + 'px' } }
 
 /* ---------- fan chart ---------- */
-const R0 = 62, W = 62, SPAN = 3.75, A0 = -Math.PI / 2 - SPAN / 2
+const R0 = 62, W = 62, NEAR = 19, FAR = 26, rad = n => R0 + W * Math.min(n, NEAR) + FAR * Math.max(0, n - NEAR), // rings past the 19th are thinner
+  SPAN = 3.75, A0 = -Math.PI / 2 - SPAN / 2
 let cells = [], rings = [], cellOf = [], fan, depth = 99, tone = 'family', hot = -1, trail = new Set(), maxG = 0
 const layout = () => {
   const size = P.map(() => 1); P.map((p, i) => i).sort((x, y) => P[y].g - P[x].g).forEach(i => { if (P[i].c >= 0) size[P[i].c] += size[i] })
@@ -106,8 +107,9 @@ const layout = () => {
 }
 const shade = c => {
   const p = P[c.i], bg = dark ? [21, 23, 20] : [248, 248, 243]
-  let h = HUE[Math.max(0, p.l)], f = p.l < 0 ? .3 : .95 - .045 * c.g
-  if (tone == 'proof') { h = {v: [98, 160, 140], w: [150, 185, 205], x: [222, 128, 88], c: [98, 160, 140], '': [190, 190, 180]}[p.st]; f = .85 }
+  let h = HUE[Math.max(0, p.l)], f = p.l < 0 ? .3 : Math.max(.3, .95 - .045 * c.g)
+  if (tone == 'proof') { h = {v: [98, 160, 140], w: [150, 185, 205], x: [222, 128, 88], m: [205, 175, 215], c: [98, 160, 140], '': [190, 190, 180]}[p.st]; f = .85 }
+  if (p.k && tone == 'family') { h = [226, 178, 60]; f = p.st == 'w' ? .95 : .5 } // rulers in gold
   if (dark) f *= .62
   if (trail.has(c.i)) f = Math.min(1, f + .35)
   return `rgb(${h.map((v, j) => Math.round(bg[j] + (v - bg[j]) * f))})`
@@ -126,7 +128,7 @@ const drawFan = z => {
   if (!inX) { const cs = [[0, 0], [z.w, 0], [0, z.h], [z.w, z.h]].map(([x, y]) => Math.atan2(y - z.y, x - z.x)), m = Math.atan2(z.h / 2 - z.y, z.w / 2 - z.x), d = cs.map(a => Math.atan2(Math.sin(a - m), Math.cos(a - m))); const mm = m > Math.PI / 2 ? m - 2 * Math.PI : m; lo = mm + Math.min(...d); hi = mm + Math.max(...d) }
   g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineJoin = 'round'
   for (let n = 1; n < rings.length && n <= depth; n++) {
-    const r1 = (R0 + W * (n - 1)) * k, r2 = r1 + W * k; if (r1 > far) break
+    const r1 = rad(n - 1) * k, r2 = rad(n) * k; if (r1 > far) break
     for (const c of rings[n]) {
       if (c.b < lo || c.a > hi) continue
       const p = P[c.i], arc = (c.b - c.a) * (r1 + r2) / 2
@@ -158,18 +160,18 @@ const drawFan = z => {
 }
 const hitFan = (z, [a, b]) => {
   const [x, y] = z.world(a, b), r = Math.hypot(x, y); if (r < R0) return 0
-  const n = Math.floor((r - R0) / W) + 1; if (n > depth || !rings[n]) return -1
+  const n = r < rad(NEAR) ? Math.floor((r - R0) / W) + 1 : NEAR + Math.floor((r - rad(NEAR)) / FAR) + 1; if (n > depth || !rings[n]) return -1
   let t = Math.atan2(y, x); if (t > Math.PI / 2) t -= 2 * Math.PI
   const c = rings[n].find(c => t >= c.a && t < c.b); return c ? c.i : -1
 }
 const setTrail = i => { trail = new Set(); for (let j = i; j > 0; j = P[j].c) trail.add(j) }
 const fitFan = z => {
-  const n = Math.min(depth, maxG), R = R0 + W * n, low = R * Math.sin(SPAN / 2 - Math.PI / 2)
+  const n = Math.min(depth, maxG), R = rad(n), low = R * Math.sin(SPAN / 2 - Math.PI / 2)
   const top = 70, bot = z.w < 900 ? 128 : 78; z.min = Math.min((z.w - 24) / 2 / R, (z.h - top - bot) / (R + low)); z.k = z.min
   z.x = z.w / 2; z.y = top + (z.h - top - bot - (R + low) * z.k) / 2 + R * z.k
 }
 const seePerson = i => { // glide to a cell so its name can be read
-  const c = cellOf[i], m = (c.a + c.b) / 2, r = c.g ? R0 + W * (c.g - .5) : 0
+  const c = cellOf[i], m = (c.a + c.b) / 2, r = c.g ? (rad(c.g - 1) + rad(c.g)) / 2 : 0
   if (c.g > depth) { depth = 99; tools() }
   const k = Math.min(90, Math.max(1.5, 26 / Math.max(1e-4, (c.b - c.a) * r))), wide = innerWidth > 760 && !$('panel').hidden
   fan.go(Math.cos(m) * r, Math.sin(m) * r, c.g ? k : 1.5, wide ? (fan.w - 420) / 2 : fan.w / 2, !wide && !$('panel').hidden ? fan.h * .18 + 20 : fan.h / 2)
@@ -184,7 +186,7 @@ const strip = l => `<div class="strip">${l.map(r => ST.img ? `<button data-r="${
 const TAB = {
   Story: (p, i) => {
     const b = BIO && (BIO[i] || [[], []]), ev = events(p), wt = `https://www.wikitree.com/wiki/${encodeURIComponent(p.wt)}`
-    return (!ST.img && p.wt && !p.hid ? `<p><a class="link" href="${wt}">Read the biography and sources on WikiTree</a></p>` : b ? b[0].length ? b[0].map(t => `<p>${esc(t)}</p>`).join('') + (p.st == 'c' ? '<p class="sub">Written from the certificates and family papers.</p>' : `<p class="sub">Biography from <a class="link" href="https://www.wikitree.com/wiki/${encodeURIComponent(p.wt)}">WikiTree</a>, in its original language.</p>`) : `<p class="sub">${p.hid ? 'Details of living people are hidden.' : 'Nobody has written a biography for this person yet.'}</p>` : '<p class="sub">Loading the biography…</p>')
+    return ((!ST.img || p.far) && p.wt && !p.hid ? `<p><a class="link" href="${wt}">Read the biography and sources on WikiTree</a></p>` : b ? b[0].length ? b[0].map(t => `<p>${esc(t)}</p>`).join('') + (p.st == 'c' ? '<p class="sub">Written from the certificates and family papers.</p>' : `<p class="sub">Biography from <a class="link" href="https://www.wikitree.com/wiki/${encodeURIComponent(p.wt)}">WikiTree</a>, in its original language.</p>`) : `<p class="sub">${p.hid ? 'Details of living people are hidden.' : 'Nobody has written a biography for this person yet.'}</p>` : '<p class="sub">Loading the biography…</p>')
       + (p.r ? `<h3>Artifacts</h3>${strip(p.r)}` : '')
       + (ev.length ? '<h3>Life events</h3>' + ev.map(e => `<div class="ev"><time>${esc(e.a || 'No date')}</time><div>${e.k}${e.b ? '<br>' + where(e.b, e.c) : ''}</div></div>`).join('') : '')
   },
@@ -197,7 +199,7 @@ const TAB = {
   },
   Sources: (p, i) => {
     const s = BIO?.[i]?.[1] || []
-    return !ST.img && p.wt ? `<p><a class="link" href="https://www.wikitree.com/wiki/${encodeURIComponent(p.wt)}">See the sources on WikiTree</a></p>` : !BIO ? '<p class="sub">Loading the sources…</p>' : s.length ? `<ol>${s.map(([t, u]) => `<li>${esc(t)}${/^https?:/.test(u) ? `<br><a class="link" href="${esc(u)}">Open source</a>` : ''}</li>`).join('')}</ol><p class="sub">${p.st == 'c' ? 'I read each of these.' : 'Listed on this person’s WikiTree profile. I did not open each one.'}</p>` : '<p class="sub">No sources found for this person.</p>'
+    return (!ST.img || p.far) && p.wt ? `<p><a class="link" href="https://www.wikitree.com/wiki/${encodeURIComponent(p.wt)}">See the sources on WikiTree</a></p>` : !BIO ? '<p class="sub">Loading the sources…</p>' : s.length ? `<ol>${s.map(([t, u]) => `<li>${esc(t)}${/^https?:/.test(u) ? `<br><a class="link" href="${esc(u)}">Open source</a>` : ''}</li>`).join('')}</ol><p class="sub">${p.st == 'c' ? 'I read each of these.' : 'Listed on this person’s WikiTree profile. I did not open each one.'}</p>` : '<p class="sub">No sources found for this person.</p>'
   },
   Notes: p => (p.fc?.length ? '<h3>Fact check</h3>' + p.fc.map(t => `<p>${esc(t)}</p>`).join('') : '<p class="sub">The fact check raised nothing about this person.</p>') + (p.a?.length ? `<h3>Also written as</h3><p>${p.a.map(esc).join(', ')}</p>` : '')
 }
@@ -244,7 +246,7 @@ const timeline = () => {
     wire(el); return
   }
   const by = {}; P.forEach((p, i) => events(p).forEach(e => { if (Math.floor(e.y / 100) * 100 == cent) (by[e.y] ||= []).push([i, e]) }))
-  el.innerHTML = `<div class="chips">${[1500, 1600, 1700, 1800, 1900, 2000].map(c => `<button data-cent="${c}" aria-pressed="${c == cent}">${c}s</button>`).join('')}</div>`
+  el.innerHTML = `<div class="chips">${[...new Set(P.flatMap(p => events(p).map(e => Math.floor(e.y / 100) * 100)))].filter(c => c >= 0).sort((a, b) => a - b).map(c => `<button data-cent="${c}" aria-pressed="${c == cent}">${c ? c + 's' : 'Before 100'}</button>`).join('')}</div>`
     + Object.keys(by).sort().map(y => `<div class="yrs"><b>${y}</b><div>${by[y].map(([i, e]) => row(i, `${e.k}${e.b ? ', ' + e.b : ''}`)).join('')}</div></div>`).join('')
 }
 
@@ -307,7 +309,7 @@ const fitMap = z => { z.min = Math.max(z.w / 360, z.h / 300); const [x, y] = mer
 const summary = () => {
   const link = t => esc(t).replace(/\[([^|\]]+)\|(\w+)\]/g, (m, a, b) => b == 'royal' ? `<button class="link" data-royal>${a}</button>` : `<button class="link" data-p="${b}">${a}</button>`)
   $('sum').innerHTML = '<h1>The Hamm family</h1>' + ST.chapters.map((c, i) => `<section id="ch${i}"><span class="k">${esc(c.k)}</span><h2>${esc(c.t)}</h2>${c.i != null && ST.img ? `<figure><button data-r="${c.i}" aria-label="Open the record"><img data-i="${c.i}" alt="${esc(c.c)}"></button><figcaption>${esc(c.c)}</figcaption></figure>` : ''}${c.b.map(t => `<p>${link(t)}</p>`).join('')}</section>`).join('')
-    + `<section id="ch${ST.chapters.length}"><span class="k">Fact check</span><h2>How sure is this?</h2><div class="facts">${[['v', 'from your tree, matched to WikiTree'], ['w', 'more, added from WikiTree'], ...(ST.stat.c ? [['c', 'shown by a certificate']] : []), ['', 'not confirmed yet'], ['x', 'doubtful']].map(([k, t]) => `<div><b>${ST.stat[k].toLocaleString()}</b><span>${t}</span></div>`).join('')}</div>
+    + `<section id="ch${ST.chapters.length}"><span class="k">Fact check</span><h2>How sure is this?</h2><div class="facts">${[['v', 'from your tree, matched to WikiTree'], ['w', 'more, added from WikiTree'], ...(ST.stat.c ? [['c', 'shown by a certificate']] : []), ['', 'not confirmed yet'], ['x', 'doubtful'], ['m', 'too early to prove']].map(([k, t]) => `<div><b>${(ST.stat[k] || 0).toLocaleString()}</b><span>${t}</span></div>`).join('')}</div>
     <p>A match means a WikiTree profile agrees with your tree on name, dates and family. It does not mean I read the original record. The links below look wrong. Everyone behind them is marked doubtful.</p>${ST.bad.map(i => row(i)).join('')}
     <p style="margin-top:22px">Biographies and scans come from WikiTree and its volunteers. Map points are the town or parish, not the exact address.</p></section>`
   wire($('sum'))
@@ -317,8 +319,10 @@ const summary = () => {
 }
 const royal = () => {
   cur = -1; pick = -1
-  const old = ([n, b, d, w]) => { const t = `<span class="av s" aria-hidden="true">${esc(initials(n))}</span><span><b>${esc(n)}</b>${b || d ? `<small>${b || '?'} – ${d || '?'}</small>` : ''}</span>`; return w ? `<a class="row" style="text-decoration:none" href="https://www.wikitree.com/wiki/${encodeURIComponent(w)}">${t}</a>` : `<div class="row" style="cursor:default">${t}</div>` }
-  show(`<h2>Your royal lines</h2><p class="sub" style="margin:10px 0 14px">The older part of each line comes from published research. I did not read the original papers.</p>${ST.royal.map((r, i) => `<details${i ? '' : ' open'} style="margin:0 0 14px"><summary>${esc(r.t)}</summary><p class="sub">${r.low.length + r.high.length - 1} generations back</p><p style="margin:8px 0">${esc(r.p)}</p><p><a class="link" href="${r.src[1]}">${esc(r.src[0])}</a></p>${[...r.high].reverse().map(old).join('')}${[...r.low].reverse().map(j => row(j)).join('')}</details>`).join('')}`)
+  const sure = i => ({x: ' · uncertain link', m: ' · too early to prove'})[P[i].st] || (P[i].fc?.some(t => t.includes('Anne Couvent')) ? ' · one gap' : '')
+  const all = P.map((p, i) => i).filter(i => P[i].k).sort((a, b) => (P[b].by || P[b].dy) - (P[a].by || P[a].dy))
+  show(`<h2>Your royal lines</h2><p class="sub" style="margin:10px 0 14px">The older part of each line comes from published research and WikiTree. I did not read the original papers.</p>${ST.royal.map((r, i) => `<details${i ? '' : ' open'} style="margin:0 0 14px"><summary>${esc(r.t)}</summary><p class="sub">${r.low.length - 1} generations back</p><p style="margin:8px 0">${esc(r.p)}</p><p><a class="link" href="${r.src[1]}">${esc(r.src[0])}</a></p>${[...r.low].reverse().map(j => row(j)).join('')}</details>`).join('')}
+    <details style="margin:0 0 14px"><summary>${all.length} kings, queens and emperors</summary><p class="sub" style="margin:8px 0">The best-known rulers behind these lines, newest first. They are gold in the tree. “One gap” means the line runs only through Anne Couvent.</p>${all.map(i => row(i, `${life(P[i])} · ${P[i].g} generations back${sure(i)}`)).join('')}</details>`)
 }
 
 /* ---------- search ---------- */
@@ -338,7 +342,7 @@ const opts = (id, label, l, v) => `<select id="${id}" aria-label="${label}">${l.
 const tools = () => {
   const zoom = '<div class="zoom pill"><button data-zoom="0.67" aria-label="Zoom out">−</button><span id="pct"></span><button data-zoom="1.5" aria-label="Zoom in">+</button></div>'
   $('mid').innerHTML = view == 'artifacts' && ST.img ? seg(['Gallery', 'Index'], galMode) : view == 'timeline' ? seg(['Stories', 'All events'], tlMode) : ''
-  $('tools').innerHTML = view == 'tree' ? opts('depth', 'Generations shown', [[99, maxG + ' generations'], [5, '5 generations'], [8, '8 generations'], [12, '12 generations']], depth) + opts('tone', 'Colour', [['family', 'By family'], ['proof', 'By proof']], tone) + zoom
+  $('tools').innerHTML = view == 'tree' ? opts('depth', 'Generations shown', [[99, maxG + ' generations'], [5, '5 generations'], [8, '8 generations'], [12, '12 generations'], [19, '19 generations'], [30, '30 generations']], depth) + opts('tone', 'Colour', [['family', 'By family'], ['proof', 'By proof']], tone) + zoom
     : view == 'places' ? opts('years', 'Years', [['all', 'All years'], ['0-1599', 'Before 1600'], ['1600-1699', '1600s'], ['1700-1799', '1700s'], ['1800-1899', '1800s'], ['1900-2100', '1900s on']], years) + opts('jump', 'Region', [['', 'Go to'], ['47.3,-67.5,26', 'Québec and Maine'], ['47.5,1,14', 'France'], ['52.3,-1,8', 'England'], ['54.1,19,5', 'Vistula Delta'], ['47.4,35.2,6', 'South Russia'], ['-33.8,151,4', 'Sydney'], ['30,0,360', 'Whole world']], '') + zoom
     : view == 'artifacts' ? opts('kind', 'Kind of record', [['All', `All ${REC.length}`], ...Object.entries(REC.reduce((o, r) => (o[r[2]] = (o[r[2]] || 0) + 1, o), {})).sort((a, b) => b[1] - a[1]).map(([k, n]) => [k, `${k} (${n})`])], kind) + (galMode == 'Gallery' && ST.img ? zoom : '') : ''
   pct()
