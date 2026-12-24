@@ -519,7 +519,8 @@
    ],
    "fc": [
     "A family photo is captioned Ellen Thomas and puts her in this generation, which fits.",
-    "Her dates come from an Ancestry family tree."
+    "Her dates come from an Ancestry family tree.",
+    "Relatives in Victoria: possible, not shown. Joseph Dunning, 31, and Jane, 27, landed at Port Phillip from the Osprey in March 1849 with Charles, 9, Thomas, 2, and a baby. They were in Melbourne until 1854 and later settled at Balmattum, near Euroa. He could be Ellen’s brother, but no record seen gives his birthplace or parents."
    ]
   },
   {
@@ -2052,6 +2053,14 @@
     [
      "Looking for the father of John Green (RootsChat)",
      "https://www.rootschat.com/forum/index.php?topic=225703.0"
+    ],
+    [
+     "Passenger index, Osprey, March 1849 (Public Record Office Victoria, VPRS 14, book 4A, page 38)",
+     "https://prov.vic.gov.au/"
+    ],
+    [
+     "Obituary of Mrs Crilly, born a Dunning aboard the Osprey, Euroa Gazette, 5 January 1915",
+     "https://trove.nla.gov.au/newspaper/article/153574515"
     ]
    ]
   ],
@@ -2136,7 +2145,8 @@
   "37": [
    "An online tree gives his parents as Demetrii Sullivan and Margrita Hanley. His marriage certificate names Bernard Sullivan and Mary Creegan, so that baptism belongs to someone else.",
    "Checked again in December 2026. The New South Wales archives catalogue holds two files for him under any spelling tried: his probate, and his estate duty, paid on 8 March 1888. No newspaper notice, court case, inquest or crew list was found. Nothing found contradicts his certificates.",
-   "New lead: a published history says the garrison orders of 31 December 1872 name every man of the disbanded infantry, 5 officers and 131 others, each due six months’ pay. If Dominick is on that list, he was in the infantry. No copy has been found online."
+   "New lead: a published history says the garrison orders of 31 December 1872 name every man of the disbanded infantry, 5 officers and 131 others, each due six months’ pay. If Dominick is on that list, he was in the infantry. No copy has been found online.",
+   "Other possible arrivals: two more steerage passengers came to Sydney by coastal steamer. A D. Sullivan came from Maryborough, Queensland, on the Alexander, on a list dated 11 March 1868. A D. O’Sullivan came from Brisbane on the Lady Young, on a list dated 28 November 1868. Neither list gives a first name, age or birthplace, so neither can be tied to him."
   ],
   "21": [
    "His partners are now better known. Sydney Frederick Ford was born in Newtown, Sydney, on 10 February 1882, according to WikiTree. His notice in the Sydney Morning Herald of 20 May 1943 calls him “of D. S. Ford Printers”. George Raynor Ford died at 20 Burlington Road, Homebush, on 24 July 1949."
@@ -2412,6 +2422,14 @@
     9
    ],
    "x": "Alban Sullivan joined the Volunteer Defence Corps, Australia’s home guard, in May 1941 and served until September 1945. His battalion helped to run the coastal guns at North Head."
+  },
+  {
+   "y": "1849",
+   "t": "Born off the Cape",
+   "p": [
+    "+4"
+   ],
+   "x": "A Dunning baby, later named Fanny, was born at sea on the Osprey near the Cape of Good Hope in February 1849. Her parents settled in Victoria. They may be the relatives Ellen Dunning had there, but no record found proves it."
   }
  ]
 }
