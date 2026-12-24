@@ -197,10 +197,22 @@
      "Australian War Memorial, series AWM1",
      "https://www.awm.gov.au/collection/C247186"
     ],
-    ["Army Museum of New South Wales: Henry Green, first man of the 1871 artillery", "https://www.armymuseumnsw.com.au/Henry_Green.php"],
-    ["Army Museum of New South Wales: Alfred Heathcote, captain in the 1871 infantry", "https://www.armymuseumnsw.com.au/Alfred_Heathcote.php"],
-    ["Service book of the New South Wales Artillery, 1874 to 1903 (AWM1, 9/4)", "https://www.awm.gov.au/collection/C2613676"],
-    ["Military marriage, birth and baptism registers on microfilm (AWM1, 1/1 to 1/6)", "https://www.awm.gov.au/collection/LIB148250"],
+    [
+     "Army Museum of New South Wales: Henry Green, first man of the 1871 artillery",
+     "https://www.armymuseumnsw.com.au/Henry_Green.php"
+    ],
+    [
+     "Army Museum of New South Wales: Alfred Heathcote, captain in the 1871 infantry",
+     "https://www.armymuseumnsw.com.au/Alfred_Heathcote.php"
+    ],
+    [
+     "Service book of the New South Wales Artillery, 1874 to 1903 (AWM1, 9/4)",
+     "https://www.awm.gov.au/collection/C2613676"
+    ],
+    [
+     "Military marriage, birth and baptism registers on microfilm (AWM1, 1/1 to 1/6)",
+     "https://www.awm.gov.au/collection/LIB148250"
+    ],
     [
      "Captain Blethen and the steamship Nevada (Maritime Heritage Project)",
      "https://maritimeheritage.org/captains/blethenJH.html"
@@ -343,7 +355,7 @@
  ],
  "chapters": [
   {
-   "at": 7,
+   "at": 8,
    "k": "Sydney · 1872",
    "t": "A soldier from Louth, a servant from Cavan",
    "b": [

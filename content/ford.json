@@ -109,6 +109,11 @@
    50.93,
    -0.27,
    "Henfield"
+  ],
+  "Cerne Abbas, Dorset, England": [
+   50.81,
+   -2.476,
+   "Cerne Abbas"
   ]
  },
  "edit": {
@@ -209,6 +214,49 @@
    "fc": [
     "Her death notice in the Sydney Morning Herald names Alice, Mrs W. L. Ford, among her children.",
     "Her birth date comes from an Ancestry family tree."
+   ]
+  },
+  "107": {
+   "dy": 1871,
+   "d": [
+    [
+     "7 Mar 1871",
+     "Sydney, New South Wales, Australia"
+    ]
+   ]
+  },
+  "169": {
+   "st": "c",
+   "by": 1763,
+   "b": [
+    [
+     "1763",
+     "Lyme Regis, Dorset, England"
+    ]
+   ],
+   "d": [
+    [
+     "1841",
+     "Lyme Regis, Dorset, England"
+    ]
+   ]
+  },
+  "170": {
+   "st": "c"
+  },
+  "266": {
+   "st": "r",
+   "b": [
+    [
+     "before 15 September 1724",
+     "Cerne Abbas, Dorset, England"
+    ]
+   ]
+  },
+  "258": {
+   "st": "x",
+   "fc": [
+    "Doubtful link. She was entered as the Mary baptised at Shapwick, Dorset, on 16 July 1733, daughter of John and Frances Hancock. The same register has Mary, daughter of John and Frances Hancock, buried on 25 October 1733, so that child died as a baby."
    ]
   }
  },
@@ -1295,6 +1343,32 @@
    "st": "w",
    "fc": [],
    "wt": "Ashefolde-1"
+  },
+  {
+   "n": "Robert Coombs",
+   "s": "M",
+   "g": 10,
+   "c": 266,
+   "st": "r",
+   "b": [],
+   "d": [],
+   "fc": [
+    "The Cerne Abbas register names him as George’s father in 1724. It does not name the mother.",
+    "He is probably the Robert Coombs baptised there on 4 March 1688, son of Thomas. He would have been 36 when George was born. The village had several Coombs families, so this is not proved.",
+    "Two other sons of a Robert Coombs were baptised there: Robert in 1716 and Philip in 1718. Philip was buried in July 1719."
+   ]
+  },
+  {
+   "n": "Thomas Coombs",
+   "s": "M",
+   "g": 11,
+   "c": "+52",
+   "st": "",
+   "b": [],
+   "d": [],
+   "fc": [
+    "Probable father of Robert, not proven. The Cerne Abbas register lists three children of a Thomas Coombs: Grace in 1683, Mary in 1685 and Robert in 1688."
+   ]
   }
  ],
  "bios": {
@@ -1477,6 +1551,116 @@
      "https://trove.nla.gov.au/newspaper/article/17609617"
     ]
    ]
+  ],
+  "107": [
+   [
+    "George Henry Stevens was in the lime and cement trade at Lyme Regis in Dorset. In 1826 the firm of W. and G. H. Stevens advertised lime from two works, one at Lyme and one on the Regent’s Canal in Hackney, London. The 1830 directory lists him at the Blue Lias Lime Works. It also lists him as a grocer and china dealer in Church Street, the same street as his wife’s family, the Pooles.",
+    "The Hackney works, run by Stevens, Page and Co. in 1828, were sold in January 1833. He later took his family to Sydney. They were there by November 1853, when his daughter Catharine married.",
+    "In May 1854 he became the first postmaster of St Leonards, now North Sydney, on £12 a year. He gave it up in 1870 because of poor health.",
+    "He died on 7 March 1871, aged 68, at his son’s home in Lower Fort Street, Sydney."
+   ],
+   [
+    [
+     "The cement industry in Lyme (Lyme Regis Museum)",
+     "https://www.lymeregismuseum.co.uk/lrm/wp-content/uploads/2021/08/6_cement_industry_in_lyme_4th_edition_Jan_2021.pdf"
+    ],
+    [
+     "Blue Lias Cement Works, Hackney (cementkilns.co.uk)",
+     "https://www.cementkilns.co.uk/ck_ragbag.html"
+    ],
+    [
+     "Lyme Regis Trade Directory, 1823–1903 (Lyme Regis Museum research team)",
+     "https://www.lymeregismuseumresearchteam.co.uk/_files/ugd/392773_1b8a102279d04c60bbcd8619c1f5164c.pdf"
+    ],
+    [
+     "North Sydney Post Office (Wikipedia)",
+     "https://en.wikipedia.org/wiki/North_Sydney_Post_Office"
+    ],
+    [
+     "Death notice of George Henry Stevens, Sydney Morning Herald, 24 March 1871",
+     "https://trove.nla.gov.au/newspaper/article/13209657"
+    ]
+   ]
+  ],
+  "108": [
+   [
+    "Sarah Poole was baptised at the Independent Chapel in Lyme Regis on 27 March 1800, a daughter of William and Catherine Poole. Her parents kept a shop and lodging house in Church Street, and her husband George Henry Stevens had a shop in the same street in 1830.",
+    "She moved to Sydney with her family and outlived her husband by ten years. She died on 6 August 1881 on the North Shore."
+   ],
+   [
+    [
+     "Lyme Regis Independent Chapel baptisms (Dorset OPC)",
+     "https://www.opcdorset.org/LymeRegisFiles/LymeRegisIndependentBaps.htm"
+    ],
+    [
+     "Lyme Regis Trade Directory, 1823–1903 (Lyme Regis Museum research team)",
+     "https://www.lymeregismuseumresearchteam.co.uk/_files/ugd/392773_1b8a102279d04c60bbcd8619c1f5164c.pdf"
+    ]
+   ]
+  ],
+  "169": [
+   [
+    "William Poole lived in Church Street, Lyme Regis, from about 1783. He married Catherine Coombs in 1792. They ran a grocer’s shop, an ironmonger’s and a lodging house, and he also dealt in wine and corn from a building called Bank House.",
+    "In 1818 he built Summerhill House for the town’s growing tourist trade. It was a gamble on borrowed money. He took a second mortgage in the 1830s, and the year after he died the house went to the lender.",
+    "He was buried with his wife in Lyme churchyard in 1841. The family left town soon afterwards, but Pooles Court in Church Street still has their name."
+   ],
+   [
+    [
+     "Bank House, Lyme Regis: the Poole family (Lyme Regis Museum research team)",
+     "https://www.lymeregismuseumresearchteam.co.uk/_files/ugd/392773_70ed816cc7384091a67ff471eae5a229.pdf"
+    ],
+    [
+     "Lyme Regis Trade Directory, 1823–1903 (Lyme Regis Museum research team)",
+     "https://www.lymeregismuseumresearchteam.co.uk/_files/ugd/392773_1b8a102279d04c60bbcd8619c1f5164c.pdf"
+    ],
+    [
+     "Lyme Regis Independent Chapel baptisms (Dorset OPC)",
+     "https://www.opcdorset.org/LymeRegisFiles/LymeRegisIndependentBaps.htm"
+    ]
+   ]
+  ],
+  "170": [
+   [
+    "Catherine Coombs married William Poole in 1792 and ran a shop and lodging house with him in Church Street, Lyme Regis. Their son George Coombs Poole, born in 1796, was given her family name. She is buried with William in the parish churchyard."
+   ],
+   [
+    [
+     "Bank House, Lyme Regis: the Poole family (Lyme Regis Museum research team)",
+     "https://www.lymeregismuseumresearchteam.co.uk/_files/ugd/392773_70ed816cc7384091a67ff471eae5a229.pdf"
+    ],
+    [
+     "Lyme Regis Independent Chapel baptisms (Dorset OPC)",
+     "https://www.opcdorset.org/LymeRegisFiles/LymeRegisIndependentBaps.htm"
+    ]
+   ]
+  ],
+  "266": [
+   [
+    "George Coombs was baptised at Cerne Abbas in Dorset on 15 September 1724, son of Robert. He became a saddler at Axminster, about 40 km away in Devon.",
+    "His will was proved in London on 17 June 1802, two months after he died."
+   ],
+   [
+    [
+     "Cerne Abbas baptisms, 1700–1749 (Dorset OPC)",
+     "https://www.opcdorset.org/CerneAbbasFiles/CerneAbbasBaps1700-1749PR.htm"
+    ],
+    [
+     "Coombs wills at The National Archives (Combs &c. Research Group)",
+     "https://combs-families.org/combs/records/england/wills.htm"
+    ]
+   ]
+  ],
+  "165": [
+   [
+    "William Godwin of Little Faringdon married Susanna Cook by banns at Langford on 21 October 1775. The vicar wrote the name Godwyn, but he signed it Godwin.",
+    "A 1798 land record lists him as a tenant at Little Faringdon. He was buried at Langford in 1804 and his will was proved in 1805."
+   ],
+   [
+    [
+     "William Godwin (WikiTree)",
+     "https://www.wikitree.com/wiki/Godwin-2604"
+    ]
+   ]
   ]
  },
  "addbio": {
@@ -1540,6 +1724,21 @@
      "https://trove.nla.gov.au/newspaper/article/70593365"
     ]
    ]
+  ],
+  "+52": [
+   [
+    "Robert Coombs lived at Cerne Abbas in Dorset. His son George was baptised there on 15 September 1724 and later settled at Axminster in Devon."
+   ],
+   [
+    [
+     "Cerne Abbas baptisms, 1700–1749 (Dorset OPC)",
+     "https://www.opcdorset.org/CerneAbbasFiles/CerneAbbasBaps1700-1749PR.htm"
+    ],
+    [
+     "Cerne Abbas baptisms, 1653–1699 (Dorset OPC)",
+     "https://www.opcdorset.org/CerneAbbasFiles/CerneAbbasBaps1653-1699PR.htm"
+    ]
+   ]
   ]
  },
  "note": {
@@ -1558,6 +1757,35 @@
   ],
   "2382": [
    "The marriage notice calls her the eldest daughter of John Thomas of Forest Lodge, Sydney."
+  ],
+  "107": [
+   "Death corrected from 1876 to 7 March 1871. Two Sydney newspapers printed the notice, and his age of 68 fits a birth in 1803.",
+   "The Lyme lime burner and the Sydney postmaster are almost certainly one man. The full name is the same, he married a Poole of Lyme, and Catharine was born at Lyme.",
+   "His ship and the year he sailed have not been found.",
+   "An Ancestry tree says he was baptised at Downham in Cambridgeshire, not born at Camberwell. I have not seen the register.",
+   "His youngest son Henry married Mary Anne Fogg at St Leonards in September 1866. The notice calls his father the postmaster."
+  ],
+  "169": [
+   "Lyme Regis Museum’s research gives his years as 1763 to 1841. The family tree had 21 March 1841 for his death.",
+   "He and Catherine are confirmed as Sarah’s parents by her baptism at the Independent Chapel in March 1800."
+  ],
+  "170": [
+   "Her son’s name, George Coombs Poole, supports George Coombs of Axminster as her father."
+  ],
+  "266": [
+   "A will of George Coombs, saddler of Axminster, was proved on 17 June 1802 (PROB 11/1376). That fits his death on 23 April 1802. The will may name his children, but it has not been read yet."
+  ],
+  "255": [
+   "An Ancestry index has a John Lovesy born at Hampnett in 1763 to John Lovesy and Anne Brayne, which supports this couple."
+  ],
+  "159": [
+   "His ship, the Royal Admiral, took 181 days. Of the 300 prisoners on board, 43 died."
+  ],
+  "160": [
+   "Her ship, the William Pitt, took 223 days and stopped at the Cape of Good Hope while a British fleet was taking it from the Dutch."
+  ],
+  "161": [
+   "The Atlas left Portsmouth on 23 January 1816 with 194 men, after a delay from bad winds and dysentery. Seven died on the way."
   ]
  },
  "stories": [
@@ -1636,6 +1864,33 @@
     2382
    ],
    "x": "On 10 July 1878 John Kerr, whose father Henry lived at Strawberry Hill, married Annetta Thomas of Forest Lodge. They were Beatrice Ford’s grandparents."
+  },
+  {
+   "y": "1800",
+   "t": "Fever on the Royal Admiral",
+   "p": [
+    159
+   ],
+   "x": "William Davis was sent to Sydney on the Royal Admiral, a ship with gaol fever on board. The voyage took 181 days. Of the 300 prisoners, 43 died, and so did the surgeon. William landed alive on 20 November 1800."
+  },
+  {
+   "y": "1818",
+   "t": "The grocer’s gamble",
+   "p": [
+    169,
+    170
+   ],
+   "x": "William Poole, a grocer in Lyme Regis, borrowed heavily to build Summerhill House for the new seaside tourists. It never paid off. He died in 1841, and the next year the lender took the house."
+  },
+  {
+   "y": "1854",
+   "t": "The first postmaster of North Sydney",
+   "p": [
+    107,
+    108,
+    66
+   ],
+   "x": "George Henry Stevens had made lime and cement at Lyme Regis and in London. In May 1854 he opened the first post office at St Leonards, now North Sydney, for £12 a year. He kept it until his health failed in 1870."
   }
  ]
 }
