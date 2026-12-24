@@ -26,6 +26,7 @@ for i,e in FD['edit'].items():P[int(i)].update(e)
 for i,n in FD['note'].items():P[int(i)]['fc']=P[int(i)]['fc']+n
 L.update({k:v for k,v in FD['places'].items() if k not in L})
 X.setdefault('bios',{}).update({**FD['bios'],**{str(fx(i)):b for i,b in FD['addbio'].items()}})
+for i,b in X['bios'].items():b[2:]=[1]  # written here, not copied from WikiTree
 X['stories']=X.get('stories',[])+[dict(e,p=[fx(i) for i in e['p']]) for e in FD['stories']]
 for x in X.get('scans',[]):
     if x['file']=='ellen-thomas.webp':x['who']=[n0+4]

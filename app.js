@@ -186,7 +186,7 @@ const strip = l => `<div class="strip">${l.map(r => ST.img ? `<button data-r="${
 const TAB = {
   Story: (p, i) => {
     const b = BIO && (BIO[i] || [[], []]), ev = events(p), wt = `https://www.wikitree.com/wiki/${encodeURIComponent(p.wt)}`
-    return ((!ST.img || p.far) && p.wt && !p.hid ? `<p><a class="link" href="${wt}">Read the biography and sources on WikiTree</a></p>` : b ? b[0].length ? b[0].map(t => `<p>${esc(t)}</p>`).join('') + (p.st == 'c' || !p.wt ? '<p class="sub">Written from records and family papers.</p>' : `<p class="sub">Biography from <a class="link" href="https://www.wikitree.com/wiki/${encodeURIComponent(p.wt)}">WikiTree</a>, in its original language.</p>`) : `<p class="sub">${p.hid ? 'Details of living people are hidden.' : 'Nobody has written a biography for this person yet.'}</p>` : '<p class="sub">Loading the biography…</p>')
+    return ((!ST.img || p.far) && p.wt && !p.hid && !(b && b[2]) ? `<p><a class="link" href="${wt}">Read the biography and sources on WikiTree</a></p>` : b ? b[0].length ? b[0].map(t => `<p>${esc(t)}</p>`).join('') + (b[2] || p.st == 'c' || !p.wt ? '<p class="sub">Written from records and family papers.</p>' : `<p class="sub">Biography from <a class="link" href="https://www.wikitree.com/wiki/${encodeURIComponent(p.wt)}">WikiTree</a>, in its original language.</p>`) : `<p class="sub">${p.hid ? 'Details of living people are hidden.' : 'Nobody has written a biography for this person yet.'}</p>` : '<p class="sub">Loading the biography…</p>')
       + (p.r ? `<h3>Artifacts</h3>${strip(p.r)}` : '')
       + (ev.length ? '<h3>Life events</h3>' + ev.map(e => `<div class="ev"><time>${esc(e.a || 'No date')}</time><div>${e.k}${e.b ? '<br>' + where(e.b, e.c) : ''}</div></div>`).join('') : '')
   },
@@ -199,7 +199,7 @@ const TAB = {
   },
   Sources: (p, i) => {
     const s = BIO?.[i]?.[1] || []
-    return (!ST.img || p.far) && p.wt ? `<p><a class="link" href="https://www.wikitree.com/wiki/${encodeURIComponent(p.wt)}">See the sources on WikiTree</a></p>` : !BIO ? '<p class="sub">Loading the sources…</p>' : s.length ? `<ol>${s.map(([t, u]) => `<li>${esc(t)}${/^https?:/.test(u) ? `<br><a class="link" href="${esc(u)}">Open source</a>` : ''}</li>`).join('')}</ol><p class="sub">${p.st == 'c' ? 'I read each of these.' : 'Listed on this person’s WikiTree profile. I did not open each one.'}</p>` : '<p class="sub">No sources found for this person.</p>'
+    return (!ST.img || p.far) && p.wt && !BIO?.[i]?.[2] ? `<p><a class="link" href="https://www.wikitree.com/wiki/${encodeURIComponent(p.wt)}">See the sources on WikiTree</a></p>` : !BIO ? '<p class="sub">Loading the sources…</p>' : s.length ? `<ol>${s.map(([t, u]) => `<li>${esc(t)}${/^https?:/.test(u) ? `<br><a class="link" href="${esc(u)}">Open source</a>` : ''}</li>`).join('')}</ol><p class="sub">${p.st == 'c' ? 'I read each of these.' : 'Listed on this person’s WikiTree profile. I did not open each one.'}</p>` : '<p class="sub">No sources found for this person.</p>'
   },
   Notes: p => (p.fc?.length ? '<h3>Fact check</h3>' + p.fc.map(t => `<p>${esc(t)}</p>`).join('') : '<p class="sub">The fact check raised nothing about this person.</p>') + (p.a?.length ? `<h3>Also written as</h3><p>${p.a.map(esc).join(', ')}</p>` : '')
 }
