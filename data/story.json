@@ -157,6 +157,15 @@
 "x": "The settlers at Chortitza elected Peter Siemens, a carpenter, as their first district mayor. He served longer than anyone else, was cleared of misusing public money, and received a silver medal in 1839."
 },
 {
+"y": "1804",
+"t": "The girl sentenced to hang",
+"p": [
+157,
+156
+],
+"x": "Mary Geer was a teenager when a Sussex court sentenced her to hang for housebreaking. She was sent to Australia instead. She became number five on the roll of Sydney’s first Baptist church, where she was remembered for snoring through the sermons."
+},
+{
 "y": "1806",
 "t": "Sentenced to hang, sent to Sydney",
 "p": [
@@ -191,6 +200,14 @@
 61
 ],
 "x": "Jacob Buller was about 60 when he moved from Prussia to Russia and took farm no. 9 at Alexanderwohl. His son Benjamin was five."
+},
+{
+"y": "1830",
+"t": "From shop-breaker to sexton",
+"p": [
+156
+],
+"x": "William Davis was once sentenced to death for breaking into a shop. By 1830 he was sexton of St Philip’s, one of Sydney’s oldest churches."
 },
 {
 "y": "1837",
@@ -228,6 +245,16 @@
 2316
 ],
 "x": "John Green, a die sinker’s son, married Ellen Dunning at Harborne in England in 1847. They left for Australia and he became John Thomas. His granddaughter Alice married a Sydney printer."
+},
+{
+"y": "1852",
+"t": "Seven on a Hamburg brig",
+"p": [
+105,
+106,
+66
+],
+"x": "The Stevens family probably reached Sydney from Melbourne on 27 October 1852, on a small German ship called the Reiherstieg. The list has two parents and five children, the same number as the Stevens home in Lyme Regis the year before."
 },
 {
 "y": "1853",
@@ -321,6 +348,14 @@
 29
 ],
 "x": "Martin Hamm, a preacher and brother of David Hamm, was killed with many of his neighbours on 1 December 1919, when Makhno’s men raided Schönau in Zagradovka during the Russian Civil War."
+},
+{
+"y": "1941",
+"t": "Guarding Sydney",
+"p": [
+9
+],
+"x": "Alban Sullivan joined the Volunteer Defence Corps, Australia’s home guard, in May 1941 and served until September 1945. His battalion helped to run the coastal guns at North Head."
 }
 ],
 "chapters": [
