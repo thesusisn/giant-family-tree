@@ -1407,6 +1407,45 @@
      "https://chortitza.org/FB/jcorn.html"
     ]
    ]
+  ],
+  "161": [
+   [
+    "William Faulkner was probably a convict. A man of that name was tried at Warwick, given 14 years and shipped to Sydney on the Atlas, which arrived on 22 July 1816. In 1819 he asked for a shorter sentence.",
+    "Sarah Faulkner, probably his wife, followed on the Lord Wellington in January 1820. Their daughter Elizabeth, born in Birmingham about 1811, would have been about eight.",
+    "From about 1837 to 1844 a William Faulkner kept the Punch Bowl Inn on the Liverpool Road, west of Sydney. Elizabeth and her husband James Davis lived further along the same road.",
+    "He died on 1 May 1853, aged 83, and was buried at St Thomas, Enfield, close to the road."
+   ],
+   [
+    [
+     "William Faulkner, Atlas, 1816 (Convict Records)",
+     "https://convictrecords.com.au/convicts/william-faulkner-52795"
+    ],
+    [
+     "Publicans’ licences and convict papers (NSW State Archives)",
+     "https://search.records.nsw.gov.au/primo-explore/search?vid=61SRA&lang=en_US&query=any,contains,Faulkner%20Punch%20Bowl"
+    ],
+    [
+     "Enfield Anglican cemetery (Australian Cemeteries Index)",
+     "https://austcemindex.com/cemetery.php?id=884"
+    ]
+   ]
+  ],
+  "162": [
+   [
+    "Sarah Faulkner probably came to Sydney as a free woman on the Lord Wellington, a convict ship that arrived on 19 January 1820. The voyage from Ireland took six and a half months.",
+    "In March 1823 a Sarah Faulkner from that ship complained to the Colonial Secretary that she had been falsely accused of selling spirits without a licence. The next year she was assigned a convict servant.",
+    "She died on 19 June 1835, before the first licence found for the Punch Bowl Inn."
+   ],
+   [
+    [
+     "The Lord Wellington, 1820 (Free Settler or Felon)",
+     "https://www.freesettlerorfelon.com/convict_ship_lord_wellington_1820.htm"
+    ],
+    [
+     "Colonial Secretary’s Papers (NSW State Archives)",
+     "https://search.records.nsw.gov.au/primo-explore/search?vid=61SRA&lang=en_US&query=any,contains,Faulkner%20Sarah%20Wellington"
+    ]
+   ]
   ]
  },
  "addbio": {
@@ -1508,13 +1547,14 @@
    "x": "Jacob Buller was about 60 when he moved from Prussia to Russia and took farm no. 9 at Alexanderwohl. His son Benjamin was five."
   },
   {
-   "y": "1838",
+   "y": "1837",
    "t": "The Punch Bowl Inn",
    "p": [
     161,
+    162,
     104
    ],
-   "x": "A William Faulkner ran the Punch Bowl Inn on the Liverpool Road near Sydney. He may be Elizabeth’s father: she lived on the same road, and her father is buried beside it at Enfield."
+   "x": "William Faulkner ran the Punch Bowl Inn on the Liverpool Road near Sydney until at least 1844. He was probably a convict who came on the Atlas in 1816, and Elizabeth’s father. No record yet proves they are all one man."
   },
   {
    "y": "1853",
