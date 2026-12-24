@@ -7,7 +7,7 @@ const calm = matchMedia('(prefers-reduced-motion:reduce)')
 const isDark = () => getComputedStyle($('panel')).colorScheme.trim() == 'dark' || (document.documentElement.dataset.theme || (matchMedia('(prefers-color-scheme:dark)').matches ? 'dark' : 'light')) == 'dark'
 const LINES = ['Hamm', 'Sullivan', 'Deprey', 'Lausier']
 const HUE = [[214, 190, 160], [160, 205, 158], [160, 190, 218], [218, 166, 176]]
-const STATUS = {v: 'Matched to a WikiTree profile', w: 'Added from WikiTree', x: 'Doubtful link', '': 'Not confirmed yet'}
+const STATUS = {v: 'Matched to a WikiTree profile', w: 'Added from WikiTree', x: 'Doubtful link', c: 'Shown by a certificate', '': 'Not confirmed yet'}
 let P = [], PL = [], REC = [], ST, BIO, kids, view = 'tree', cur = -1, dark = isDark()
 
 /* ---------- people helpers ---------- */
@@ -107,7 +107,7 @@ const layout = () => {
 const shade = c => {
   const p = P[c.i], bg = dark ? [21, 23, 20] : [248, 248, 243]
   let h = HUE[Math.max(0, p.l)], f = p.l < 0 ? .3 : .95 - .045 * c.g
-  if (tone == 'proof') { h = {v: [98, 160, 140], w: [150, 185, 205], x: [222, 128, 88], '': [190, 190, 180]}[p.st]; f = .85 }
+  if (tone == 'proof') { h = {v: [98, 160, 140], w: [150, 185, 205], x: [222, 128, 88], c: [98, 160, 140], '': [190, 190, 180]}[p.st]; f = .85 }
   if (dark) f *= .62
   if (trail.has(c.i)) f = Math.min(1, f + .35)
   return `rgb(${h.map((v, j) => Math.round(bg[j] + (v - bg[j]) * f))})`
@@ -184,7 +184,7 @@ const strip = l => `<div class="strip">${l.map(r => ST.img ? `<button data-r="${
 const TAB = {
   Story: (p, i) => {
     const b = BIO?.[i], ev = events(p), wt = `https://www.wikitree.com/wiki/${encodeURIComponent(p.wt)}`
-    return (!ST.img && p.wt && !p.hid ? `<p><a class="link" href="${wt}">Read the biography and sources on WikiTree</a></p>` : b ? b[0].length ? b[0].map(t => `<p>${esc(t)}</p>`).join('') + `<p class="sub">Biography from <a class="link" href="https://www.wikitree.com/wiki/${encodeURIComponent(p.wt)}">WikiTree</a>, in its original language.</p>` : `<p class="sub">${p.hid ? 'Details of living people are hidden.' : 'Nobody has written a biography for this person yet.'}</p>` : '<p class="sub">Loading the biography…</p>')
+    return (!ST.img && p.wt && !p.hid ? `<p><a class="link" href="${wt}">Read the biography and sources on WikiTree</a></p>` : b ? b[0].length ? b[0].map(t => `<p>${esc(t)}</p>`).join('') + (p.st == 'c' ? '<p class="sub">Written from the certificates and family papers.</p>' : `<p class="sub">Biography from <a class="link" href="https://www.wikitree.com/wiki/${encodeURIComponent(p.wt)}">WikiTree</a>, in its original language.</p>`) : `<p class="sub">${p.hid ? 'Details of living people are hidden.' : 'Nobody has written a biography for this person yet.'}</p>` : '<p class="sub">Loading the biography…</p>')
       + (p.r ? `<h3>Artifacts</h3>${strip(p.r)}` : '')
       + (ev.length ? '<h3>Life events</h3>' + ev.map(e => `<div class="ev"><time>${esc(e.a || 'No date')}</time><div>${e.k}${e.b ? '<br>' + where(e.b, e.c) : ''}</div></div>`).join('') : '')
   },
@@ -197,7 +197,7 @@ const TAB = {
   },
   Sources: (p, i) => {
     const s = BIO?.[i]?.[1] || []
-    return !ST.img && p.wt ? `<p><a class="link" href="https://www.wikitree.com/wiki/${encodeURIComponent(p.wt)}">See the sources on WikiTree</a></p>` : !BIO ? '<p class="sub">Loading the sources…</p>' : s.length ? `<ol>${s.map(([t, u]) => `<li>${esc(t)}${/^https?:/.test(u) ? `<br><a class="link" href="${esc(u)}">Open source</a>` : ''}</li>`).join('')}</ol><p class="sub">Listed on this person’s WikiTree profile. I did not open each one.</p>` : '<p class="sub">No sources found for this person.</p>'
+    return !ST.img && p.wt ? `<p><a class="link" href="https://www.wikitree.com/wiki/${encodeURIComponent(p.wt)}">See the sources on WikiTree</a></p>` : !BIO ? '<p class="sub">Loading the sources…</p>' : s.length ? `<ol>${s.map(([t, u]) => `<li>${esc(t)}${/^https?:/.test(u) ? `<br><a class="link" href="${esc(u)}">Open source</a>` : ''}</li>`).join('')}</ol><p class="sub">${p.st == 'c' ? 'I read each of these.' : 'Listed on this person’s WikiTree profile. I did not open each one.'}</p>` : '<p class="sub">No sources found for this person.</p>'
   },
   Notes: p => (p.fc?.length ? '<h3>Fact check</h3>' + p.fc.map(t => `<p>${esc(t)}</p>`).join('') : '<p class="sub">The fact check raised nothing about this person.</p>') + (p.a?.length ? `<h3>Also written as</h3><p>${p.a.map(esc).join(', ')}</p>` : '')
 }
@@ -230,7 +230,7 @@ const record = (i, list) => {
   vl = list || vl; vi = vl.indexOf(i); const r = REC[i], v = $('viewer')
   const im = $('vimg'); im.removeAttribute('src'); im.alt = r[1]; scan(i).then(u => { if (vl[vi] == i) im.src = u }).catch(() => {}); vz = {k: 1, x: 0, y: 0}; vset()
   $('vcount').textContent = `${vi + 1} / ${vl.length}`; $('vtitle').textContent = r[1]; $('vsrc').textContent = [r[2], r[3]].filter(Boolean).join(' · ')
-  $('vside').innerHTML = `<span class="sub">${esc([r[2], r[3] || 'no date given'].join(' · '))}</span><h2>${esc(r[1])}</h2>${r[6].map(w => row(w)).join('')}<p><a class="link" href="${wtPhoto(r)}">See it on WikiTree</a></p>`
+  $('vside').innerHTML = `<span class="sub">${esc([r[2], r[3] || 'no date given'].join(' · '))}</span><h2>${esc(r[1])}</h2>${r[6].map(w => row(w)).join('')}${r[7] ? `<p><a class="link" href="${wtPhoto(r)}">See it on WikiTree</a></p>` : '<p class="sub">From your own family papers</p>'}`
   if (!v.open) { v.classList.toggle('info', innerWidth > 900); v.showModal() }
 }
 const step = d => record(vl[(vi + d + vl.length) % vl.length])
@@ -307,7 +307,7 @@ const fitMap = z => { z.min = Math.max(z.w / 360, z.h / 300); const [x, y] = mer
 const summary = () => {
   const link = t => esc(t).replace(/\[([^|\]]+)\|(\w+)\]/g, (m, a, b) => b == 'royal' ? `<button class="link" data-royal>${a}</button>` : `<button class="link" data-p="${b}">${a}</button>`)
   $('sum').innerHTML = '<h1>The Hamm family</h1>' + ST.chapters.map((c, i) => `<section id="ch${i}"><span class="k">${esc(c.k)}</span><h2>${esc(c.t)}</h2>${c.i != null && ST.img ? `<figure><button data-r="${c.i}" aria-label="Open the record"><img data-i="${c.i}" alt="${esc(c.c)}"></button><figcaption>${esc(c.c)}</figcaption></figure>` : ''}${c.b.map(t => `<p>${link(t)}</p>`).join('')}</section>`).join('')
-    + `<section id="ch${ST.chapters.length}"><span class="k">Fact check</span><h2>How sure is this?</h2><div class="facts">${[['v', 'from your tree, matched to WikiTree'], ['w', 'more, added from WikiTree'], ['', 'not confirmed yet'], ['x', 'doubtful']].map(([k, t]) => `<div><b>${ST.stat[k].toLocaleString()}</b><span>${t}</span></div>`).join('')}</div>
+    + `<section id="ch${ST.chapters.length}"><span class="k">Fact check</span><h2>How sure is this?</h2><div class="facts">${[['v', 'from your tree, matched to WikiTree'], ['w', 'more, added from WikiTree'], ...(ST.stat.c ? [['c', 'shown by a certificate you ordered']] : []), ['', 'not confirmed yet'], ['x', 'doubtful']].map(([k, t]) => `<div><b>${ST.stat[k].toLocaleString()}</b><span>${t}</span></div>`).join('')}</div>
     <p>A match means a WikiTree profile agrees with your tree on name, dates and family. It does not mean I read the original record. The links below look wrong. Everyone behind them is marked doubtful.</p>${ST.bad.map(i => row(i)).join('')}
     <p style="margin-top:22px">Biographies and scans come from WikiTree and its volunteers. Map points are the town or parish, not the exact address.</p></section>`
   wire($('sum'))

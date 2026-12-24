@@ -10,7 +10,7 @@ await p.goto(u);await p.waitForFunction(()=>document.getElementById('load').hidd
 await p.click('#find');await p.fill('#q','couture');await shot('search');await p.keyboard.press('Enter');await shot('person')
 await p.click('[data-tab=Family]');await shot('family');await p.click('[data-close]')
 for(const v of['artifacts','timeline','places','summary']){await p.click(`#tabs a[href="#${v}"]`);await p.waitForTimeout(v=='places'?1800:300);await shot(v)
- if(v=='artifacts'){await p.click('.art >> nth=5');await shot('viewer');await p.click('#vclose')}
+ if(v=='artifacts'&&await p.waitForSelector('.art',{timeout:1500}).catch(()=>0)){await p.click('.art >> nth=5');await shot('viewer');await p.click('#vclose')}
  if(v=='timeline'){await p.evaluate(()=>document.getElementById('v-timeline').scrollTop=1500);await shot('timeline2');await p.click('[data-seg="All events"]');await shot('events')}
  if(v=='summary'){await p.evaluate(()=>document.getElementById('v-summary').scrollTop=1500);await shot('summary2');await p.evaluate(()=>document.getElementById('v-summary').scrollTop=99999);await shot('summary3');await p.click('[data-royal]',{force:true});await shot('royal')}
  if(v=='places'){await p.click('#find');await p.fill('#q','riviere-ouelle');await p.keyboard.press('Enter');await shot('place')}}

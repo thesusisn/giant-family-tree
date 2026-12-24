@@ -6,6 +6,12 @@ d=json.load(open('work/data3.json'));P=d['p']
 if pub:
     from publish import redact;redact(d)
 L=json.load(open('work/loc.json'));T=json.load(open('work/text.json'));S=json.load(open('work/sel.json'))
+# family papers (private/family.json) stay out of the public build: edits by person index, new people, texts, scans, stories, chapters
+X={} if pub or not os.path.exists('private/family.json') else json.load(open('private/family.json'))
+for i,e in X.get('edit',{}).items():P[int(i)].update(e)
+for e in X.get('add',[]):P.append(dict(dict(b=[],d=[],u=[],by=None,dy=None,sib=[],f=[],a=[],st='c',fc=[]),**e))
+L.update(X.get('places',{}))
+if X:d['s']=dict(collections.Counter(p['st'] for p in P[1:]))
 u=lambda s:(s or '').replace(' ','_')
 by={}
 for i,p in enumerate(P):
@@ -36,6 +42,9 @@ for x in S:
     img[x['ImageName']]=len(R)
     r=min(1,1100/max(int(x['Width']),int(x['Height'])))
     R.append([name(x),t,x['kind'],date(x),round(int(x['Width'])*r),round(int(x['Height'])*r),who,x['ImageName']])
+for x in X.get('scans',[]):
+    for w in x['who']:rec[w].append(len(R))
+    img[x['file']]=len(R);R.append([x['file'],x['t'],x['kind'],x['date'],*x['size'],x['who'],''])
 line('records.json',R)
 rows=[]
 for i,p in enumerate(P):
@@ -48,23 +57,26 @@ for i,p in enumerate(P):
     if rec.get(i):q['r']=rec[i]
     rows.append(q)
 line('people.json',rows);line('places.json',PL)
-if not pub:line('bios.json',[T.get(u(p.get('wt')),[[],[]]) if p['st'] in('v','w') else [[],[]] for p in P])
+B=X.get('bios',{})
+if not pub:line('bios.json',[B[str(i)] if str(i) in B else T.get(u(p.get('wt')),[[],[]]) if p['st'] in('v','w') else [[],[]] for i,p in enumerate(P)])
 st=json.load(open('content/stories.json'));ch=json.load(open('content/chapters.json'))
+st+=X.get('stories',[]);st.sort(key=lambda s:s['y'])
+for c in X.get('chapters',[]):ch.insert(c.pop('at'),c)
 for s in st:
-    miss=[k for k in s['p'] if k not in by];assert not miss,miss
-    s['p']=[by[k] for k in s['p']]
+    miss=[k for k in s['p'] if isinstance(k,str) and k not in by];assert not miss,miss
+    s['p']=[by[k] if isinstance(k,str) else k for k in s['p']]
     if s.get('i'):
         if s['i'] not in img:print('no image',s['i'],[k for k in img if k.startswith(s['i'].rsplit('.',1)[0].rsplit('-',1)[0])][:6]);s.pop('i')
         else:s['i']=img[s['i']]
 for c in ch:
     if c.get('i'):
         assert c['i'] in img,c['i'];c['i']=img[c['i']]
-    c['b']=[re.sub(r'\[([^|\]]+)\|([^\]]+)\]',lambda m:f"[{m[1]}|{by[m[2]]}]",t).replace('{N}',format(len(P)-1,',')).replace('{johann}','[Johann Hamm|7]').replace('{elizabeth}','[Elizabeth Wiens|8]').replace('{royal}','[See the full line|royal]') for t in c['b']]
+    c['b']=[re.sub(r'\[([^|\]]+)\|([^\]]+)\]',lambda m:f"[{m[1]}|{m[2][1:] if m[2][0]=='#' else by[m[2]]}]",t).replace('{N}',format(len(P)-1,',')).replace('{johann}','[Johann Hamm|7]').replace('{elizabeth}','[Elizabeth Wiens|8]').replace('{royal}','[See the full line|royal]') for t in c['b']]
 json.dump(dict(stories=st,chapters=ch,royal=d['royal'],stat=d['s'],bad=d['bad'],img=not pub),open(f'{out}/story.json','w'),ensure_ascii=False,indent=0)
 if not pub:
     import base64
     os.makedirs('private/site/img',exist_ok=True)
     for n in range(0,len(R),20):
-        rows=['"data:image/webp;base64,'+base64.b64encode(open(f'{sys.argv[1]}/{r[0]}','rb').read()).decode()+'"' for r in R[n:n+20]]
+        rows=['"data:image/webp;base64,'+base64.b64encode(open(f'{sys.argv[1]}/{r[0]}' if r[7] else f'private/scans/{r[0]}','rb').read()).decode()+'"' for r in R[n:n+20]]
         open(f'private/site/img/p{n//20}.json','w').write('[\n'+',\n'.join(rows)+'\n]\n')
 print(len(P),'people',len(PL),'places',len(R),'records',{f:os.path.getsize(f'{out}/{f}')//1000 for f in os.listdir(out)})
