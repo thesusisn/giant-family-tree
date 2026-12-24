@@ -183,7 +183,7 @@ const where = (b, c) => c >= 0 ? `<button class="link" data-place="${c}">${esc(b
 const strip = l => `<div class="strip">${l.map(r => ST.img ? `<button data-r="${r}" aria-label="${esc(REC[r][1])}"><img data-i="${r}" alt=""></button>` : `<a class="link" href="${wtPhoto(REC[r])}">${esc(REC[r][1])}</a>`).join('')}</div>`
 const TAB = {
   Story: (p, i) => {
-    const b = BIO?.[i], ev = events(p), wt = `https://www.wikitree.com/wiki/${encodeURIComponent(p.wt)}`
+    const b = BIO && (BIO[i] || [[], []]), ev = events(p), wt = `https://www.wikitree.com/wiki/${encodeURIComponent(p.wt)}`
     return (!ST.img && p.wt && !p.hid ? `<p><a class="link" href="${wt}">Read the biography and sources on WikiTree</a></p>` : b ? b[0].length ? b[0].map(t => `<p>${esc(t)}</p>`).join('') + (p.st == 'c' ? '<p class="sub">Written from the certificates and family papers.</p>' : `<p class="sub">Biography from <a class="link" href="https://www.wikitree.com/wiki/${encodeURIComponent(p.wt)}">WikiTree</a>, in its original language.</p>`) : `<p class="sub">${p.hid ? 'Details of living people are hidden.' : 'Nobody has written a biography for this person yet.'}</p>` : '<p class="sub">Loading the biography…</p>')
       + (p.r ? `<h3>Artifacts</h3>${strip(p.r)}` : '')
       + (ev.length ? '<h3>Life events</h3>' + ev.map(e => `<div class="ev"><time>${esc(e.a || 'No date')}</time><div>${e.k}${e.b ? '<br>' + where(e.b, e.c) : ''}</div></div>`).join('') : '')
@@ -307,7 +307,7 @@ const fitMap = z => { z.min = Math.max(z.w / 360, z.h / 300); const [x, y] = mer
 const summary = () => {
   const link = t => esc(t).replace(/\[([^|\]]+)\|(\w+)\]/g, (m, a, b) => b == 'royal' ? `<button class="link" data-royal>${a}</button>` : `<button class="link" data-p="${b}">${a}</button>`)
   $('sum').innerHTML = '<h1>The Hamm family</h1>' + ST.chapters.map((c, i) => `<section id="ch${i}"><span class="k">${esc(c.k)}</span><h2>${esc(c.t)}</h2>${c.i != null && ST.img ? `<figure><button data-r="${c.i}" aria-label="Open the record"><img data-i="${c.i}" alt="${esc(c.c)}"></button><figcaption>${esc(c.c)}</figcaption></figure>` : ''}${c.b.map(t => `<p>${link(t)}</p>`).join('')}</section>`).join('')
-    + `<section id="ch${ST.chapters.length}"><span class="k">Fact check</span><h2>How sure is this?</h2><div class="facts">${[['v', 'from your tree, matched to WikiTree'], ['w', 'more, added from WikiTree'], ...(ST.stat.c ? [['c', 'shown by a certificate you ordered']] : []), ['', 'not confirmed yet'], ['x', 'doubtful']].map(([k, t]) => `<div><b>${ST.stat[k].toLocaleString()}</b><span>${t}</span></div>`).join('')}</div>
+    + `<section id="ch${ST.chapters.length}"><span class="k">Fact check</span><h2>How sure is this?</h2><div class="facts">${[['v', 'from your tree, matched to WikiTree'], ['w', 'more, added from WikiTree'], ...(ST.stat.c ? [['c', 'shown by a certificate']] : []), ['', 'not confirmed yet'], ['x', 'doubtful']].map(([k, t]) => `<div><b>${ST.stat[k].toLocaleString()}</b><span>${t}</span></div>`).join('')}</div>
     <p>A match means a WikiTree profile agrees with your tree on name, dates and family. It does not mean I read the original record. The links below look wrong. Everyone behind them is marked doubtful.</p>${ST.bad.map(i => row(i)).join('')}
     <p style="margin-top:22px">Biographies and scans come from WikiTree and its volunteers. Map points are the town or parish, not the exact address.</p></section>`
   wire($('sum'))
@@ -416,7 +416,6 @@ Promise.all([get('people.json'), get('places.json'), get('records.json'), get('s
     hover: (z, p, e) => { const i = hitFan(z, p); z.cv.classList.toggle('hit', i >= 0); if (i != hot) { hot = i; z.draw() } tip(i >= 0 && `${esc(P[i].n)}<small>${life(P[i])}</small>`, e) },
     click: (z, p) => { const i = hitFan(z, p); tip(); tab = 'Story'; i >= 0 ? person(i) : close() }})
   fan.min = .1; $('load').hidden = true; route(); document.fonts?.ready.then(() => fan.draw())
-  if (!ST.img) BIO = []
-  else get('bios.json').then(b => { BIO = b; if (cur >= 0) setTab(tab) }).catch(() => { BIO = [] })
+  get('bios.json').then(b => { BIO = b; if (cur >= 0) setTab(tab) }).catch(() => { BIO = [] })
 }).catch(() => { $('load').textContent = 'The tree did not load. Reload the page to try again.' })
 }

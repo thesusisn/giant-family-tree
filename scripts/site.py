@@ -6,8 +6,8 @@ d=json.load(open('work/data3.json'));P=d['p']
 if pub:
     from publish import redact;redact(d)
 L=json.load(open('work/loc.json'));T=json.load(open('work/text.json'));S=json.load(open('work/sel.json'))
-# family papers (private/family.json) stay out of the public build: edits by person index, new people, texts, scans, stories, chapters
-X={} if pub or not os.path.exists('private/family.json') else json.load(open('private/family.json'))
+# facts from family papers: edits by person index, new people, texts, scans, stories, chapters. The public build reads only content/family.json
+F='content/family.json' if pub else 'private/family.json';X=json.load(open(F)) if os.path.exists(F) else {}
 for i,e in X.get('edit',{}).items():P[int(i)].update(e)
 for e in X.get('add',[]):P.append(dict(dict(b=[],d=[],u=[],by=None,dy=None,sib=[],f=[],a=[],st='c',fc=[]),**e))
 L.update(X.get('places',{}))
@@ -59,6 +59,7 @@ for i,p in enumerate(P):
 line('people.json',rows);line('places.json',PL)
 B=X.get('bios',{})
 if not pub:line('bios.json',[B[str(i)] if str(i) in B else T.get(u(p.get('wt')),[[],[]]) if p['st'] in('v','w') else [[],[]] for i,p in enumerate(P)])
+if pub:json.dump(B,open(f'{out}/bios.json','w'),ensure_ascii=False,indent=0)
 st=json.load(open('content/stories.json'));ch=json.load(open('content/chapters.json'))
 st+=X.get('stories',[]);st.sort(key=lambda s:s['y'])
 for c in X.get('chapters',[]):ch.insert(c.pop('at'),c)

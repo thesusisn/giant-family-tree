@@ -149,6 +149,15 @@
 79
 ],
 "x": "Pascal Gendreau, a farmer, married Nathalie Michaud at Sainte-Luce in Frenchville, Maine, on 7 January 1845. In the 1880 census index the family is listed as Shandreau. Their descendants spell it Jandreau."
+},
+{
+"y": "1872",
+"t": "The soldier and the servant",
+"p": [
+37,
+38
+],
+"x": "Dominick Sullivan, a soldier from County Louth, married Margaret McNeil, a servant from County Cavan, at St Patrick’s, Church Hill, in Sydney on 5 September 1872. Both were children of farmers."
 }
 ],
 "chapters": [
@@ -157,7 +166,7 @@
 "t": "How you got here",
 "b": [
 "You come from four families that had nothing to do with each other for most of their history. The Hamms were Mennonites in what is now Ukraine. The Sullivans were in Sydney. The Depreys and Lausiers were French-speaking farmers on the river between Maine and New Brunswick.",
-"This tree holds 2,375 of your direct ancestors. The oldest dates reach back to about 1500. The story below follows the people whose lives left the most behind."
+"This tree holds 2,379 of your direct ancestors. The oldest dates reach back to about 1500. The story below follows the people whose lives left the most behind."
 ]
 },
 {
@@ -206,6 +215,13 @@
 "b": [
 "[Mary Geer|160] was 14 when an English court sentenced her to hang for housebreaking. The sentence was changed to transportation, and she reached Sydney in 1806. She married William Davis, who had come as a convict in 1800. Their son James was born at Parramatta in 1809.",
 "The Lees, Young and Sullivan families joined that line in Sydney later on. English branches behind them reach into Sussex and Cambridgeshire. The link to the baronets of Albyns does not hold up, so it is marked doubtful in the tree."
+]
+},
+{
+"k": "Sydney · 1872",
+"t": "A soldier from Louth, a servant from Cavan",
+"b": [
+"[Dominick Sullivan|37] was a soldier in Sydney and [Margaret McNeil|38] a servant when they married at St Patrick’s, Church Hill, on 5 September 1872. He was from County Louth and she was from County Cavan. The certificate names their parents too: [Bernard Sullivan|2376] and [Mary Creegan|2377], [David McNeil|2378] and [Margaret Fagan|2379]."
 ]
 },
 {
@@ -312,9 +328,10 @@
 "n": 6
 },
 "stat": {
+"": 329,
 "v": 268,
+"c": 6,
 "x": 89,
-"": 331,
 "w": 1687
 },
 "bad": [

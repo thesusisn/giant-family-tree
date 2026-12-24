@@ -1,0 +1,202 @@
+{
+ "places": {
+  "County Louth, Ireland": [
+   53.92,
+   -6.49,
+   "County Louth"
+  ],
+  "County Cavan, Ireland": [
+   53.99,
+   -7.36,
+   "County Cavan"
+  ]
+ },
+ "edit": {
+  "37": {
+   "st": "c",
+   "b": [
+    [
+     "abt 1847–1848",
+     "County Louth, Ireland"
+    ]
+   ],
+   "by": 1848,
+   "a": [
+    "Dominic Sullivan",
+    "Dominck Sullivan (marriage index)"
+   ],
+   "fc": [
+    "Birth year: he was 25 in September 1872 and 27 in April 1875, so he was born about 1847 or 1848.",
+    "No baptism has been found in Louth yet."
+   ]
+  },
+  "38": {
+   "st": "c",
+   "b": [
+    [
+     "abt 1851",
+     "County Cavan, Ireland"
+    ]
+   ],
+   "by": 1851,
+   "a": [
+    "Margaret Sullivan",
+    "Margaret McNeill"
+   ],
+   "fc": [
+    "Birth year: she was 21 in September 1872 and 24 in April 1875. Both fit 1850 or 1851.",
+    "Her baptism, her death and the ship she came on have not been found."
+   ]
+  }
+ },
+ "add": [
+  {
+   "n": "Bernard Sullivan",
+   "s": "M",
+   "g": 6,
+   "c": 37,
+   "l": 1,
+   "fc": [
+    "Known only from the marriage certificate."
+   ]
+  },
+  {
+   "n": "Mary Creegan",
+   "s": "F",
+   "g": 6,
+   "c": 37,
+   "l": 1,
+   "a": [
+    "Mary Cregan"
+   ],
+   "fc": [
+    "Known only from the marriage certificate."
+   ]
+  },
+  {
+   "n": "David McNeil",
+   "s": "M",
+   "g": 6,
+   "c": 38,
+   "l": 1,
+   "a": [
+    "David McNeill"
+   ],
+   "fc": [
+    "Known only from the marriage certificate."
+   ]
+  },
+  {
+   "n": "Margaret Fagan",
+   "s": "F",
+   "g": 6,
+   "c": 38,
+   "l": 1,
+   "a": [
+    "Margaret Fegan"
+   ],
+   "fc": [
+    "Known only from the marriage certificate."
+   ]
+  }
+ ],
+ "bios": {
+  "37": [
+   [
+    "Dominick Sullivan was born in County Louth, Ireland, in the late 1840s, the son of a farmer, Bernard Sullivan, and Mary Creegan.",
+    "By 1872 he was a soldier in Sydney. He married Margaret McNeil, a servant from County Cavan, at St Patrick’s, Church Hill, on 5 September 1872. Both had been single. In 1875 he was working as a labourer. His regiment is not known."
+   ],
+   [
+    [
+     "NSW marriage certificate 755/1872",
+     ""
+    ],
+    [
+     "NSW birth certificate 1219/1875 (their son William)",
+     ""
+    ]
+   ]
+  ],
+  "38": [
+   [
+    "Margaret McNeil was born in County Cavan, Ireland, about 1851. Her parents were David McNeil, a farmer, and Margaret Fagan.",
+    "She was a 21-year-old servant in Sydney when she married the soldier Dominick Sullivan at St Patrick’s, Church Hill, on 5 September 1872."
+   ],
+   [
+    [
+     "NSW marriage certificate 755/1872",
+     ""
+    ],
+    [
+     "NSW birth certificate 1219/1875 (their son William)",
+     ""
+    ]
+   ]
+  ],
+  "2376": [
+   [
+    "Bernard Sullivan was a farmer. His son Dominick’s marriage certificate names him in 1872 as the husband of Mary Creegan."
+   ],
+   [
+    [
+     "NSW marriage certificate 755/1872",
+     ""
+    ]
+   ]
+  ],
+  "2377": [
+   [
+    "Mary Creegan is named as Dominick Sullivan’s mother on his marriage certificate in 1872."
+   ],
+   [
+    [
+     "NSW marriage certificate 755/1872",
+     ""
+    ]
+   ]
+  ],
+  "2378": [
+   [
+    "David McNeil was a farmer. His daughter Margaret’s marriage certificate names him in 1872 as the husband of Margaret Fagan."
+   ],
+   [
+    [
+     "NSW marriage certificate 755/1872",
+     ""
+    ]
+   ]
+  ],
+  "2379": [
+   [
+    "Margaret Fagan is named as Margaret McNeil’s mother on her marriage certificate in 1872."
+   ],
+   [
+    [
+     "NSW marriage certificate 755/1872",
+     ""
+    ]
+   ]
+  ]
+ },
+ "stories": [
+  {
+   "y": "1872",
+   "t": "The soldier and the servant",
+   "p": [
+    37,
+    38
+   ],
+   "x": "Dominick Sullivan, a soldier from County Louth, married Margaret McNeil, a servant from County Cavan, at St Patrick’s, Church Hill, in Sydney on 5 September 1872. Both were children of farmers."
+  }
+ ],
+ "chapters": [
+  {
+   "at": 6,
+   "k": "Sydney · 1872",
+   "t": "A soldier from Louth, a servant from Cavan",
+   "b": [
+    "[Dominick Sullivan|#37] was a soldier in Sydney and [Margaret McNeil|#38] a servant when they married at St Patrick’s, Church Hill, on 5 September 1872. He was from County Louth and she was from County Cavan. The certificate names their parents too: [Bernard Sullivan|#2376] and [Mary Creegan|#2377], [David McNeil|#2378] and [Margaret Fagan|#2379]."
+   ]
+  }
+ ]
+}
