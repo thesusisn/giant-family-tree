@@ -1,6 +1,4 @@
-"""Hide living people, then write data/tree.json, index.html and work/poster.html.
-
-Reads work/data3.json (page) and work/data2.json (poster), which stay private.
+"""Hide living people. Run on its own, it writes work/poster.html from work/data2.json, which stays private.
 Anyone within 4 generations with no recorded death is treated as living.
 """
 import json
@@ -19,8 +17,5 @@ def page(d, tpl, out):
     n = format(len(d['p']) - 1, ',')
     open(out, 'w').write(open(tpl).read().replace('__DATA__', s).replace('__N__', n))
 
-d = redact(json.load(open('work/data3.json')))
-json.dump(d, open('data/tree.json', 'w'), ensure_ascii=False, indent=0)
-page(d, 'templates/page.html', 'index.html')
-page(redact(json.load(open('work/data2.json'))), 'templates/poster.html', 'work/poster.html')
-print('hidden:', sum(p.get('hid', 0) for p in d['p']))
+if __name__ == '__main__':
+    page(redact(json.load(open('work/data2.json'))), 'templates/poster.html', 'work/poster.html')
