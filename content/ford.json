@@ -1,0 +1,489 @@
+{
+ "places": {
+  "Mosman, New South Wales, Australia": [
+   -33.829,
+   151.244,
+   null
+  ],
+  "Surry Hills, New South Wales, Australia": [
+   -33.885,
+   151.212,
+   null
+  ],
+  "Finvoy, County Antrim, Ireland": [
+   55.0,
+   -6.5,
+   "Finvoy"
+  ],
+  "Seaforde, County Down, Ireland": [
+   54.32,
+   -5.83,
+   "Seaforde"
+  ],
+  "Harborne, Staffordshire, England": [
+   52.46,
+   -1.95,
+   "Harborne"
+  ],
+  "Birmingham, Warwickshire, England": [
+   52.48,
+   -1.9,
+   "Birmingham"
+  ],
+  "Corsley, Wiltshire, England": [
+   51.21,
+   -2.25,
+   "Corsley"
+  ],
+  "Aston, Warwickshire, England": [
+   52.505,
+   -1.88,
+   "Aston"
+  ],
+  "North Sydney, New South Wales, Australia": [
+   -33.839,
+   151.207,
+   null
+  ],
+  "Collingwood, Victoria, Australia": [
+   -37.803,
+   144.99,
+   "Collingwood"
+  ],
+  "Sydney, New South Wales, Australia": [
+   -33.8688,
+   151.2093,
+   null
+  ]
+ },
+ "edit": {
+  "10": {
+   "st": "",
+   "b": [
+    [
+     "20 Apr 1913",
+     "New South Wales, Australia"
+    ]
+   ]
+  },
+  "21": {
+   "n": "William Lawrence Ford",
+   "hid": 0,
+   "st": "c",
+   "dy": 1939,
+   "d": [
+    [
+     "23 Nov 1939",
+     ""
+    ]
+   ],
+   "a": [
+    "William Laurence Ford"
+   ],
+   "fc": [
+    "His death date is from the state archives. Probate was granted on 7 March 1940. The file is not online, so the link rests on his name, his Reservoir Street address and family papers about the printing firm.",
+    "George Raynor Ford (died 24 July 1949) and Sydney Frederick Ford (died 17 May 1943) owned the firm and the land with him. They were very likely his brothers.",
+    "The Ancestry tree says they married in Sydney in 1906."
+   ]
+  },
+  "22": {
+   "n": "Alice Annetta Kerr",
+   "hid": 0,
+   "st": "c",
+   "dy": 1973,
+   "d": [
+    [
+     "9 Apr 1973",
+     ""
+    ]
+   ],
+   "a": [
+    "Alice Annette Ford"
+   ],
+   "fc": [
+    "Her mother’s death notice calls her Alice, Mrs W. L. Ford. Probate on her estate was granted on 22 November 1973.",
+    "The Ancestry tree says they married in Sydney in 1906."
+   ]
+  },
+  "2380": {
+   "fc": [
+    "Known from a captioned family photo, which makes her William’s mother. Ford is her married name. Her maiden name is not known."
+   ]
+  },
+  "2381": {
+   "by": 1856,
+   "dy": 1908,
+   "b": [
+    [
+     "4 Sep 1856",
+     "Finvoy, County Antrim, Ireland"
+    ]
+   ],
+   "d": [
+    [
+     "9 Apr 1908",
+     "North Sydney, New South Wales, Australia"
+    ]
+   ],
+   "fc": [
+    "Death: a John Kerr, aged 52, died on 9 April 1908 at his home at 173 Miller Street, North Sydney, according to the Sydney Mail. The street name is hard to read. An Ancestry tree says 10 April. The age is close, so this is very likely him.",
+    "His birth and marriage dates come from the same Ancestry tree.",
+    "The Ancestry tree says they married in Sydney on 10 July 1878."
+   ]
+  },
+  "2382": {
+   "n": "Annetta Ellen Thomas",
+   "st": "c",
+   "by": 1857,
+   "dy": 1939,
+   "b": [
+    [
+     "4 Sep 1857",
+     "Sydney, New South Wales, Australia"
+    ]
+   ],
+   "d": [
+    [
+     "23 Aug 1939",
+     "Mosman, New South Wales, Australia"
+    ]
+   ],
+   "a": [
+    "Annetta Kerr"
+   ],
+   "fc": [
+    "Her death notice in the Sydney Morning Herald names Alice, Mrs W. L. Ford, among her children.",
+    "Her birth and marriage dates come from an Ancestry family tree.",
+    "The Ancestry tree says they married in Sydney on 10 July 1878."
+   ]
+  }
+ },
+ "add": [
+  {
+   "n": "Daniel Seigel Ford",
+   "s": "M",
+   "g": 5,
+   "c": 21,
+   "dy": 1899,
+   "d": [
+    [
+     "25 May 1899",
+     "Sydney, New South Wales, Australia"
+    ]
+   ],
+   "a": [
+    "D. S. Ford"
+   ],
+   "fc": [
+    "Probably William’s father, not proven. D. S. Ford was a printer at 98 Hay Street, Sydney, by 1898. In 1903 the firm still had his name, and William was one of its owners. The state archives hold the probate file of a Daniel Seigel Ford who died on 25 May 1899.",
+    "Emily Charlotte Francis Ford also ran the firm in 1903. How she fits with Daniel and Jane is not known yet."
+   ]
+  },
+  {
+   "n": "Henry Kerr",
+   "s": "M",
+   "g": 6,
+   "c": 2381,
+   "by": 1826,
+   "b": [
+    [
+     "9 Aug 1826",
+     "Seaforde, County Down, Ireland"
+    ]
+   ],
+   "fc": [
+    "From an Ancestry family tree. No record found yet.",
+    "That tree gives his parents as Francis Kerr and Mary Lingham, who settled in Québec. They are left out here. A researcher of that family lists three children and could not say whether a Henry was theirs."
+   ]
+  },
+  {
+   "n": "Jane Thompson",
+   "s": "F",
+   "g": 6,
+   "c": 2381,
+   "by": 1830,
+   "b": [
+    [
+     "1830",
+     "Finvoy, County Antrim, Ireland"
+    ]
+   ],
+   "a": [
+    "Jane Tomson"
+   ],
+   "fc": [
+    "From an Ancestry family tree. No record found yet."
+   ]
+  },
+  {
+   "n": "John Green",
+   "s": "M",
+   "g": 6,
+   "c": 2382,
+   "by": 1820,
+   "dy": 1887,
+   "b": [
+    [
+     "26 Nov 1820",
+     "Harborne, Staffordshire, England"
+    ]
+   ],
+   "d": [
+    [
+     "13 Aug 1887",
+     "North Sydney, New South Wales, Australia"
+    ]
+   ],
+   "a": [
+    "John Thomas"
+   ],
+   "fc": [
+    "He changed his surname from Green to Thomas some time after he married. A descendant on RootsChat gives his marriage to Ellen Dunning as 14 September 1847 at Harborne.",
+    "His birth and death dates come from an Ancestry family tree. That tree also dates his marriage to 1832 in Hobart, when he was 11, which cannot be right."
+   ]
+  },
+  {
+   "n": "Ellen Dunning",
+   "s": "F",
+   "g": 6,
+   "c": 2382,
+   "by": 1827,
+   "dy": 1907,
+   "b": [
+    [
+     "6 Aug 1827",
+     "Birmingham, Warwickshire, England"
+    ]
+   ],
+   "d": [
+    [
+     "18 Aug 1907",
+     "North Sydney, New South Wales, Australia"
+    ]
+   ],
+   "a": [
+    "Ellen Thomas"
+   ],
+   "fc": [
+    "A family photo is captioned Ellen Thomas and puts her in this generation, which fits.",
+    "Her dates come from an Ancestry family tree."
+   ]
+  },
+  {
+   "n": "William Green",
+   "s": "M",
+   "g": 7,
+   "c": "+3",
+   "fc": [
+    "A die sinker, dead by September 1847, according to his son’s marriage record as quoted on RootsChat. His wife is given as Elizabeth in one tree and may have been Ann, so she is left out."
+   ]
+  },
+  {
+   "n": "William Dunning",
+   "s": "M",
+   "g": 7,
+   "c": "+4",
+   "by": 1788,
+   "dy": 1852,
+   "b": [
+    [
+     "abt 1788",
+     "Corsley, Wiltshire, England"
+    ]
+   ],
+   "d": [
+    [
+     "23 Dec 1852",
+     "Birmingham, Warwickshire, England"
+    ]
+   ],
+   "fc": [
+    "From an Ancestry family tree. No record found yet.",
+    "The Ancestry tree says they married on 9 July 1815 at Aston."
+   ]
+  },
+  {
+   "n": "Sarah Humphries",
+   "s": "F",
+   "g": 7,
+   "c": "+4",
+   "by": 1795,
+   "dy": 1866,
+   "b": [
+    [
+     "abt 1795",
+     "Birmingham, Warwickshire, England"
+    ]
+   ],
+   "d": [
+    [
+     "1866",
+     "Staffordshire, England"
+    ]
+   ],
+   "fc": [
+    "From an Ancestry family tree. No record found yet.",
+    "That tree gives her father as a William Humphries born in 1780. He would have been about 15, so he is left out.",
+    "The Ancestry tree says they married on 9 July 1815 at Aston."
+   ]
+  }
+ ],
+ "bios": {
+  "10": [
+   [
+    "Beatrice May Ford was born on 20 April 1913 in Australia, a daughter of William Lawrence Ford, a Sydney printer, and Alice Annetta Kerr.",
+    "Her father’s family ran the printing firm D. S. Ford, first in Hay Street and later in Reservoir Street, Surry Hills. Her mother’s parents were John Kerr, from County Antrim in Ireland, and Annetta Thomas, born in Sydney.",
+    "She lost her grandmother Annetta in August 1939 and her father that November. She married Alban John Sullivan in Mosman in 1941.",
+    "She died on 23 October 1999 at Seaforth, New South Wales, aged 86."
+   ],
+   [
+    [
+     "Death notice of Annetta Ellen Kerr, Sydney Morning Herald, 24 August 1939",
+     "https://trove.nla.gov.au/newspaper/article/17609617"
+    ],
+    [
+     "Register of Firms: D S Ford, general printer, 30 June 1903 (NSW State Archives)",
+     "https://search.records.nsw.gov.au/primo-explore/search?vid=61SRA&lang=en_US&query=any,contains,Emily%20Charlotte%20Ford"
+    ],
+    [
+     "Probate of William Lawrence Ford, 1940 (NSW State Archives)",
+     "https://search.records.nsw.gov.au/primo-explore/search?vid=61SRA&lang=en_US&query=any,contains,William%20Lawrence%20Ford"
+    ]
+   ]
+  ],
+  "21": [
+   [
+    "William Lawrence Ford was a Sydney printer. In June 1903 he, Sydney Frederick Ford, George Raynor Ford and Emily Charlotte Francis Ford were registered as the owners of D. S. Ford, general printer, at 729 George Street.",
+    "He married Alice Annetta Kerr in 1906. In 1922 and 1924 he, Sydney and George registered the title to land in Reservoir Street, Surry Hills, where the printery stood. He lived in Mosman in 1923 and 1930.",
+    "He died on 23 November 1939. The Reservoir Street building was damaged by fire in February 1952. The coroner’s index says it still belonged to the estates of the three men.",
+    "The Ford Printery name was still in use at 44 to 50 Reservoir Street around 1990."
+   ],
+   [
+    [
+     "Register of Firms: D S Ford, general printer, 30 June 1903 (NSW State Archives)",
+     "https://search.records.nsw.gov.au/primo-explore/search?vid=61SRA&lang=en_US&query=any,contains,Emily%20Charlotte%20Ford"
+    ],
+    [
+     "Land title papers, Reservoir Street, 1922 and 1924 (NSW State Archives)",
+     "https://search.records.nsw.gov.au/primo-explore/search?vid=61SRA&lang=en_US&query=any,contains,Ford%20Reservoir%20Street"
+    ],
+    [
+     "Probate of William Lawrence Ford, 1940 (NSW State Archives)",
+     "https://search.records.nsw.gov.au/primo-explore/search?vid=61SRA&lang=en_US&query=any,contains,William%20Lawrence%20Ford"
+    ],
+    [
+     "Ford Printery, 44 to 50 Reservoir Street (City of Sydney Archives)",
+     "https://archives.cityofsydney.nsw.gov.au/"
+    ]
+   ]
+  ],
+  "22": [
+   [
+    "Alice Annetta Kerr was a daughter of John Kerr and Annetta Ellen Thomas. She lived in Balmain in 1905 and married William Lawrence Ford in 1906. By 1930 they lived in Mosman. She outlived him by 33 years and died on 9 April 1973."
+   ],
+   [
+    [
+     "Death notice of Annetta Ellen Kerr, Sydney Morning Herald, 24 August 1939",
+     "https://trove.nla.gov.au/newspaper/article/17609617"
+    ],
+    [
+     "Probate of Alice Annetta Ford, 1973 (NSW State Archives)",
+     "https://search.records.nsw.gov.au/primo-explore/search?vid=61SRA&lang=en_US&query=any,contains,Alice%20Annetta%20Ford"
+    ]
+   ]
+  ],
+  "2382": [
+   [
+    "Annetta Ellen Thomas was born in Sydney in September 1857. Her father had been born John Green in England and changed his name to Thomas. She married John Kerr, from County Antrim, in 1878.",
+    "John died in 1908. Annetta lived another 31 years and died at Mosman on 23 August 1939."
+   ],
+   [
+    [
+     "Death notice of Annetta Ellen Kerr, Sydney Morning Herald, 24 August 1939",
+     "https://trove.nla.gov.au/newspaper/article/17609617"
+    ],
+    [
+     "Death notice of John Kerr, Sydney Mail, 15 April 1908",
+     "https://trove.nla.gov.au/newspaper/article/165395967"
+    ],
+    [
+     "Looking for the father of John Green (RootsChat)",
+     "https://www.rootschat.com/forum/index.php?topic=225703.0"
+    ]
+   ]
+  ]
+ },
+ "addbio": {
+  "+0": [
+   [
+    "D. S. Ford was a printer at 98 Hay Street, Sydney, by 1898. A Daniel Seigel Ford died in Sydney on 25 May 1899. A city heritage report lists the printer at 96 Hay Street from 1903 to 1905 as Daniel S. Ford, which must be the firm and not the man if he had died by then."
+   ],
+   [
+    [
+     "Probate of Daniel Seigel Ford, 1899 (NSW State Archives)",
+     "https://search.records.nsw.gov.au/primo-explore/search?vid=61SRA&lang=en_US&query=any,contains,Seigel%20Ford"
+    ],
+    [
+     "Heritage report on 90 to 100 Hay Street (City of Sydney)",
+     "https://meetings.cityofsydney.nsw.gov.au/documents/s86051/Attachment%20C%20-%20Hector%20Abrahams%20Architects%20-%20Heritage%20Assessment%20Report%20-%2090-100%20Hay%20Street.pdf"
+    ],
+    [
+     "Register of Firms: D S Ford, general printer, 30 June 1903 (NSW State Archives)",
+     "https://search.records.nsw.gov.au/primo-explore/search?vid=61SRA&lang=en_US&query=any,contains,Emily%20Charlotte%20Ford"
+    ],
+    [
+     "D.S. Ford (Australian Prints + Printmaking)",
+     "https://www.printsandprintmaking.gov.au/artists/11705/"
+    ]
+   ]
+  ],
+  "+3": [
+   [
+    "John Green was born in 1820 in England and married Ellen Dunning at Harborne in 1847. They sailed to Victoria, where Ellen had relatives at Williamstown, and he took the surname Thomas.",
+    "Their son James Augustus Thomas was born in Collingwood on 28 December 1851. The family later moved to Sydney, where Annetta was born in 1857. John died on 13 August 1887 on the North Shore."
+   ],
+   [
+    [
+     "Looking for the father of John Green (RootsChat)",
+     "https://www.rootschat.com/forum/index.php?topic=225703.0"
+    ]
+   ]
+  ],
+  "+4": [
+   [
+    "Ellen Dunning was born in Birmingham in 1827. She and John had a first son in September 1846, a year before they married. She followed relatives to Williamstown, Victoria, and later lived at Blues Point in North Sydney. She died there on 18 August 1907."
+   ],
+   [
+    [
+     "Looking for the father of John Green (RootsChat)",
+     "https://www.rootschat.com/forum/index.php?topic=225703.0"
+    ]
+   ]
+  ]
+ },
+ "note": {
+  "37": [
+   "An online tree gives his parents as Demetrii Sullivan and Margrita Hanley. His marriage certificate names Bernard Sullivan and Mary Creegan, so that baptism belongs to someone else."
+  ]
+ },
+ "stories": [
+  {
+   "y": "1847",
+   "t": "From Green to Thomas",
+   "p": [
+    "+3",
+    "+4"
+   ],
+   "x": "John Green, a die sinker’s son, married Ellen Dunning at Harborne in England in 1847. They left for Australia and he became John Thomas. His granddaughter Alice married a Sydney printer."
+  },
+  {
+   "y": "1903",
+   "t": "D. S. Ford, printer",
+   "p": [
+    21,
+    "+0"
+   ],
+   "x": "William Lawrence Ford and three relatives took on the family printing firm in Sydney in June 1903. The Ford Printery name lasted in Reservoir Street until about 1990."
+  }
+ ]
+}

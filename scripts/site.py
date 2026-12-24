@@ -19,6 +19,17 @@ u=lambda s:(s or '').replace(' ','_')
 al=[]
 for f in['work/more.json','private/more.json','work/more2.json']:
     if os.path.exists(f):m=json.load(open(f));P+=m['add'];al+=m['also']
+# Beatrice Ford's side: '+n' means the n-th person added here
+FD=json.load(open('content/ford.json'));n0=len(P);fx=lambda c:n0+int(c) if isinstance(c,str) and c[0]=='+' else c
+for e in FD['add']:P.append(dict(dict(l=1,b=[],d=[],u=[],by=None,dy=None,sib=[],f=[],a=[],st='',fc=[]),**{**e,'c':fx(e['c'])}))
+for i,e in FD['edit'].items():P[int(i)].update(e)
+for i,n in FD['note'].items():P[int(i)]['fc']=P[int(i)]['fc']+n
+L.update({k:v for k,v in FD['places'].items() if k not in L})
+X.setdefault('bios',{}).update({**FD['bios'],**{str(fx(i)):b for i,b in FD['addbio'].items()}})
+X['stories']=X.get('stories',[])+[dict(e,p=[fx(i) for i in e['p']]) for e in FD['stories']]
+for x in X.get('scans',[]):
+    if x['file']=='ellen-thomas.webp':x['who']=[n0+4]
+    if x['file']=='ds-ford.webp':x['who']=[21,n0];x['t']='“Over 40 years in the printing trade”: D.S. Ford, Reservoir Street, Sydney, 1925'
 CH=json.load(open('content/checks.json'))
 for i,(w,n) in CH['match'].items():P[int(i)].update(wt=w,st='v');P[int(i)].setdefault('fc',[]).append(n)
 for i,n in CH['note'].items():P[int(i)].setdefault('fc',[]).append(n)

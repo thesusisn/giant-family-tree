@@ -150,6 +150,15 @@
 "x": "Pascal Gendreau, a farmer, married Nathalie Michaud at Sainte-Luce in Frenchville, Maine, on 7 January 1845. In the 1880 census index the family is listed as Shandreau. Their descendants spell it Jandreau."
 },
 {
+"y": "1847",
+"t": "From Green to Thomas",
+"p": [
+2598,
+2599
+],
+"x": "John Green, a die sinker’s son, married Ellen Dunning at Harborne in England in 1847. They left for Australia and he became John Thomas. His granddaughter Alice married a Sydney printer."
+},
+{
 "y": "1868",
 "t": "Ninety days on the Devonport",
 "p": [
@@ -165,6 +174,15 @@
 38
 ],
 "x": "Dominick Sullivan, a soldier from County Louth, married Margaret McNeil, a servant from County Cavan, at St Patrick’s, Church Hill, in Sydney on 5 September 1872. Both were children of farmers."
+},
+{
+"y": "1903",
+"t": "D. S. Ford, printer",
+"p": [
+21,
+2595
+],
+"x": "William Lawrence Ford and three relatives took on the family printing firm in Sydney in June 1903. The Ford Printery name lasted in Reservoir Street until about 1990."
 }
 ],
 "chapters": [
@@ -173,7 +191,7 @@
 "t": "How you got here",
 "b": [
 "You come from four families that had nothing to do with each other for most of their history. The Hamms were Mennonites in what is now Ukraine. The Sullivans were in Sydney. The Depreys and Lausiers were French-speaking farmers on the river between Maine and New Brunswick.",
-"This tree holds 6,926 of your direct ancestors. The oldest dates reach back to about 1500. The story below follows the people whose lives left the most behind."
+"This tree holds 6,934 of your direct ancestors. The oldest dates reach back to about 1500. The story below follows the people whose lives left the most behind."
 ]
 },
 {
@@ -279,18 +297,18 @@
 1573,
 1870,
 2073,
-2599,
-2606,
-2620,
-2632,
-2643,
-2661,
-2684,
-2719,
-2771,
-2840,
-2912,
-3008
+2607,
+2614,
+2628,
+2640,
+2651,
+2669,
+2692,
+2727,
+2779,
+2848,
+2920,
+3016
 ]
 },
 {
@@ -322,15 +340,15 @@
 2142,
 2264,
 2313,
-2637,
-2649,
-2666,
-2692,
-2726,
-2781,
-2853,
-2932,
-3043
+2645,
+2657,
+2674,
+2700,
+2734,
+2789,
+2861,
+2940,
+3051
 ]
 },
 {
@@ -362,26 +380,26 @@
 2293,
 2334,
 2358,
-2641,
-2655,
-2676,
-2707,
-2755,
-2821,
-2891,
-2979,
-3103,
-3214,
-3363,
-3547,
-3811
+2649,
+2663,
+2684,
+2715,
+2763,
+2829,
+2899,
+2987,
+3111,
+3222,
+3371,
+3555,
+3819
 ]
 }
 ],
 "stat": {
-"": 208,
+"": 213,
+"c": 9,
 "v": 274,
-"c": 6,
 "r": 4,
 "x": 1003,
 "w": 5061,
