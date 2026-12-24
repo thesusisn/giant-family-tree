@@ -9,6 +9,11 @@
    53.99,
    -7.36,
    "County Cavan"
+  ],
+  "Paddington, New South Wales, Australia": [
+   -33.884,
+   151.227,
+   null
   ]
  },
  "edit": {
@@ -27,8 +32,17 @@
    ],
    "fc": [
     "Birth year: he was 25 in September 1872 and 27 in April 1875, so he was born about 1847 or 1848.",
+    "Death: the state archives give 3 September 1887. His will or estate was granted probate on 16 February 1888.",
+    "Ship: he is not in the index of assisted immigrants, under any spelling tried. He may have paid his own way, or come as a soldier or sailor.",
     "No baptism has been found in Louth yet."
-   ]
+   ],
+   "d": [
+    [
+     "3 Sep 1887",
+     "Sydney, New South Wales, Australia"
+    ]
+   ],
+   "dy": 1887
   },
   "38": {
    "st": "c",
@@ -45,8 +59,17 @@
    ],
    "fc": [
     "Birth year: she was 21 in September 1872 and 24 in April 1875. Both fit 1850 or 1851.",
-    "Her baptism, her death and the ship she came on have not been found."
-   ]
+    "Ship: the Devonport’s Margaret McNeill matches on name, age, county, job and religion. The list does not name her parents. A second list for the same voyage may, but it is not online for free.",
+    "Death: the state archives list a Margaret McNeil Sullivan of Paddington who died on 4 January 1898. The full name makes it very likely her. The probate file should name her children.",
+    "No baptism has been found yet."
+   ],
+   "d": [
+    [
+     "4 Jan 1898",
+     "Paddington, New South Wales, Australia"
+    ]
+   ],
+   "dy": 1898
   }
  },
  "add": [
@@ -57,7 +80,8 @@
    "c": 37,
    "l": 1,
    "fc": [
-    "Known only from the marriage certificate."
+    "Known only from the marriage certificate.",
+    "Lead, not proof: the 1850s land valuation lists no Bernard Sullivan in Louth, but two entries for a Bryan Sullivan, at Mellifont and at Killineer, both near Drogheda. Bryan and Bernard were often used for the same man. Both may be one person."
    ]
   },
   {
@@ -70,7 +94,8 @@
     "Mary Cregan"
    ],
    "fc": [
-    "Known only from the marriage certificate."
+    "Known only from the marriage certificate.",
+    "Lead, not proof: the land valuation has four Cregan households in Louth, two of them in Carlingford parish. None is near the Bryan Sullivans."
    ]
   },
   {
@@ -83,7 +108,8 @@
     "David McNeill"
    ],
    "fc": [
-    "Known only from the marriage certificate."
+    "Known only from the marriage certificate.",
+    "Lead, not proof: the 1857 land valuation shows a David McNeil in only two places in Cavan, Drumanespick in Bailieborough parish and Cargagh in Killinkere parish next to it. They may be one man. The 1821 census has a David McNeill, aged about 19, at Claddagh in Castlerahan."
    ]
   },
   {
@@ -96,7 +122,8 @@
     "Margaret Fegan"
    ],
    "fc": [
-    "Known only from the marriage certificate."
+    "Known only from the marriage certificate.",
+    "Lead, not proof: Fegan families lived in Killinkere, the same parish as one of the David McNeills. No marriage has been found."
    ]
   },
   {
@@ -137,7 +164,8 @@
   "37": [
    [
     "Dominick Sullivan was born in County Louth, Ireland, in the late 1840s, the son of a farmer, Bernard Sullivan, and Mary Creegan.",
-    "By 1872 he was a soldier in Sydney. He married Margaret McNeil, a servant from County Cavan, at St Patrick’s, Church Hill, on 5 September 1872. Both had been single. In 1875 he was working as a labourer. His regiment is not known. The last British infantry had left Sydney in 1870 and New South Wales raised its own full-time artillery in August 1871, so he was very likely in that new force. The army rolls would settle it."
+    "By 1872 he was a soldier in Sydney. He married Margaret McNeil, a servant from County Cavan, at St Patrick’s, Church Hill, on 5 September 1872. Both had been single. In 1875 he was working as a labourer. His regiment is not known. The last British infantry had left Sydney in 1870 and New South Wales raised its own full-time artillery in August 1871, so he was very likely in that new force. The army rolls would settle it.",
+    "He died in Sydney on 3 September 1887."
    ],
    [
     [
@@ -151,13 +179,19 @@
     [
      "New South Wales Artillery (Wikipedia)",
      "https://en.wikipedia.org/wiki/New_South_Wales_Artillery"
+    ],
+    [
+     "NSW State Archives: probate and deceased estates index",
+     "https://search.records.nsw.gov.au/primo-explore/search?query=any,contains,Dominick%20Sullivan&vid=61SRA&lang=en_US"
     ]
    ]
   ],
   "38": [
    [
     "Margaret McNeil was born in County Cavan, Ireland, about 1851. Her parents were David McNeil, a farmer, and Margaret Fagan.",
-    "She was a 21-year-old servant in Sydney when she married the soldier Dominick Sullivan at St Patrick’s, Church Hill, on 5 September 1872."
+    "She is almost certainly the Margaret McNeill who came on the Devonport. The passenger list has her as 17, a servant, from Cavan, Church of England, able to read and write. The ship left Plymouth on 2 May 1868 and reached Sydney on 31 July after 90 days. Four people died on the way and the ship was put into quarantine.",
+    "She was a 21-year-old servant in Sydney when she married the soldier Dominick Sullivan at St Patrick’s, Church Hill, on 5 September 1872.",
+    "She was widowed in 1887 and died at Paddington on 4 January 1898."
    ],
    [
     [
@@ -167,6 +201,14 @@
     [
      "NSW birth certificate 1219/1875 (their son William)",
      ""
+    ],
+    [
+     "Passenger list of the Devonport, 31 July 1868 (NSW State Archives, NRS 5316)",
+     "https://content.archives.nsw.gov.au/delivery/DeliveryManagerServlet?dps_pid=IE11728907"
+    ],
+    [
+     "NSW State Archives: probate and deceased estates index",
+     "https://search.records.nsw.gov.au/primo-explore/search?query=any,contains,Margaret%20McNeil%20Sullivan&vid=61SRA&lang=en_US"
     ]
    ]
   ],
@@ -178,6 +220,10 @@
     [
      "NSW marriage certificate 755/1872",
      ""
+    ],
+    [
+     "Griffith’s Valuation, Bryan Sullivan, County Louth",
+     "https://griffiths.librariesireland.ie/search/name/results?surname=sullivan&firstname=bryan&county=LOUTH"
     ]
    ]
   ],
@@ -189,6 +235,10 @@
     [
      "NSW marriage certificate 755/1872",
      ""
+    ],
+    [
+     "Griffith’s Valuation, Cregan, County Louth",
+     "https://griffiths.librariesireland.ie/search/name/results?surname=cregan&firstname=&county=LOUTH"
     ]
    ]
   ],
@@ -200,6 +250,10 @@
     [
      "NSW marriage certificate 755/1872",
      ""
+    ],
+    [
+     "Griffith’s Valuation, David McNeill, County Cavan",
+     "https://griffiths.librariesireland.ie/search/name/results?surname=mcneill&firstname=david&county=CAVAN"
     ]
    ]
   ],
@@ -211,6 +265,10 @@
     [
      "NSW marriage certificate 755/1872",
      ""
+    ],
+    [
+     "Griffith’s Valuation, Fegan, County Cavan",
+     "https://griffiths.librariesireland.ie/search/name/results?surname=fegan&firstname=&county=CAVAN"
     ]
    ]
   ]
@@ -224,6 +282,14 @@
     38
    ],
    "x": "Dominick Sullivan, a soldier from County Louth, married Margaret McNeil, a servant from County Cavan, at St Patrick’s, Church Hill, in Sydney on 5 September 1872. Both were children of farmers."
+  },
+  {
+   "y": "1868",
+   "t": "Ninety days on the Devonport",
+   "p": [
+    38
+   ],
+   "x": "A 17-year-old servant from Cavan, Margaret McNeill, landed at Sydney on 31 July 1868. She is almost certainly your ancestor. Four people died on the voyage and the ship went into quarantine."
   }
  ],
  "chapters": [
@@ -232,7 +298,9 @@
    "k": "Sydney · 1872",
    "t": "A soldier from Louth, a servant from Cavan",
    "b": [
-    "[Dominick Sullivan|#37] was a soldier in Sydney and [Margaret McNeil|#38] a servant when they married at St Patrick’s, Church Hill, on 5 September 1872. He was from County Louth and she was from County Cavan. The certificate names their parents too: [Bernard Sullivan|#2376] and [Mary Creegan|#2377], [David McNeil|#2378] and [Margaret Fagan|#2379]."
+    "Margaret’s voyage is on record. The Devonport left Plymouth on 2 May 1868 with a 17-year-old servant from Cavan named Margaret McNeill, almost certainly her, who could read and write. It reached Sydney after 90 days and went into quarantine.",
+    "[Dominick Sullivan|#37] was a soldier in Sydney and [Margaret McNeil|#38] a servant when they married at St Patrick’s, Church Hill, on 5 September 1872. He was from County Louth and she was from County Cavan. The certificate names their parents too: [Bernard Sullivan|#2376] and [Mary Creegan|#2377], [David McNeil|#2378] and [Margaret Fagan|#2379].",
+    "Dominick died in Sydney on 3 September 1887. Margaret died at Paddington in January 1898."
    ]
   }
  ],
