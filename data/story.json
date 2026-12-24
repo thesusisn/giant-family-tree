@@ -239,7 +239,7 @@
 "t": "How you got here",
 "b": [
 "You come from four families that had nothing to do with each other for most of their history. The Hamms were Mennonites in what is now Ukraine. The Sullivans were in Sydney. The Depreys and Lausiers were French-speaking farmers on the river between Maine and New Brunswick.",
-"This tree holds 6,978 of your direct ancestors. The oldest dates reach back to about 1500. The story below follows the people whose lives left the most behind."
+"This tree holds 7,160 of your direct ancestors. The oldest dates reach back to about 1500. The story below follows the people whose lives left the most behind."
 ]
 },
 {
@@ -345,18 +345,18 @@
 1573,
 1870,
 2073,
-2651,
-2658,
-2672,
-2684,
-2695,
-2713,
-2736,
-2771,
-2823,
-2892,
-2964,
-3060
+2833,
+2840,
+2854,
+2866,
+2877,
+2895,
+2918,
+2953,
+3005,
+3074,
+3146,
+3242
 ]
 },
 {
@@ -388,15 +388,15 @@
 2142,
 2264,
 2313,
-2689,
-2701,
-2718,
-2744,
-2778,
-2833,
-2905,
-2984,
-3095
+2871,
+2883,
+2900,
+2926,
+2960,
+3015,
+3087,
+3166,
+3277
 ]
 },
 {
@@ -428,29 +428,29 @@
 2293,
 2334,
 2358,
-2693,
-2707,
-2728,
-2759,
-2807,
-2873,
-2943,
-3031,
-3155,
-3266,
-3415,
-3599,
-3863
+2875,
+2889,
+2910,
+2941,
+2989,
+3055,
+3125,
+3213,
+3337,
+3448,
+3597,
+3781,
+4045
 ]
 }
 ],
 "stat": {
-"": 215,
-"c": 19,
+"": 268,
+"c": 28,
 "v": 273,
-"r": 14,
+"r": 124,
 "x": 1028,
-"w": 5059,
+"w": 5069,
 "m": 370
 },
 "bad": [

@@ -26,6 +26,14 @@ for i,e in FD['edit'].items():P[int(i)].update(e)
 for i,n in FD['note'].items():P[int(i)]['fc']=P[int(i)]['fc']+n
 L.update({k:v for k,v in FD['places'].items() if k not in L})
 X.setdefault('bios',{}).update({**FD['bios'],**{str(fx(i)):b for i,b in FD['addbio'].items()}})
+# mom's Lausier and Dionne side, and corrections to her grandparents
+MM=json.load(open('content/mom.json'));n1=len(P);mx=lambda c:n1+int(c) if isinstance(c,str) and c[0]=='+' else c
+for e in MM['add']:P.append(dict(dict(b=[],d=[],u=[],sib=[],f=[],a=[]),**{**e,'c':mx(e['c'])}))
+for i,e in MM['edit'].items():P[int(i)].update(e);P[int(i)].pop('hid',None)
+for i,c in MM['also']:P[mx(i)].setdefault('also',[]).append(mx(c))
+for i,n in MM['note'].items():P[int(i)].setdefault('fc',[]).extend(n)
+L.update({k:v for k,v in MM['places'].items() if k not in L})
+X.setdefault('bios',{}).update({str(mx(i)):b for i,b in MM['bios'].items()})
 for i,b in X['bios'].items():b[2:]=[1]  # written here, not copied from WikiTree
 X['stories']=X.get('stories',[])+[dict(e,p=[fx(i) for i in e['p']]) for e in FD['stories']]
 for x in X.get('scans',[]):

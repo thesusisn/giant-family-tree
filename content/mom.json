@@ -1,0 +1,4349 @@
+{
+ "places": {
+  "Grand Isle, Aroostook, Maine, USA": [
+   47.305,
+   -68.158,
+   "Grand Isle"
+  ],
+  "Saint-Pacôme, Kamouraska, Québec, Canada": [
+   47.405,
+   -69.95,
+   "Saint-Pacôme"
+  ],
+  "Saint-Denis, Kamouraska, Québec, Canada": [
+   47.502,
+   -69.93,
+   "Saint-Denis"
+  ],
+  "Saint-Nicolas, Lévis, Québec, Canada": [
+   46.7,
+   -71.39,
+   "Saint-Nicolas"
+  ],
+  "Québec, Nouvelle-France": [
+   46.813,
+   -71.208,
+   "Québec"
+  ],
+  "Saint-Jean-Port-Joli, Québec": [
+   47.21,
+   -70.27,
+   "Saint-Jean-Port-Joli"
+  ],
+  "Cap-Saint-Ignace, Québec": [
+   47.04,
+   -70.46,
+   "Cap-Saint-Ignace"
+  ],
+  "Boucherville, Québec": [
+   45.59,
+   -73.44,
+   "Boucherville"
+  ],
+  "Champlain, Québec": [
+   46.44,
+   -72.35,
+   "Champlain"
+  ],
+  "Beauport, Québec": [
+   46.86,
+   -71.19,
+   "Beauport"
+  ],
+  "Saint-Antoine, Québec": [
+   46.66,
+   -71.57,
+   "Saint-Antoine"
+  ],
+  "La Pocatière, Québec": [
+   47.37,
+   -70.03,
+   "La Pocatière"
+  ],
+  "L'Islet, Québec": [
+   47.13,
+   -70.35,
+   "L'Islet"
+  ],
+  "Montmagny, Québec": [
+   46.98,
+   -70.55,
+   "Montmagny"
+  ],
+  "Saint-Roch, Québec": [
+   47.31,
+   -70.17,
+   "Saint-Roch"
+  ],
+  "Saint-Michel du Grand-Fayt, Cambrai, France": [
+   50.1,
+   3.79,
+   "Saint-Michel du Grand-Fayt"
+  ],
+  "Château-Richer, Québec": [
+   46.97,
+   -71.02,
+   "Château-Richer"
+  ],
+  "Sainte-Famille, Île d'Orléans, Québec": [
+   46.97,
+   -70.96,
+   "Sainte-Famille"
+  ],
+  "Beaupré, Québec": [
+   47.04,
+   -70.9,
+   "Beaupré"
+  ],
+  "Trois-Rivieres, Québec": [
+   46.35,
+   -72.55,
+   "Trois-Rivieres"
+  ],
+  "Détroit": [
+   42.33,
+   -83.05,
+   "Détroit"
+  ],
+  "Québec, Québec": [
+   46.81,
+   -71.21,
+   "Québec"
+  ],
+  "Charlesbourg, Québec": [
+   46.87,
+   -71.27,
+   "Charlesbourg"
+  ],
+  "Riviere-du-Sud, Québec": [
+   46.98,
+   -70.55,
+   "Riviere-du-Sud"
+  ],
+  "Beaubassin, Acadia": [
+   45.85,
+   -64.25,
+   "Beaubassin"
+  ],
+  "Saint-Francois de Montmagny, Québec": [
+   46.9,
+   -70.67,
+   "Saint-Francois de Montmagny"
+  ],
+  "Port-Royal, Acadia": [
+   44.74,
+   -65.51,
+   "Port-Royal"
+  ],
+  "Paris, France": [
+   48.86,
+   2.35,
+   "Paris"
+  ],
+  "Sainte-Foy, Québec": [
+   46.77,
+   -71.29,
+   "Sainte-Foy"
+  ],
+  "Saint-Soulle, La Rochelle, Aunis, France": [
+   46.19,
+   -1.01,
+   "Saint-Soulle"
+  ],
+  "Sillery, Québec": [
+   46.77,
+   -71.25,
+   "Sillery"
+  ],
+  "Saint-Martin de Chabournay, Poitiers, Poitou, France": [
+   46.7,
+   0.27,
+   "Saint-Martin de Chabournay"
+  ],
+  "Renaison, Le Forez, Lyonnais, France": [
+   46.05,
+   3.92,
+   "Renaison"
+  ],
+  "Caen, Normandy, France": [
+   49.18,
+   -0.37,
+   "Caen"
+  ],
+  "Nieul-sur-mer, Aunis, France": [
+   46.21,
+   -1.17,
+   "Nieul-sur-mer"
+  ],
+  "Amfreville-sous-les-Monts, Normandy, France": [
+   49.31,
+   1.27,
+   "Amfreville-sous-les-Monts"
+  ],
+  "Saint-Jacques de Bazoges-en-Paillers, La-Roche-sur-Yon, Poitou, France": [
+   46.91,
+   -1.13,
+   "Saint-Jacques de Bazoges-en-Paillers"
+  ],
+  "Montréal, Québec": [
+   45.5,
+   -73.56,
+   "Montréal"
+  ],
+  "Notre-Dame-de-Bonne-Nouvelle, Orléans, France": [
+   47.9,
+   1.9,
+   "Notre-Dame-de-Bonne-Nouvelle"
+  ],
+  "Angers, Anjou, France": [
+   47.47,
+   -0.55,
+   "Angers"
+  ],
+  "Ourville-en-Caux, Le Havre, Normandy, France": [
+   49.73,
+   0.6,
+   "Ourville-en-Caux"
+  ],
+  "La Rochelle, Aunis, France": [
+   46.16,
+   -1.15,
+   "La Rochelle"
+  ],
+  "Tilly, Québec": [
+   46.66,
+   -71.52,
+   "Tilly"
+  ],
+  "Caux, Dieppe, France": [
+   49.92,
+   1.08,
+   "Caux"
+  ],
+  "Burgundy, France": [
+   47.32,
+   5.04,
+   "Burgundy (region)"
+  ],
+  "Riviere-Saint Jean, Acadia": [
+   45.27,
+   -66.06,
+   "Riviere-Saint Jean"
+  ],
+  "Moëze, Rochefort, France": [
+   45.9,
+   -1.04,
+   "Moëze"
+  ],
+  "Martaize, Loudon, France": [
+   46.93,
+   0.05,
+   "Martaize"
+  ],
+  "Saint-Pascal, Kamouraska, Québec, Canada": [
+   47.525,
+   -69.8,
+   "Saint-Pascal"
+  ],
+  "Sainte-Hélène, Kamouraska, Québec, Canada": [
+   47.585,
+   -69.74,
+   "Sainte-Hélène"
+  ],
+  "Fort Kent, Aroostook, Maine, USA": [
+   47.258,
+   -68.59,
+   "Fort Kent"
+  ],
+  "Saint-Jean-Port-Joli, Quebec, Canada": [
+   47.21,
+   -70.27,
+   "Saint-Jean-Port-Joli"
+  ],
+  "Rimouski, Bas-Saint-Laurent, Québec, Canada": [
+   48.45,
+   -68.53,
+   "Rimouski"
+  ]
+ },
+ "edit": {
+  "13": {
+   "n": "Lucien Armand Lausier",
+   "a": [
+    "Paul Lausier",
+    "Paul (Lucien) Lauzier",
+    "Armand Lausier"
+   ],
+   "by": 1916,
+   "dy": 1999,
+   "b": [
+    [
+     "5 or 6 Aug 1916",
+     "Grand Isle, Aroostook, Maine, USA"
+    ]
+   ],
+   "d": [
+    [
+     "19 Jun 1999",
+     "Madawaska, Aroostook, Maine, USA"
+    ]
+   ],
+   "u": [
+    [
+     "22 Jun 1999",
+     "Madawaska, Aroostook, Maine, USA"
+    ]
+   ],
+   "st": "c",
+   "fc": [
+    "Your tree calls him Paul Lausier. His Social Security record and other trees have Lucien Armand Lausier, and your later Ancestry tree has both names, Paul (Lucien) Lauzier. It says he was born in 1918, but his Social Security record says 5 August 1916.",
+    "He married Anita Jandreau on 7 August 1939 at St. Francis, Maine."
+   ]
+  },
+  "14": {
+   "by": 1919,
+   "dy": 2001,
+   "b": [
+    [
+     "27 Jul 1919",
+     "St Francis, Aroostook, Maine, USA"
+    ]
+   ],
+   "d": [
+    [
+     "24 Apr 2001",
+     "Madawaska, Aroostook, Maine, USA"
+    ]
+   ],
+   "st": "c",
+   "fc": [
+    "Her father’s obituary names her as Mrs Lucien (Anita) Losier of Madawaska, which confirms her parents and her husband."
+   ],
+   "n": "Anita Jandreau"
+  },
+  "11": {
+   "n": "Alfred (Fred) Deprey",
+   "a": [
+    "Fred Deprey",
+    "Alfred J Deprey"
+   ]
+  },
+  "12": {
+   "n": "Madeline Theriault",
+   "a": [
+    "Madelain Deprey",
+    "Madeline Deprey",
+    "Madelain Theriault"
+   ],
+   "fc": [
+    "Your tree had her under her married name, Deprey. She was born a Theriault, the daughter of Pierre Theriault."
+   ]
+  },
+  "23": {
+   "n": "Joseph Deprey",
+   "a": [
+    "Joseh Deprey"
+   ]
+  },
+  "42": {
+   "n": "Adelaide Dubé",
+   "a": [
+    "Adelaide Depré"
+   ]
+  },
+  "50": {
+   "n": "Julia Thibodeau",
+   "a": [
+    "Julia Jendreau",
+    "Julia Jandreau"
+   ]
+  }
+ },
+ "add": [
+  {
+   "n": "Alexis Lausier",
+   "s": "M",
+   "g": 4,
+   "c": 13,
+   "l": 3,
+   "by": 1874,
+   "dy": 1922,
+   "b": [
+    [
+     "6 Jul 1874",
+     "Grand Isle, Aroostook, Maine, USA"
+    ]
+   ],
+   "d": [
+    [
+     "17 Sep 1922",
+     "Grand Isle, Aroostook, Maine, USA"
+    ]
+   ],
+   "st": "c",
+   "fc": [
+    "Lucien’s Social Security record and two family trees name Alexis and Julie as his parents. He and Julie married about 1906.",
+    "One index gives 1894 as his birth year, which must be a mistake: his son Camille was born in 1907."
+   ],
+   "a": [
+    "Alex Lausier"
+   ]
+  },
+  {
+   "n": "Julie Dionne",
+   "s": "F",
+   "g": 4,
+   "c": 13,
+   "l": 3,
+   "by": 1878,
+   "dy": 1935,
+   "b": [
+    [
+     "7 Feb 1878",
+     "Frenchville, Aroostook, Maine, USA"
+    ]
+   ],
+   "d": [
+    [
+     "13 Aug 1935",
+     "Eagle Lake, Aroostook, Maine, USA"
+    ]
+   ],
+   "st": "c",
+   "fc": [
+    "Her son Lucien’s Social Security record names her. A family tree gives her dates and her parents, Joseph Dionne and Marie-Luce Dubé."
+   ]
+  },
+  {
+   "n": "Damase Roy dit Lauzier",
+   "s": "M",
+   "g": 5,
+   "c": "+0",
+   "l": 3,
+   "by": 1842,
+   "dy": 1905,
+   "b": [
+    [
+     "1842",
+     "Grand Isle, Aroostook, Maine, USA"
+    ]
+   ],
+   "d": [
+    [
+     "11 Nov 1905",
+     "Grand Isle, Aroostook, Maine, USA"
+    ]
+   ],
+   "st": "c",
+   "fc": [
+    "He married Catherine Beaulieu on 3 November 1863.",
+    "The 1860 census of Grand Isle lists him in his parents’ house, with the name spelled “Lasie”. One tree puts his death at Saint David, the next parish."
+   ],
+   "a": [
+    "Damase Lausier",
+    "Damase Lauzier"
+   ]
+  },
+  {
+   "n": "Catherine Beaulieu",
+   "s": "F",
+   "g": 5,
+   "c": "+0",
+   "l": 3,
+   "by": 1832,
+   "dy": 1892,
+   "b": [
+    [
+     "27 Nov 1832",
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "d": [
+    [
+     "10 Mar 1892",
+     "Grand Isle, Aroostook, Maine, USA"
+    ]
+   ],
+   "st": "",
+   "fc": [
+    "A daughter of Antoine Hudon dit Beaulieu and Marie-Anne Lévesque, according to two family trees. I have not seen her baptism.",
+    "Your Ancestry tree has these dates. Another tree says born 1835 and died 9 March 1893."
+   ],
+   "a": [
+    "Catherine Hudon dite Beaulieu"
+   ]
+  },
+  {
+   "n": "Joseph Octave Dionne",
+   "s": "M",
+   "g": 5,
+   "c": "+1",
+   "l": 3,
+   "by": 1826,
+   "dy": 1909,
+   "b": [
+    [
+     "4 Oct 1826",
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "d": [
+    [
+     "18 Feb 1909",
+     "Madawaska, Aroostook, Maine, USA"
+    ]
+   ],
+   "st": "",
+   "fc": [
+    "Julie’s father in two trees. Your Ancestry tree has him twice, born in 1826 and in 1829, with the same death date. I have not seen his baptism, so the link to his parents is not proved."
+   ]
+  },
+  {
+   "n": "Marie-Luce Dubé",
+   "s": "F",
+   "g": 5,
+   "c": "+1",
+   "l": 3,
+   "by": 1838,
+   "dy": 1879,
+   "b": [
+    [
+     "3 Nov 1838",
+     "Rivière-du-Loup, Bas-Saint-Laurent, Québec, Canada"
+    ]
+   ],
+   "d": [
+    [
+     "3 Jan 1879",
+     "Frenchville, Aroostook, Maine, USA"
+    ]
+   ],
+   "st": "",
+   "fc": [
+    "The dates are from your own Ancestry tree. She died less than a year after Julie was born.",
+    "Her parents’ wedding in 1836 fits her birth, but I have not seen her baptism."
+   ],
+   "a": [
+    "Marie Lucie Dubé"
+   ]
+  },
+  {
+   "n": "Joseph Roy dit Lauzier",
+   "s": "M",
+   "g": 6,
+   "c": "+2",
+   "l": 3,
+   "by": 1817,
+   "dy": 1892,
+   "b": [
+    [
+     "1817",
+     "Kamouraska, Québec, Canada"
+    ]
+   ],
+   "d": [
+    [
+     "1892",
+     "Grand Isle, Aroostook, Maine, USA"
+    ]
+   ],
+   "st": "c",
+   "fc": [
+    "He married Élisabeth Thibodeau at Saint-Basile on 18 November 1839.",
+    "The 1860 census of Grand Isle lists him at 40, a labourer born in Canada, with Élisabeth and their children. The census taker wrote “Lasie”.",
+    "His parents come from your Ancestry tree. I found their wedding but not his baptism."
+   ],
+   "a": [
+    "Joseph Lausier",
+    "Joseph Lasie"
+   ]
+  },
+  {
+   "n": "Élisabeth Thibodeau",
+   "s": "F",
+   "g": 6,
+   "c": "+2",
+   "l": 3,
+   "by": 1822,
+   "dy": 1892,
+   "b": [
+    [
+     "1822",
+     ""
+    ]
+   ],
+   "d": [
+    [
+     "1892",
+     ""
+    ]
+   ],
+   "st": "c",
+   "fc": [
+    "The Saint-Basile register names her parents, Jean-Baptiste Thibodeau and Marie-Angèle Cyr, at her wedding on 18 November 1839."
+   ],
+   "a": [
+    "Marie Elisabeth Thibodeau"
+   ]
+  },
+  {
+   "n": "Antoine Hudon dit Beaulieu",
+   "s": "M",
+   "g": 6,
+   "c": "+3",
+   "l": 3,
+   "by": 1789,
+   "dy": 1874,
+   "b": [
+    [
+     "23 Jan 1789",
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "d": [
+    [
+     "20 Dec 1874",
+     "Saint-Basile, Madawaska, New Brunswick, Canada"
+    ]
+   ],
+   "st": "c",
+   "fc": [
+    "He married Marie-Anne Lévesque at Rivière-Ouelle on 7 May 1821 and moved to Madawaska. He is buried at Saint-Basile.",
+    "His baptism names his parents as Lambert Hudon dit Beaulieu and Marie-Louise Lizotte. Your Ancestry tree did not have them."
+   ],
+   "a": [
+    "Antoine Beaulieu"
+   ]
+  },
+  {
+   "n": "Marie-Anne Lévesque",
+   "s": "F",
+   "g": 6,
+   "c": "+3",
+   "l": 3,
+   "by": 1796,
+   "dy": 1881,
+   "b": [
+    [
+     "3 Jun 1796",
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "d": [
+    [
+     "16 Jan 1881",
+     "Saint-Basile, Madawaska, New Brunswick, Canada"
+    ]
+   ],
+   "st": "c",
+   "fc": [
+    "Her marriage in 1821 names her parents, Pascal Lévesque and Marie-Anne Lambert. Her gravestone page gives 1794 as her birth year."
+   ]
+  },
+  {
+   "n": "Joseph Dionne dit Sansoucy",
+   "s": "M",
+   "g": 6,
+   "c": "+4",
+   "l": 3,
+   "by": 1794,
+   "dy": 1879,
+   "b": [
+    [
+     "27 Apr 1794",
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "d": [
+    [
+     "24 Aug 1879",
+     ""
+    ]
+   ],
+   "st": "w",
+   "fc": [
+    "He married Antoinette Dubé at Rivière-Ouelle on 10 August 1818."
+   ],
+   "wt": "Dionne-578"
+  },
+  {
+   "n": "Marie-Antoinette Dubé",
+   "s": "F",
+   "g": 6,
+   "c": "+4",
+   "l": 3,
+   "by": 1793,
+   "dy": 1864,
+   "b": [
+    [
+     "13 Mar 1793",
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "d": [
+    [
+     "23 May 1864",
+     "Saint-Pacôme, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "st": "r",
+   "fc": [
+    "Your Ancestry tree says 1783. The register index says 1793, which fits: her parents married in 1788."
+   ]
+  },
+  {
+   "n": "Gabriel Dubé",
+   "s": "M",
+   "g": 6,
+   "c": "+5",
+   "l": 3,
+   "by": null,
+   "dy": null,
+   "b": [
+    [
+     "",
+     "Saint-Roch-des-Aulnaies, L'Islet, Quebec, Canada"
+    ]
+   ],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "He married Lucie Bouchard at Rivière-du-Loup in 1836. An index shows a Gabriel Dubé marrying there in 1820 too, so she may have been his second wife.",
+    "Your Ancestry tree says he was born about 1790, but his parents only married in 1792."
+   ],
+   "a": [
+    "Gabriel Dubé II"
+   ]
+  },
+  {
+   "n": "Lucie Bouchard",
+   "s": "F",
+   "g": 6,
+   "c": "+5",
+   "l": 3,
+   "by": 1797,
+   "dy": null,
+   "b": [
+    [
+     "About 1797",
+     "Rivière-du-Loup, Bas-Saint-Laurent, Québec, Canada"
+    ]
+   ],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "The index has her wedding in 1836. Her parents are not known."
+   ]
+  },
+  {
+   "n": "Joseph-François Roy dit Lauzier",
+   "s": "M",
+   "g": 7,
+   "c": "+6",
+   "l": 3,
+   "by": 1788,
+   "dy": 1862,
+   "b": [
+    [
+     "12 Sep 1788",
+     "Kamouraska, Québec, Canada"
+    ]
+   ],
+   "d": [
+    [
+     "12 Nov 1862",
+     "L'Isle-Verte, Bas-Canada"
+    ]
+   ],
+   "st": "r",
+   "fc": [
+    "He married Cécile Mongeon at Kamouraska on 14 August 1810.",
+    "His burial says he was 76, so he may have been born about 1786. One tree puts his death at nearby Saint-Éloi."
+   ]
+  },
+  {
+   "n": "Marie-Cécile Mongeon",
+   "s": "F",
+   "g": 7,
+   "c": "+6",
+   "l": 3,
+   "by": 1789,
+   "dy": 1828,
+   "b": [
+    [
+     "12 Mar 1789",
+     "Cap-Saint-Ignace, Montmagny, Quebec, Canada"
+    ]
+   ],
+   "d": [
+    [
+     "13 Aug 1828",
+     "L'Isle-Verte, Bas-Canada"
+    ]
+   ],
+   "st": "r",
+   "fc": [
+    "A Quebec marriage index lists the wedding. The dates are from your own Ancestry tree."
+   ]
+  },
+  {
+   "n": "Jean-Baptiste Thibodeau",
+   "s": "M",
+   "g": 7,
+   "c": "+7",
+   "l": 3,
+   "by": 1784,
+   "dy": 1847,
+   "b": [
+    [
+     "1784",
+     ""
+    ]
+   ],
+   "d": [
+    [
+     "1847",
+     ""
+    ]
+   ],
+   "st": "",
+   "fc": [
+    "His daughter’s wedding in 1839 names him. His dates and parents are from your Ancestry tree. He would be a brother of David Joseph Thibodeau, who is also your ancestor through Anita Jandreau."
+   ],
+   "a": [
+    "Jean-Baptiste Thibodeau IV"
+   ]
+  },
+  {
+   "n": "Marie-Angèle Cyr",
+   "s": "F",
+   "g": 7,
+   "c": "+7",
+   "l": 3,
+   "by": 1789,
+   "dy": 1855,
+   "b": [
+    [
+     "17 Feb 1789",
+     "Saint-Basile, Madawaska, New Brunswick, Canada"
+    ]
+   ],
+   "d": [
+    [
+     "30 Apr 1855",
+     "Saint-Basile, Madawaska, New Brunswick, Canada"
+    ]
+   ],
+   "st": "w",
+   "fc": [
+    "WikiTree gives 17 February 1791. She was a sister of Marie Celeste Cyr, who is also your ancestor. Two sisters married two Thibodeaus."
+   ],
+   "wt": "Cyr-1068"
+  },
+  {
+   "n": "Lambert Hudon dit Beaulieu",
+   "s": "M",
+   "g": 7,
+   "c": "+8",
+   "l": 3,
+   "by": 1756,
+   "dy": 1823,
+   "b": [
+    [
+     "3 Feb 1756",
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "d": [
+    [
+     "22 Nov 1823",
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "st": "w",
+   "fc": [
+    "He married Louise Lizotte at Rivière-Ouelle on 29 January 1787. The marriage names his parents. Another man of the same name lived there at the same time."
+   ],
+   "wt": "Hudon-30"
+  },
+  {
+   "n": "Marie-Louise Lizotte",
+   "s": "F",
+   "g": 7,
+   "c": "+8",
+   "l": 3,
+   "by": 1766,
+   "dy": 1817,
+   "b": [
+    [
+     "13 May 1766",
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "d": [
+    [
+     "1817",
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "st": "w",
+   "fc": [],
+   "wt": "Lisot-11"
+  },
+  {
+   "n": "Pascal Lévesque",
+   "s": "M",
+   "g": 7,
+   "c": "+9",
+   "l": 3,
+   "by": 1766,
+   "dy": 1852,
+   "b": [
+    [
+     "11 Feb 1766",
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "d": [
+    [
+     "15 Nov 1852",
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "st": "r",
+   "fc": [
+    "He was a twin. He married Marie-Anne Lambert at Rivière-Ouelle in February 1790. Your Ancestry tree had his mother but not his father."
+   ],
+   "a": [
+    "Paschal Lévesque"
+   ]
+  },
+  {
+   "n": "Marie-Anne Lambert dit Aubin",
+   "s": "F",
+   "g": 7,
+   "c": "+9",
+   "l": 3,
+   "by": 1773,
+   "dy": 1806,
+   "b": [
+    [
+     "3 Sep 1773",
+     ""
+    ]
+   ],
+   "d": [
+    [
+     "25 Sep 1806",
+     "Kamouraska, Québec, Canada"
+    ]
+   ],
+   "st": "r",
+   "fc": [
+    "A Quebec marriage index lists the wedding."
+   ]
+  },
+  {
+   "n": "Joseph Dionne dit Sansoucy",
+   "s": "M",
+   "g": 7,
+   "c": "+10",
+   "l": 3,
+   "by": 1766,
+   "dy": 1829,
+   "b": [
+    [
+     "3 Jun 1766",
+     "Sainte-Anne-de-la-Pocatière, Bas-Saint-Laurent, Québec, Canada"
+    ]
+   ],
+   "d": [
+    [
+     "6 Aug 1829",
+     "Sainte-Anne-de-la-Pocatière, Bas-Saint-Laurent, Québec, Canada"
+    ]
+   ],
+   "st": "r",
+   "fc": [
+    "He married Victoire Ouellet at Rivière-Ouelle in 1792."
+   ]
+  },
+  {
+   "n": "Marie-Victoire Ouellet",
+   "s": "F",
+   "g": 7,
+   "c": "+10",
+   "l": 3,
+   "by": 1773,
+   "dy": 1848,
+   "b": [
+    [
+     "7 Jun 1773",
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "d": [
+    [
+     "1 May 1848",
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "st": "r",
+   "fc": [
+    "A Quebec marriage index lists the wedding."
+   ]
+  },
+  {
+   "n": "Joseph Dubé",
+   "s": "M",
+   "g": 7,
+   "c": "+11",
+   "l": 3,
+   "by": 1757,
+   "dy": 1816,
+   "b": [
+    [
+     "6 Sep 1757",
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "d": [
+    [
+     "5 Apr 1816",
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "st": "w",
+   "fc": [
+    "He was a farmer. He married Marguerite Lavoie at Rivière-Ouelle on 14 January 1788. His mother died 19 days after he was born."
+   ],
+   "wt": "Dubé-382"
+  },
+  {
+   "n": "Marie-Marguerite Lavoie",
+   "s": "F",
+   "g": 7,
+   "c": "+11",
+   "l": 3,
+   "by": 1766,
+   "dy": 1842,
+   "b": [
+    [
+     "20 Jul 1766",
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "d": [
+    [
+     "20 Jun 1842",
+     "Saint-Denis, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "st": "w",
+   "fc": [
+    "Your Ancestry tree had no name here."
+   ],
+   "wt": "Lavoie-278"
+  },
+  {
+   "n": "Joseph Gabriel Dubé",
+   "s": "M",
+   "g": 7,
+   "c": "+12",
+   "l": 3,
+   "by": 1766,
+   "dy": 1838,
+   "b": [
+    [
+     "24 Apr 1766",
+     "Sainte-Anne-de-la-Pocatière, Bas-Saint-Laurent, Québec, Canada"
+    ]
+   ],
+   "d": [
+    [
+     "1 Oct 1838",
+     "Saint-Roch-des-Aulnaies, L'Islet, Quebec, Canada"
+    ]
+   ],
+   "st": "r",
+   "fc": [
+    "He married Marguerite Blanchet at Saint-Roch-des-Aulnaies in 1792. His parents come from your Ancestry tree."
+   ]
+  },
+  {
+   "n": "Marguerite Blanchet",
+   "s": "F",
+   "g": 7,
+   "c": "+12",
+   "l": 3,
+   "by": 1776,
+   "dy": 1815,
+   "b": [
+    [
+     "3 Mar 1776",
+     "L'Islet sur Mer, L'Islet, Quebec, Canada"
+    ]
+   ],
+   "d": [
+    [
+     "21 Feb 1815",
+     "Saint-Roch-des-Aulnaies, L'Islet, Quebec, Canada"
+    ]
+   ],
+   "st": "r",
+   "fc": [
+    "A Quebec marriage index lists the wedding. The dates are from your own Ancestry tree."
+   ]
+  },
+  {
+   "n": "Joseph Augustin Roy dit Lauzier",
+   "s": "M",
+   "g": 8,
+   "c": "+14",
+   "l": 3,
+   "by": 1754,
+   "dy": 1813,
+   "b": [
+    [
+     "18 Oct 1754",
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "d": [
+    [
+     "14 Oct 1813",
+     "Kamouraska, Québec, Canada"
+    ]
+   ],
+   "st": "r",
+   "fc": [
+    "He married Marie-Josephte Dupéré at Rivière-Ouelle on 4 February 1782."
+   ]
+  },
+  {
+   "n": "Marie-Josephte Dupéré",
+   "s": "F",
+   "g": 8,
+   "c": "+14",
+   "l": 3,
+   "by": 1757,
+   "dy": 1838,
+   "b": [
+    [
+     "25 Apr 1757",
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "d": [
+    [
+     "7 Jun 1838",
+     "Sainte-Anne-de-la-Pocatière, Bas-Saint-Laurent, Québec, Canada"
+    ]
+   ],
+   "st": "r",
+   "fc": [
+    "A Quebec marriage index lists the wedding."
+   ]
+  },
+  {
+   "n": "Jean-Alexis Mongeon",
+   "s": "M",
+   "g": 8,
+   "c": "+15",
+   "l": 3,
+   "by": 1761,
+   "dy": 1828,
+   "b": [
+    [
+     "9 Jun 1761",
+     "Cap-Saint-Ignace, Montmagny, Quebec, Canada"
+    ]
+   ],
+   "d": [
+    [
+     "7 Jun 1828",
+     "Kamouraska, Québec, Canada"
+    ]
+   ],
+   "st": "r",
+   "fc": [
+    "He married Ursule Richard at Cap-Saint-Ignace on 23 January 1781. That entry calls him Jean-Alexandre."
+   ]
+  },
+  {
+   "n": "Ursule Richard",
+   "s": "F",
+   "g": 8,
+   "c": "+15",
+   "l": 3,
+   "by": 1755,
+   "dy": 1832,
+   "b": [
+    [
+     "1755",
+     ""
+    ]
+   ],
+   "d": [
+    [
+     "1832",
+     ""
+    ]
+   ],
+   "st": "r",
+   "fc": [
+    "A Quebec marriage index lists the wedding."
+   ]
+  },
+  {
+   "n": "Antoine Hudon dit Beaulieu",
+   "s": "M",
+   "g": 8,
+   "c": "+18",
+   "l": 3,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "His son’s marriage in 1787 names him and says he had died."
+   ]
+  },
+  {
+   "n": "Marie-Françoise Lavoie",
+   "s": "F",
+   "g": 8,
+   "c": "+18",
+   "l": 3,
+   "by": 1724,
+   "dy": 1813,
+   "b": [
+    [
+     "Jun 1724",
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "d": [
+    [
+     "29 Jul 1813",
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "st": "r",
+   "fc": [
+    "Her son’s marriage in 1787 names her."
+   ]
+  },
+  {
+   "n": "Jean-Baptiste Lizotte",
+   "s": "M",
+   "g": 8,
+   "c": "+19",
+   "l": 3,
+   "by": 1735,
+   "dy": 1812,
+   "b": [
+    [
+     "23 Jan 1735",
+     "Saint-Roch-des-Aulnaies, L'Islet, Quebec, Canada"
+    ]
+   ],
+   "d": [
+    [
+     "2 Apr 1812",
+     ""
+    ]
+   ],
+   "st": "w",
+   "fc": [
+    "He married Marie-Louise Plourde at Rivière-Ouelle on 11 January 1762."
+   ],
+   "wt": "Lizot-57"
+  },
+  {
+   "n": "Marie-Louise Plourde",
+   "s": "F",
+   "g": 8,
+   "c": "+19",
+   "l": 3,
+   "by": 1738,
+   "dy": 1821,
+   "b": [
+    [
+     "21 Sep 1738",
+     "Sainte-Anne-de-la-Pocatière, Bas-Saint-Laurent, Québec, Canada"
+    ]
+   ],
+   "d": [
+    [
+     "29 May 1821",
+     "Saint-Basile, Madawaska, New Brunswick, Canada"
+    ]
+   ],
+   "st": "w",
+   "fc": [
+    "She was baptised at La Pocatière and died at Saint-Basile, far up the river."
+   ],
+   "wt": "Plourde-114"
+  },
+  {
+   "n": "Jean-Baptiste Lévesque",
+   "s": "M",
+   "g": 8,
+   "c": "+20",
+   "l": 3,
+   "by": 1710,
+   "dy": 1784,
+   "b": [
+    [
+     "9 Apr 1710",
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "d": [
+    [
+     "5 May 1784",
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "st": "r",
+   "fc": [
+    "He married Marie-Angélique Miville Deschênes at Rivière-Ouelle on 7 January 1764."
+   ]
+  },
+  {
+   "n": "Marie-Angélique Miville dite Deschênes",
+   "s": "F",
+   "g": 8,
+   "c": "+20",
+   "l": 3,
+   "by": 1737,
+   "dy": 1811,
+   "b": [
+    [
+     "21 Oct 1737",
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "d": [
+    [
+     "19 Dec 1811",
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "st": "r",
+   "fc": []
+  },
+  {
+   "n": "François Lambert dit Aubin",
+   "s": "M",
+   "g": 8,
+   "c": "+21",
+   "l": 3,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "",
+   "fc": [
+    "From your Ancestry tree. I found the wedding of this couple in 1751 at Saint-Nicolas, but nothing that names them as Marie-Anne’s parents."
+   ]
+  },
+  {
+   "n": "Marie-Marguerite Demers",
+   "s": "F",
+   "g": 8,
+   "c": "+21",
+   "l": 3,
+   "by": 1728,
+   "dy": 1794,
+   "b": [
+    [
+     "24 Sep 1728",
+     "Saint-Nicolas, Lévis, Québec, Canada"
+    ]
+   ],
+   "d": [
+    [
+     "24 Aug 1794",
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "st": "",
+   "fc": [
+    "From your Ancestry tree. I found the wedding of this couple in 1751 at Saint-Nicolas, but nothing that names them as Marie-Anne’s parents. She would have been almost 45 when Marie-Anne was born."
+   ],
+   "a": [
+    "Marie-Marguerite Dumais"
+   ]
+  },
+  {
+   "n": "Joseph-Marie Dionne",
+   "s": "M",
+   "g": 8,
+   "c": "+22",
+   "l": 3,
+   "by": 1743,
+   "dy": 1839,
+   "b": [
+    [
+     "11 Feb 1743",
+     "Sainte-Anne-de-la-Pocatière, Bas-Saint-Laurent, Québec, Canada"
+    ]
+   ],
+   "d": [
+    [
+     "10 Jul 1839",
+     ""
+    ]
+   ],
+   "st": "r",
+   "fc": [
+    "He married Marie-Anne Sirois at La Pocatière in 1765, and Angélique Paradis at Rivière-Ouelle in 1773."
+   ]
+  },
+  {
+   "n": "Marie-Anne Sirois dit Duplessis",
+   "s": "F",
+   "g": 8,
+   "c": "+22",
+   "l": 3,
+   "by": 1746,
+   "dy": 1772,
+   "b": [
+    [
+     "6 Apr 1746",
+     ""
+    ]
+   ],
+   "d": [
+    [
+     "7 Mar 1772",
+     ""
+    ]
+   ],
+   "st": "r",
+   "fc": [
+    "Her marriage in 1765 is under the name Duplessis."
+   ]
+  },
+  {
+   "n": "François Ouellet",
+   "s": "M",
+   "g": 8,
+   "c": "+23",
+   "l": 3,
+   "by": 1745,
+   "dy": 1786,
+   "b": [
+    [
+     "7 Feb 1745",
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "d": [
+    [
+     "7 Oct 1786",
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "st": "r",
+   "fc": [
+    "He married Angélique Boucher at Rivière-Ouelle on 19 November 1770. His parents are not confirmed, but Grégoire Ouellet and Geneviève Bérubé are likely."
+   ]
+  },
+  {
+   "n": "Marie-Angélique Boucher",
+   "s": "F",
+   "g": 8,
+   "c": "+23",
+   "l": 3,
+   "by": 1744,
+   "dy": 1786,
+   "b": [
+    [
+     "31 Dec 1744",
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "d": [
+    [
+     "6 Nov 1786",
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "st": "r",
+   "fc": [
+    "Her marriage names her father as Pierre Boucher. She and François died a month apart."
+   ]
+  },
+  {
+   "n": "Joseph Dubé",
+   "s": "M",
+   "g": 8,
+   "c": "+24",
+   "l": 3,
+   "by": 1733,
+   "dy": 1820,
+   "b": [
+    [
+     "12 Mar 1733",
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "d": [
+    [
+     "13 May 1820",
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "st": "r",
+   "fc": [
+    "He married Geneviève Hudon at Rivière-Ouelle in 1754."
+   ]
+  },
+  {
+   "n": "Marie-Geneviève Hudon dite Beaulieu",
+   "s": "F",
+   "g": 8,
+   "c": "+24",
+   "l": 3,
+   "by": 1733,
+   "dy": 1757,
+   "b": [
+    [
+     "14 Feb 1733",
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "d": [
+    [
+     "25 Sep 1757",
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "st": "r",
+   "fc": [
+    "She died at 24, days after her son Joseph was born."
+   ]
+  },
+  {
+   "n": "Jean-Roch Lavoie",
+   "s": "M",
+   "g": 8,
+   "c": "+25",
+   "l": 3,
+   "by": 1738,
+   "dy": 1815,
+   "b": [
+    [
+     "24 Mar 1738",
+     ""
+    ]
+   ],
+   "d": [
+    [
+     "6 Sep 1815",
+     ""
+    ]
+   ],
+   "st": "r",
+   "fc": []
+  },
+  {
+   "n": "Josephte Bérubé",
+   "s": "F",
+   "g": 8,
+   "c": "+25",
+   "l": 3,
+   "by": 1742,
+   "dy": 1830,
+   "b": [
+    [
+     "4 Jan 1742",
+     ""
+    ]
+   ],
+   "d": [
+    [
+     "3 Jun 1830",
+     ""
+    ]
+   ],
+   "st": "r",
+   "fc": []
+  },
+  {
+   "n": "Noël-Joseph Blanchet",
+   "s": "M",
+   "g": 8,
+   "c": "+27",
+   "l": 3,
+   "by": 1742,
+   "dy": 1793,
+   "b": [
+    [
+     "16 Apr 1742",
+     "L'Islet sur Mer, L'Islet, Quebec, Canada"
+    ]
+   ],
+   "d": [
+    [
+     "22 Nov 1793",
+     "Saint-Roch-des-Aulnaies, L'Islet, Quebec, Canada"
+    ]
+   ],
+   "st": "r",
+   "fc": [
+    "He married Véronique Cloutier at L’Islet on 19 August 1771. The entry names both sets of parents."
+   ]
+  },
+  {
+   "n": "Élisabeth-Véronique Cloutier",
+   "s": "F",
+   "g": 8,
+   "c": "+27",
+   "l": 3,
+   "by": 1740,
+   "dy": 1839,
+   "b": [
+    [
+     "22 Aug 1740",
+     "L'Islet sur Mer, L'Islet, Quebec, Canada"
+    ]
+   ],
+   "d": [
+    [
+     "1839",
+     "Saint-Roch-des-Aulnaies, L'Islet, Quebec, Canada"
+    ]
+   ],
+   "st": "r",
+   "fc": []
+  },
+  {
+   "n": "Augustin Roy dit Lauzier",
+   "s": "M",
+   "g": 9,
+   "c": "+28",
+   "l": 3,
+   "by": 1723,
+   "dy": 1785,
+   "b": [
+    [
+     "26 Nov 1723",
+     "Boucherville, Canada, Nouvelle-France"
+    ]
+   ],
+   "d": [
+    [
+     "12 Nov 1785",
+     "Sainte-Anne-de-la-Pocatière, Bas-Saint-Laurent, Québec, Canada"
+    ]
+   ],
+   "st": "w",
+   "fc": [
+    "He married Marie-Angélique Lizotte at La Pocatière on 12 November 1753.",
+    "WikiTree dates his parents’ marriage to 1725, two years after this birth date, so one of the two dates is probably wrong."
+   ],
+   "wt": "Roy-1679"
+  },
+  {
+   "n": "Marie-Angélique Lizotte",
+   "s": "F",
+   "g": 9,
+   "c": "+28",
+   "l": 3,
+   "by": 1732,
+   "dy": null,
+   "b": [
+    [
+     "22 Feb 1732",
+     "Sainte-Anne-de-la-Pocatière, Bas-Saint-Laurent, Québec, Canada"
+    ]
+   ],
+   "d": [],
+   "st": "r",
+   "fc": []
+  },
+  {
+   "n": "Charles-Michel Dupéré",
+   "s": "M",
+   "g": 9,
+   "c": "+29",
+   "l": 3,
+   "by": 1716,
+   "dy": 1793,
+   "b": [
+    [
+     "12 May 1716",
+     "Québec, Nouvelle-France"
+    ]
+   ],
+   "d": [
+    [
+     "1793",
+     ""
+    ]
+   ],
+   "st": "r",
+   "fc": []
+  },
+  {
+   "n": "Marie-Angélique Lévesque",
+   "s": "F",
+   "g": 9,
+   "c": "+29",
+   "l": 3,
+   "by": 1719,
+   "dy": 1781,
+   "b": [
+    [
+     "29 Nov 1719",
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "d": [
+    [
+     "11 Feb 1781",
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "st": "r",
+   "fc": []
+  },
+  {
+   "n": "Jean-Nicolas Mongeon",
+   "s": "M",
+   "g": 9,
+   "c": "+30",
+   "l": 3,
+   "by": 1733,
+   "dy": 1811,
+   "b": [
+    [
+     "25 Apr 1733",
+     "Beauport, Province de Québec"
+    ]
+   ],
+   "d": [
+    [
+     "13 May 1811",
+     "Cap-Saint-Ignace, Montmagny, Quebec, Canada"
+    ]
+   ],
+   "st": "r",
+   "fc": [
+    "His son’s marriage in 1781 names him."
+   ]
+  },
+  {
+   "n": "Marie-Anne Paquet",
+   "s": "F",
+   "g": 9,
+   "c": "+30",
+   "l": 3,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "Her son’s marriage in 1781 names her."
+   ]
+  },
+  {
+   "n": "Nicolas Lizotte",
+   "s": "M",
+   "g": 9,
+   "c": "+34",
+   "l": 3,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "His son’s marriage in 1762 names him."
+   ]
+  },
+  {
+   "n": "Marie-Madeleine Miville dite Deschênes",
+   "s": "F",
+   "g": 9,
+   "c": "+34",
+   "l": 3,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "Her son’s marriage in 1762 names her."
+   ]
+  },
+  {
+   "n": "Augustin Plourde",
+   "s": "M",
+   "g": 9,
+   "c": "+35",
+   "l": 3,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "His daughter’s marriage in 1762 names him and says he had died."
+   ]
+  },
+  {
+   "n": "Marie-Madeleine Lévesque",
+   "s": "F",
+   "g": 9,
+   "c": "+35",
+   "l": 3,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "Her daughter’s marriage in 1762 names her."
+   ]
+  },
+  {
+   "n": "Pierre-François Miville dit Deschênes",
+   "s": "M",
+   "g": 9,
+   "c": "+37",
+   "l": 3,
+   "by": 1702,
+   "dy": null,
+   "b": [
+    [
+     "1702",
+     ""
+    ]
+   ],
+   "d": [],
+   "st": "r",
+   "fc": []
+  },
+  {
+   "n": "Marie Paradis",
+   "s": "F",
+   "g": 9,
+   "c": "+37",
+   "l": 3,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "r",
+   "fc": []
+  },
+  {
+   "n": "Louis-Charles Hudon dit Beaulieu",
+   "s": "M",
+   "g": 9,
+   "c": "+45",
+   "l": 3,
+   "by": 1697,
+   "dy": 1751,
+   "b": [
+    [
+     "4 Dec 1697",
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "d": [
+    [
+     "23 Apr 1751",
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "st": "",
+   "fc": [
+    "From your Ancestry list. Probably Geneviève’s father, but I did not find her baptism."
+   ]
+  },
+  {
+   "n": "Geneviève-Angélique Lévesque",
+   "s": "F",
+   "g": 9,
+   "c": "+45",
+   "l": 3,
+   "by": 1707,
+   "dy": 1770,
+   "b": [
+    [
+     "10 May 1707",
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "d": [
+    [
+     "11 May 1770",
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "st": "",
+   "fc": [
+    "From your Ancestry list. Probably Geneviève’s mother, but I did not find the baptism."
+   ]
+  },
+  {
+   "n": "Noël Blanchet",
+   "s": "M",
+   "g": 9,
+   "c": "+48",
+   "l": 3,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "His son’s marriage in 1771 names him."
+   ]
+  },
+  {
+   "n": "Xaintes Fortin",
+   "s": "F",
+   "g": 9,
+   "c": "+48",
+   "l": 3,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "Her son’s marriage in 1771 names her."
+   ]
+  },
+  {
+   "n": "Jean-Baptiste Cloutier",
+   "s": "M",
+   "g": 9,
+   "c": "+49",
+   "l": 3,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "His daughter’s marriage in 1771 names him."
+   ]
+  },
+  {
+   "n": "Angélique-Élisabeth Thibault",
+   "s": "F",
+   "g": 9,
+   "c": "+49",
+   "l": 3,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "Her daughter’s marriage in 1771 names her."
+   ]
+  },
+  {
+   "n": "Augustin Roy dit Lauzier",
+   "s": "M",
+   "g": 10,
+   "c": "+50",
+   "l": 3,
+   "by": 1701,
+   "dy": 1790,
+   "b": [
+    [
+     "5 Jun 1701",
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "d": [
+    [
+     "10 Apr 1790",
+     "Sainte-Anne-de-la-Pocatière, Bas-Saint-Laurent, Québec, Canada"
+    ]
+   ],
+   "st": "w",
+   "fc": [
+    "His parents, Pierre Roy and Marie Anne Martin, were already in your tree through Anita Jandreau. So Lucien and Anita were distant cousins."
+   ],
+   "wt": "Roy-1416",
+   "a": [
+    "Augustin Roy dit Desjardins"
+   ]
+  },
+  {
+   "n": "Jeanne Boucher de Montbrun",
+   "s": "F",
+   "g": 10,
+   "c": "+50",
+   "l": 3,
+   "by": 1693,
+   "dy": 1749,
+   "b": [
+    [
+     "10 Sep 1693",
+     ""
+    ]
+   ],
+   "d": [
+    [
+     "1 Jul 1749",
+     "Sainte-Anne-de-la-Pocatière, Bas-Saint-Laurent, Québec, Canada"
+    ]
+   ],
+   "st": "r",
+   "fc": []
+  },
+  {
+   "n": "Honoré Bossé",
+   "s": "M",
+   "g": 6,
+   "c": 48,
+   "l": 2,
+   "by": 1832,
+   "dy": 1912,
+   "b": [
+    [
+     "26 Nov 1832",
+     "Saint-Pascal, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "d": [
+    [
+     "25 Jun 1912",
+     "New Canada, Aroostook, Maine, USA"
+    ]
+   ],
+   "st": "r",
+   "fc": [
+    "He married Marie-Salomée Jalbert at Sainte-Luce church in Frenchville on 9 January 1855. The entry names his parents.",
+    "In 1860 they lived next door to her parents, and the census lists their baby Magdaline, three months old. One study dates his death to 26 June 1913."
+   ],
+   "a": [
+    "Henry Bossé"
+   ]
+  },
+  {
+   "n": "Marie-Salomée Jalbert",
+   "s": "F",
+   "g": 6,
+   "c": 48,
+   "l": 2,
+   "by": 1835,
+   "dy": 1912,
+   "b": [
+    [
+     "9 Dec 1835",
+     "Rivière-du-Loup, Bas-Saint-Laurent, Québec, Canada"
+    ]
+   ],
+   "d": [
+    [
+     "27 Nov 1912",
+     "Fort Kent, Aroostook, Maine, USA"
+    ]
+   ],
+   "st": "r",
+   "fc": [
+    "She was baptised at Rivière-du-Loup on 12 December 1835 and is buried in the old St. Louis cemetery at Fort Kent."
+   ],
+   "a": [
+    "Salome Jalbert"
+   ]
+  },
+  {
+   "n": "François Bossé",
+   "s": "M",
+   "g": 7,
+   "c": "+70",
+   "l": 2,
+   "by": 1803,
+   "dy": 1873,
+   "b": [
+    [
+     "24 May 1803",
+     "Kamouraska, Québec, Canada"
+    ]
+   ],
+   "d": [
+    [
+     "Feb 1873",
+     "Sainte-Hélène, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "st": "r",
+   "fc": [
+    "He married Pélagie Thibault at Kamouraska on 23 January 1827, at 23. His death is given as 10 or 19 February 1873."
+   ]
+  },
+  {
+   "n": "Marie-Pélagie Thibault",
+   "s": "F",
+   "g": 7,
+   "c": "+70",
+   "l": 2,
+   "by": 1806,
+   "dy": 1874,
+   "b": [
+    [
+     "22 Feb 1806",
+     "Kamouraska, Québec, Canada"
+    ]
+   ],
+   "d": [
+    [
+     "2 Jul 1874",
+     ""
+    ]
+   ],
+   "st": "r",
+   "fc": [
+    "She was 20 when she married in 1827."
+   ]
+  },
+  {
+   "n": "François Bossé",
+   "s": "M",
+   "g": 8,
+   "c": "+72",
+   "l": 2,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "A farmer at Kamouraska. His son’s baptism in 1803 names him."
+   ]
+  },
+  {
+   "n": "Marie-Françoise Bérubé",
+   "s": "F",
+   "g": 8,
+   "c": "+72",
+   "l": 2,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "Her son’s baptism in 1803 names her."
+   ]
+  },
+  {
+   "n": "François Thibault",
+   "s": "M",
+   "g": 8,
+   "c": "+73",
+   "l": 2,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "A farmer at Kamouraska. His daughter’s records name him."
+   ]
+  },
+  {
+   "n": "Magdeleine Lavoie",
+   "s": "F",
+   "g": 8,
+   "c": "+73",
+   "l": 2,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "Her daughter’s records name her."
+   ]
+  },
+  {
+   "n": "Édouard Jalbert",
+   "s": "M",
+   "g": 7,
+   "c": "+71",
+   "l": 2,
+   "by": 1809,
+   "dy": 1881,
+   "b": [
+    [
+     "3 Feb 1809",
+     "Saint-Jean-Port-Joli, Quebec, Canada"
+    ]
+   ],
+   "d": [
+    [
+     "28 Jun 1881",
+     "Fort Kent, Aroostook, Maine, USA"
+    ]
+   ],
+   "st": "r",
+   "fc": [
+    "He married Luce Vaillancourt at Saint-Jean-Port-Joli on 21 September 1827.",
+    "They came to the upper St. John River between 1836 and 1839. Census takers wrote the name as “LBaire” in 1850 and “Gilbert” in 1860."
+   ],
+   "a": [
+    "Edward Jalbert",
+    "Edward Gilbert"
+   ]
+  },
+  {
+   "n": "Luce Vaillancourt",
+   "s": "F",
+   "g": 7,
+   "c": "+71",
+   "l": 2,
+   "by": 1811,
+   "dy": null,
+   "b": [
+    [
+     "9 Nov 1811",
+     "Saint-Jean-Port-Joli, Quebec, Canada"
+    ]
+   ],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "She was still living in 1885, when she was godmother to a grandson. Your Ancestry tree says she died in 1910, which would make her 98 or 99."
+   ],
+   "a": [
+    "Marie-Luce Vaillancourt"
+   ]
+  },
+  {
+   "n": "Barthélemy Dubé",
+   "s": "M",
+   "g": 7,
+   "c": 69,
+   "l": 2,
+   "by": 1742,
+   "dy": 1815,
+   "b": [
+    [
+     "6 Oct 1742",
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "d": [
+    [
+     "1815",
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "st": "",
+   "fc": [
+    "He married Marie-Louise Lepage after his first wife, Angélique Hudon, died in 1769. Your Ancestry tree has 21 October 1742.",
+    "The link to Étienne is from one online family tree and your Ancestry list. That tree has Étienne born in 1780, not 1791."
+   ]
+  },
+  {
+   "n": "Marie-Louise Lepage dite Lafosse",
+   "s": "F",
+   "g": 7,
+   "c": 69,
+   "l": 2,
+   "by": 1748,
+   "dy": 1803,
+   "b": [
+    [
+     "8 Jun 1748",
+     "Rimouski, Bas-Saint-Laurent, Québec, Canada"
+    ]
+   ],
+   "d": [
+    [
+     "7 Mar 1803",
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "st": "",
+   "fc": [
+    "Your Ancestry tree says she died in 1815, on the same day as her husband, which looks like a copying mistake."
+   ]
+  },
+  {
+   "n": "François-Noël Jalbert",
+   "s": "M",
+   "g": 8,
+   "c": "+78",
+   "l": 2,
+   "by": 1778,
+   "dy": 1815,
+   "b": [
+    [
+     "About 1778",
+     ""
+    ]
+   ],
+   "d": [
+    [
+     "11 Nov 1815",
+     "Saint-Jean-Port-Joli, Québec"
+    ]
+   ],
+   "st": "r",
+   "fc": [
+    "He married Marie-Catherine Dutremblay dit Desrosiers on 28 Apr 1800 at Saint-Jean-Port-Joli."
+   ]
+  },
+  {
+   "n": "Marie-Catherine Dutremblay dit Desrosiers",
+   "s": "F",
+   "g": 8,
+   "c": "+78",
+   "l": 2,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "",
+   "fc": []
+  },
+  {
+   "n": "Jean Baptiste Vaillancourt",
+   "s": "M",
+   "g": 8,
+   "c": "+79",
+   "l": 2,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "He married Marie-Rose Dubé on 22 Jul 1804 at Saint-Jean-Port-Joli."
+   ]
+  },
+  {
+   "n": "Marie-Rose Dubé",
+   "s": "F",
+   "g": 8,
+   "c": "+79",
+   "l": 2,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "",
+   "fc": []
+  },
+  {
+   "n": "Noël Jalbert",
+   "s": "M",
+   "g": 9,
+   "c": "+82",
+   "l": 2,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "",
+   "fc": []
+  },
+  {
+   "n": "Elisabeth Bernier",
+   "s": "F",
+   "g": 9,
+   "c": "+82",
+   "l": 2,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "",
+   "fc": []
+  },
+  {
+   "n": "Germain Dutremblay dit Desrosiers",
+   "s": "M",
+   "g": 9,
+   "c": "+83",
+   "l": 2,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "He married Marie Barbe Morin on 13 Feb 1764 at Saint-Roch."
+   ]
+  },
+  {
+   "n": "Marie Barbe Morin",
+   "s": "F",
+   "g": 9,
+   "c": "+83",
+   "l": 2,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "",
+   "fc": []
+  },
+  {
+   "n": "Ignace Vaillancourt",
+   "s": "M",
+   "g": 9,
+   "c": "+84",
+   "l": 2,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "He married Élisabeth Lemieux on 17 Jul 1781 at Saint-Thomas."
+   ]
+  },
+  {
+   "n": "Élisabeth Lemieux",
+   "s": "F",
+   "g": 9,
+   "c": "+84",
+   "l": 2,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "",
+   "fc": []
+  },
+  {
+   "n": "Jean Baptiste Dubé",
+   "s": "M",
+   "g": 9,
+   "c": "+85",
+   "l": 2,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "He married Véronique Fournier on 21 Jan 1771 at Saint-Jean-Port-Joli."
+   ]
+  },
+  {
+   "n": "Véronique Fournier",
+   "s": "F",
+   "g": 9,
+   "c": "+85",
+   "l": 2,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "",
+   "fc": []
+  },
+  {
+   "n": "Joseph Jalbert",
+   "s": "M",
+   "g": 10,
+   "c": "+86",
+   "l": 2,
+   "by": 1699,
+   "dy": null,
+   "b": [
+    [
+     "17 May 1699",
+     "Cap-Saint-Ignace, Québec"
+    ]
+   ],
+   "d": [],
+   "st": "r",
+   "fc": []
+  },
+  {
+   "n": "Marguerite Aubertin",
+   "s": "F",
+   "g": 10,
+   "c": "+86",
+   "l": 2,
+   "by": 1707,
+   "dy": null,
+   "b": [
+    [
+     "14 Jul 1707",
+     "Boucherville, Québec"
+    ]
+   ],
+   "d": [],
+   "st": "r",
+   "fc": []
+  },
+  {
+   "n": "Joseph Bernier",
+   "s": "M",
+   "g": 10,
+   "c": "+87",
+   "l": 2,
+   "by": 1707,
+   "dy": null,
+   "b": [
+    [
+     "25 Mar 1707",
+     "Cap-Saint-Ignace, Québec"
+    ]
+   ],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "He married Marie-Claire Fortin on 21 Nov 1735 at Cap-Saint-Ignace."
+   ]
+  },
+  {
+   "n": "Marie-Claire Fortin",
+   "s": "F",
+   "g": 10,
+   "c": "+87",
+   "l": 2,
+   "by": 1719,
+   "dy": null,
+   "b": [
+    [
+     "1 Jan 1719",
+     "Cap-Saint-Ignace, Québec"
+    ]
+   ],
+   "d": [],
+   "st": "r",
+   "fc": []
+  },
+  {
+   "n": "Michel Desrosiers dit Dutremblay",
+   "s": "M",
+   "g": 10,
+   "c": "+88",
+   "l": 2,
+   "by": 1684,
+   "dy": null,
+   "b": [
+    [
+     "24 Mar 1684",
+     "Champlain, Québec"
+    ]
+   ],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "He married Marie Jeanne Moreau on 25 May 1716."
+   ]
+  },
+  {
+   "n": "Marie Jeanne Moreau",
+   "s": "F",
+   "g": 10,
+   "c": "+88",
+   "l": 2,
+   "by": 1699,
+   "dy": null,
+   "b": [
+    [
+     "16 Feb 1699",
+     "Beauport, Québec"
+    ]
+   ],
+   "d": [],
+   "st": "r",
+   "fc": []
+  },
+  {
+   "n": "Jean Baptiste Morin",
+   "s": "M",
+   "g": 10,
+   "c": "+89",
+   "l": 2,
+   "by": 1715,
+   "dy": null,
+   "b": [
+    [
+     "28 Feb 1715",
+     "Saint-Antoine, Québec"
+    ]
+   ],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "He married Marie Barbe Pelletier on 7 Apr 1739 at Saint-Roch."
+   ]
+  },
+  {
+   "n": "Marie Barbe Pelletier",
+   "s": "F",
+   "g": 10,
+   "c": "+89",
+   "l": 2,
+   "by": 1715,
+   "dy": null,
+   "b": [
+    [
+     "17 Feb 1715",
+     "La Pocatière, Québec"
+    ]
+   ],
+   "d": [],
+   "st": "r",
+   "fc": []
+  },
+  {
+   "n": "Ignace Vaillancourt",
+   "s": "M",
+   "g": 10,
+   "c": "+90",
+   "l": 2,
+   "by": 1729,
+   "dy": null,
+   "b": [
+    [
+     "7 Jul 1729",
+     "L'Islet, Québec"
+    ]
+   ],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "He married Marie Clothilde Pelletier on 26 Apr 1752 at Saint-Roch."
+   ]
+  },
+  {
+   "n": "Marie Clothilde Pelletier",
+   "s": "F",
+   "g": 10,
+   "c": "+90",
+   "l": 2,
+   "by": 1719,
+   "dy": null,
+   "b": [
+    [
+     "About Mar 1719",
+     "L'Islet, Québec"
+    ]
+   ],
+   "d": [],
+   "st": "r",
+   "fc": []
+  },
+  {
+   "n": "Louis Lemieux",
+   "s": "M",
+   "g": 10,
+   "c": "+91",
+   "l": 2,
+   "by": 1716,
+   "dy": null,
+   "b": [
+    [
+     "11 Mar 1716",
+     "Montmagny, Québec"
+    ]
+   ],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "He married Geneviève Thibault on 6 Nov 1741 at Saint-Thomas."
+   ]
+  },
+  {
+   "n": "Geneviève Thibault",
+   "s": "F",
+   "g": 10,
+   "c": "+91",
+   "l": 2,
+   "by": 1717,
+   "dy": null,
+   "b": [
+    [
+     "About Nov 1717",
+     "Montmagny, Québec"
+    ]
+   ],
+   "d": [],
+   "st": "r",
+   "fc": []
+  },
+  {
+   "n": "Simon Dubé",
+   "s": "M",
+   "g": 10,
+   "c": "+92",
+   "l": 2,
+   "by": 1717,
+   "dy": null,
+   "b": [
+    [
+     "About Apr 1717",
+     "Saint-Roch, Québec"
+    ]
+   ],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "He married Marguerite Gaudin about Jan 1738."
+   ]
+  },
+  {
+   "n": "Marguerite Gaudin",
+   "s": "F",
+   "g": 10,
+   "c": "+92",
+   "l": 2,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "",
+   "fc": []
+  },
+  {
+   "n": "Guillaume Fournier",
+   "s": "M",
+   "g": 10,
+   "c": "+93",
+   "l": 2,
+   "by": 1710,
+   "dy": null,
+   "b": [
+    [
+     "9 Jun 1710",
+     "Montmagny, Québec"
+    ]
+   ],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "He married Marie Angélique Gagnon on 25 Feb 1737 at L'Islet."
+   ]
+  },
+  {
+   "n": "Marie Angélique Gagnon",
+   "s": "F",
+   "g": 10,
+   "c": "+93",
+   "l": 2,
+   "by": 1717,
+   "dy": null,
+   "b": [
+    [
+     "7 Apr 1717",
+     "L'Islet, Québec"
+    ]
+   ],
+   "d": [],
+   "st": "r",
+   "fc": []
+  },
+  {
+   "n": "Jean Aubertin",
+   "s": "M",
+   "g": 11,
+   "c": "+95",
+   "l": 2,
+   "by": 1666,
+   "dy": null,
+   "b": [
+    [
+     "About 1666",
+     "Saint-Michel du Grand-Fayt, Cambrai, France"
+    ]
+   ],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "He married Claire-Françoise Gauthier on 19 Mar 1698 at Boucherville."
+   ]
+  },
+  {
+   "n": "Claire-Françoise Gauthier",
+   "s": "F",
+   "g": 11,
+   "c": "+95",
+   "l": 2,
+   "by": 1664,
+   "dy": null,
+   "b": [
+    [
+     "28 Apr 1664",
+     "Château-Richer, Québec"
+    ]
+   ],
+   "d": [],
+   "st": "r",
+   "fc": []
+  },
+  {
+   "n": "Philippe Bernier",
+   "s": "M",
+   "g": 11,
+   "c": "+96",
+   "l": 2,
+   "by": 1673,
+   "dy": null,
+   "b": [
+    [
+     "5 Jan 1673",
+     "Sainte-Famille, Île d'Orléans, Québec"
+    ]
+   ],
+   "d": [],
+   "st": "r",
+   "fc": []
+  },
+  {
+   "n": "Ursule Caron",
+   "s": "F",
+   "g": 11,
+   "c": "+96",
+   "l": 2,
+   "by": 1684,
+   "dy": null,
+   "b": [
+    [
+     "13 Jul 1684",
+     "Beaupré, Québec"
+    ]
+   ],
+   "d": [],
+   "st": "r",
+   "fc": []
+  },
+  {
+   "n": "Louis Fortin",
+   "s": "M",
+   "g": 11,
+   "c": "+97",
+   "l": 2,
+   "by": 1690,
+   "dy": null,
+   "b": [
+    [
+     "15 Dec 1690",
+     "Beaupré, Québec"
+    ]
+   ],
+   "d": [],
+   "st": "r",
+   "fc": []
+  },
+  {
+   "n": "Anne Bossé",
+   "s": "F",
+   "g": 11,
+   "c": "+97",
+   "l": 2,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "",
+   "fc": []
+  },
+  {
+   "n": "Jean Desrosiers dit Dutremblay",
+   "s": "M",
+   "g": 11,
+   "c": "+98",
+   "l": 2,
+   "by": 1657,
+   "dy": 1704,
+   "b": [
+    [
+     "29 Sep 1657",
+     "Trois-Rivieres, Québec"
+    ]
+   ],
+   "d": [
+    [
+     "23 Feb 1704",
+     "Champlain, Québec"
+    ]
+   ],
+   "st": "r",
+   "fc": [
+    "He married Françoise Dandonneau on 20 Jan 1682 at Champlain."
+   ]
+  },
+  {
+   "n": "Françoise Dandonneau",
+   "s": "F",
+   "g": 11,
+   "c": "+98",
+   "l": 2,
+   "by": 1665,
+   "dy": 1711,
+   "b": [
+    [
+     "3 Jan 1665",
+     "Trois-Rivieres, Québec"
+    ]
+   ],
+   "d": [
+    [
+     "8 May 1711",
+     "Détroit"
+    ]
+   ],
+   "st": "r",
+   "fc": []
+  },
+  {
+   "n": "Siméon Morin",
+   "s": "M",
+   "g": 11,
+   "c": "+100",
+   "l": 2,
+   "by": 1675,
+   "dy": 1728,
+   "b": [
+    [
+     "3 Mar 1675",
+     "Québec, Québec"
+    ]
+   ],
+   "d": [
+    [
+     "17 Dec 1728",
+     "Charlesbourg, Québec"
+    ]
+   ],
+   "st": "r",
+   "fc": []
+  },
+  {
+   "n": "Marie Bergevin",
+   "s": "F",
+   "g": 11,
+   "c": "+100",
+   "l": 2,
+   "by": 1678,
+   "dy": null,
+   "b": [
+    [
+     "About 1678",
+     ""
+    ]
+   ],
+   "d": [],
+   "st": "r",
+   "fc": []
+  },
+  {
+   "n": "Marie Simone Lamy",
+   "s": "F",
+   "g": 11,
+   "c": "+102",
+   "l": 2,
+   "by": 1697,
+   "dy": null,
+   "b": [
+    [
+     "20 Jan 1697",
+     "Cap-Saint-Ignace, Québec"
+    ]
+   ],
+   "d": [],
+   "st": "r",
+   "fc": []
+  },
+  {
+   "n": "Jacques Thibault",
+   "s": "M",
+   "g": 11,
+   "c": "+105",
+   "l": 2,
+   "by": 1678,
+   "dy": null,
+   "b": [
+    [
+     "10 Feb 1678",
+     "Riviere-du-Sud, Québec"
+    ]
+   ],
+   "d": [],
+   "st": "r",
+   "fc": []
+  },
+  {
+   "n": "Marie Anne Proulx",
+   "s": "F",
+   "g": 11,
+   "c": "+105",
+   "l": 2,
+   "by": 1683,
+   "dy": null,
+   "b": [
+    [
+     "1 Sep 1683",
+     "Montmagny, Québec"
+    ]
+   ],
+   "d": [],
+   "st": "r",
+   "fc": []
+  },
+  {
+   "n": "Pierre Gaudin",
+   "s": "M",
+   "g": 11,
+   "c": "+107",
+   "l": 2,
+   "by": 1678,
+   "dy": 1733,
+   "b": [
+    [
+     "About 1678",
+     "Beaubassin, Acadia"
+    ]
+   ],
+   "d": [
+    [
+     "1733",
+     "Saint-Francois de Montmagny, Québec"
+    ]
+   ],
+   "st": "r",
+   "fc": [
+    "He married Catherine Pellerin-Colbec about 1698 at Beaubassin."
+   ]
+  },
+  {
+   "n": "Catherine Pellerin-Colbec",
+   "s": "F",
+   "g": 11,
+   "c": "+107",
+   "l": 2,
+   "by": 1671,
+   "dy": 1758,
+   "b": [
+    [
+     "1671",
+     "Port-Royal, Acadia"
+    ]
+   ],
+   "d": [
+    [
+     "1758",
+     "Saint-Francois de Montmagny, Québec"
+    ]
+   ],
+   "st": "r",
+   "fc": []
+  },
+  {
+   "n": "Alexandre Gagnon",
+   "s": "M",
+   "g": 11,
+   "c": "+109",
+   "l": 2,
+   "by": 1684,
+   "dy": null,
+   "b": [
+    [
+     "6 Jan 1684",
+     "Beaupré, Québec"
+    ]
+   ],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "He married Angélique Caron on 26 Aug 1711 at Sainte-Anne-de-Beaupré."
+   ]
+  },
+  {
+   "n": "Angélique Caron",
+   "s": "F",
+   "g": 11,
+   "c": "+109",
+   "l": 2,
+   "by": 1692,
+   "dy": null,
+   "b": [
+    [
+     "22 Oct 1692",
+     "Beaupré, Québec"
+    ]
+   ],
+   "d": [],
+   "st": "r",
+   "fc": []
+  },
+  {
+   "n": "Nicolas Aubertin",
+   "s": "M",
+   "g": 12,
+   "c": "+110",
+   "l": 2,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "",
+   "fc": []
+  },
+  {
+   "n": "Claire Joannette",
+   "s": "F",
+   "g": 12,
+   "c": "+110",
+   "l": 2,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "",
+   "fc": []
+  },
+  {
+   "n": "Charles Gauthier sieur de Boisverdun",
+   "s": "M",
+   "g": 12,
+   "c": "+111",
+   "l": 2,
+   "by": 1618,
+   "dy": 1703,
+   "b": [
+    [
+     "About 1618",
+     "Paris, France"
+    ]
+   ],
+   "d": [
+    [
+     "9 Feb 1703",
+     "Sainte-Foy, Québec"
+    ]
+   ],
+   "st": "r",
+   "fc": [
+    "He married Catherine Camus on 1 Aug 1656 at Québec."
+   ]
+  },
+  {
+   "n": "Catherine Camus",
+   "s": "F",
+   "g": 12,
+   "c": "+111",
+   "l": 2,
+   "by": 1637,
+   "dy": 1678,
+   "b": [
+    [
+     "About 1637",
+     "Saint-Soulle, La Rochelle, Aunis, France"
+    ]
+   ],
+   "d": [
+    [
+     "Before 17 Oct 1678",
+     "Sillery, Québec"
+    ]
+   ],
+   "st": "r",
+   "fc": []
+  },
+  {
+   "n": "Jean-Baptiste Caron",
+   "s": "M",
+   "g": 12,
+   "c": "+113",
+   "l": 2,
+   "by": 1641,
+   "dy": 1706,
+   "b": [
+    [
+     "About Jul 1641",
+     "Québec, Québec"
+    ]
+   ],
+   "d": [
+    [
+     "28 Dec 1706",
+     "Beaupré, Québec"
+    ]
+   ],
+   "st": "r",
+   "fc": []
+  },
+  {
+   "n": "Marguerite Gagnon",
+   "s": "F",
+   "g": 12,
+   "c": "+113",
+   "l": 2,
+   "by": 1645,
+   "dy": null,
+   "b": [
+    [
+     "12 Feb 1645",
+     ""
+    ]
+   ],
+   "d": [],
+   "st": "r",
+   "fc": []
+  },
+  {
+   "n": "Louis Bossé",
+   "s": "M",
+   "g": 12,
+   "c": "+115",
+   "l": 2,
+   "by": 1650,
+   "dy": null,
+   "b": [
+    [
+     "About 1650",
+     "Saint-Martin de Chabournay, Poitiers, Poitou, France"
+    ]
+   ],
+   "d": [],
+   "st": "r",
+   "fc": []
+  },
+  {
+   "n": "Angelique Bouchard",
+   "s": "F",
+   "g": 12,
+   "c": "+115",
+   "l": 2,
+   "by": 1673,
+   "dy": 1722,
+   "b": [
+    [
+     "17 Feb 1673",
+     "Beaupré, Québec"
+    ]
+   ],
+   "d": [
+    [
+     "Before 16 Nov 1722",
+     "Cap-Saint-Ignace, Québec"
+    ]
+   ],
+   "st": "r",
+   "fc": []
+  },
+  {
+   "n": "Antoine Desrosiers",
+   "s": "M",
+   "g": 12,
+   "c": "+116",
+   "l": 2,
+   "by": 1621,
+   "dy": 1691,
+   "b": [
+    [
+     "About 1621",
+     "Renaison, Le Forez, Lyonnais, France"
+    ]
+   ],
+   "d": [
+    [
+     "8 Aug 1691",
+     "Champlain, Québec"
+    ]
+   ],
+   "st": "r",
+   "fc": [
+    "He married Anne Le Neuf du Hérisson about Nov 1647."
+   ]
+  },
+  {
+   "n": "Anne Le Neuf du Hérisson",
+   "s": "F",
+   "g": 12,
+   "c": "+116",
+   "l": 2,
+   "by": 1632,
+   "dy": 1711,
+   "b": [
+    [
+     "About 1632",
+     "Caen, Normandy, France"
+    ]
+   ],
+   "d": [
+    [
+     "16 Oct 1711",
+     "Champlain, Québec"
+    ]
+   ],
+   "st": "r",
+   "fc": []
+  },
+  {
+   "n": "Pierre Dandonneau sieur du Sablé",
+   "s": "M",
+   "g": 12,
+   "c": "+117",
+   "l": 2,
+   "by": 1624,
+   "dy": null,
+   "b": [
+    [
+     "25 Oct 1624",
+     "Nieul-sur-mer, Aunis, France"
+    ]
+   ],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "He married Françoise Jobin about Jan 1653 at Trois-Rivieres."
+   ]
+  },
+  {
+   "n": "Françoise Jobin",
+   "s": "F",
+   "g": 12,
+   "c": "+117",
+   "l": 2,
+   "by": 1632,
+   "dy": 1702,
+   "b": [
+    [
+     "About 1632",
+     "Amfreville-sous-les-Monts, Normandy, France"
+    ]
+   ],
+   "d": [
+    [
+     "About Jul 1702",
+     "Champlain, Québec"
+    ]
+   ],
+   "st": "r",
+   "fc": []
+  },
+  {
+   "n": "André Morin",
+   "s": "M",
+   "g": 12,
+   "c": "+118",
+   "l": 2,
+   "by": 1642,
+   "dy": 1710,
+   "b": [
+    [
+     "About 1642",
+     "Saint-Jacques de Bazoges-en-Paillers, La-Roche-sur-Yon, Poitou, France"
+    ]
+   ],
+   "d": [
+    [
+     "About Jan 1710",
+     "Montréal, Québec"
+    ]
+   ],
+   "st": "r",
+   "fc": []
+  },
+  {
+   "n": "Marguerite Moreau",
+   "s": "F",
+   "g": 12,
+   "c": "+118",
+   "l": 2,
+   "by": 1650,
+   "dy": 1690,
+   "b": [
+    [
+     "About 1650",
+     "Notre-Dame-de-Bonne-Nouvelle, Orléans, France"
+    ]
+   ],
+   "d": [
+    [
+     "20 Oct 1690",
+     "Québec, Québec"
+    ]
+   ],
+   "st": "r",
+   "fc": []
+  },
+  {
+   "n": "Jean Bergevin",
+   "s": "M",
+   "g": 12,
+   "c": "+119",
+   "l": 2,
+   "by": 1635,
+   "dy": 1703,
+   "b": [
+    [
+     "About Mar 1635",
+     "Angers, Anjou, France"
+    ]
+   ],
+   "d": [
+    [
+     "2 Feb 1703",
+     "Beauport, Québec"
+    ]
+   ],
+   "st": "r",
+   "fc": [
+    "He married Marie Piton on 26 Nov 1668 at Québec."
+   ]
+  },
+  {
+   "n": "Marie Piton",
+   "s": "F",
+   "g": 12,
+   "c": "+119",
+   "l": 2,
+   "by": 1651,
+   "dy": 1728,
+   "b": [
+    [
+     "About 1651",
+     "Paris, France"
+    ]
+   ],
+   "d": [
+    [
+     "25 Apr 1728",
+     "Beauport, Québec"
+    ]
+   ],
+   "st": "r",
+   "fc": []
+  },
+  {
+   "n": "Pierre Lamy",
+   "s": "M",
+   "g": 12,
+   "c": "+120",
+   "l": 2,
+   "by": 1646,
+   "dy": 1726,
+   "b": [
+    [
+     "About 1646",
+     "Ourville-en-Caux, Le Havre, Normandy, France"
+    ]
+   ],
+   "d": [
+    [
+     "23 Apr 1726",
+     "L'Islet, Québec"
+    ]
+   ],
+   "st": "r",
+   "fc": [
+    "He married Renée Suard on 15 Apr 1680 at Cap-Saint-Ignace."
+   ]
+  },
+  {
+   "n": "Renée Suard",
+   "s": "F",
+   "g": 12,
+   "c": "+120",
+   "l": 2,
+   "by": 1658,
+   "dy": 1726,
+   "b": [
+    [
+     "About 1658",
+     "La Rochelle, Aunis, France"
+    ]
+   ],
+   "d": [
+    [
+     "About Feb 1726",
+     "L'Islet, Québec"
+    ]
+   ],
+   "st": "r",
+   "fc": []
+  },
+  {
+   "n": "Laurent Gaudin",
+   "s": "M",
+   "g": 12,
+   "c": "+123",
+   "l": 2,
+   "by": 1655,
+   "dy": null,
+   "b": [
+    [
+     "10 Aug 1655",
+     "Montréal, Québec"
+    ]
+   ],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "He married Anne Guérin about 1675 at Beaubassin."
+   ]
+  },
+  {
+   "n": "Anne Guérin",
+   "s": "F",
+   "g": 12,
+   "c": "+123",
+   "l": 2,
+   "by": 1659,
+   "dy": 1718,
+   "b": [
+    [
+     "1659",
+     "Port-Royal, Acadia"
+    ]
+   ],
+   "d": [
+    [
+     "About Jan 1718",
+     "Tilly, Québec"
+    ]
+   ],
+   "st": "r",
+   "fc": []
+  },
+  {
+   "n": "François Pellerin",
+   "s": "M",
+   "g": 12,
+   "c": "+124",
+   "l": 2,
+   "by": 1642,
+   "dy": 1686,
+   "b": [
+    [
+     "About 1642",
+     ""
+    ]
+   ],
+   "d": [
+    [
+     "1686",
+     "Port-Royal, Acadia"
+    ]
+   ],
+   "st": "r",
+   "fc": [
+    "He married Andrée Martin about 1665 at Beaubassin."
+   ]
+  },
+  {
+   "n": "Andrée Martin",
+   "s": "F",
+   "g": 12,
+   "c": "+124",
+   "l": 2,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "",
+   "fc": []
+  },
+  {
+   "n": "Philippe Gauthier",
+   "s": "M",
+   "g": 13,
+   "c": "+129",
+   "l": 2,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "",
+   "fc": [
+    "He married Marie Pichon about 1615 at Paris."
+   ]
+  },
+  {
+   "n": "Marie Pichon",
+   "s": "F",
+   "g": 13,
+   "c": "+129",
+   "l": 2,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "",
+   "fc": []
+  },
+  {
+   "n": "Hector Camus",
+   "s": "M",
+   "g": 13,
+   "c": "+130",
+   "l": 2,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "",
+   "fc": []
+  },
+  {
+   "n": "Jacquette Mondy",
+   "s": "F",
+   "g": 13,
+   "c": "+130",
+   "l": 2,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "",
+   "fc": []
+  },
+  {
+   "n": "Marguerite Cauchon",
+   "s": "F",
+   "g": 13,
+   "c": "+132",
+   "l": 2,
+   "by": 1620,
+   "dy": null,
+   "b": [
+    [
+     "About 1620",
+     "Caux, Dieppe, France"
+    ]
+   ],
+   "d": [],
+   "st": "",
+   "fc": []
+  },
+  {
+   "n": "Jean Bossé",
+   "s": "M",
+   "g": 13,
+   "c": "+133",
+   "l": 2,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "",
+   "fc": []
+  },
+  {
+   "n": "Anne Guillon",
+   "s": "F",
+   "g": 13,
+   "c": "+133",
+   "l": 2,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "",
+   "fc": []
+  },
+  {
+   "n": "Michel Le Neuf sieur du Hérisson",
+   "s": "M",
+   "g": 13,
+   "c": "+136",
+   "l": 2,
+   "by": 1601,
+   "dy": 1672,
+   "b": [
+    [
+     "About 1601",
+     ""
+    ]
+   ],
+   "d": [
+    [
+     "1672",
+     "Trois-Rivieres, Québec"
+    ]
+   ],
+   "st": "",
+   "fc": []
+  },
+  {
+   "n": "Jacques Dandonneau",
+   "s": "M",
+   "g": 13,
+   "c": "+137",
+   "l": 2,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "",
+   "fc": [
+    "He married Isabelle Fain on 3 Mar 1613."
+   ]
+  },
+  {
+   "n": "Isabelle Fain",
+   "s": "F",
+   "g": 13,
+   "c": "+137",
+   "l": 2,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "",
+   "fc": []
+  },
+  {
+   "n": "Jacques Jobin",
+   "s": "M",
+   "g": 13,
+   "c": "+138",
+   "l": 2,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "",
+   "fc": []
+  },
+  {
+   "n": "Marguerite Roy",
+   "s": "F",
+   "g": 13,
+   "c": "+138",
+   "l": 2,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "",
+   "fc": []
+  },
+  {
+   "n": "Jacques Morin",
+   "s": "M",
+   "g": 13,
+   "c": "+139",
+   "l": 2,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "",
+   "fc": []
+  },
+  {
+   "n": "Michelle Dion",
+   "s": "F",
+   "g": 13,
+   "c": "+139",
+   "l": 2,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "",
+   "fc": []
+  },
+  {
+   "n": "François Moreau",
+   "s": "M",
+   "g": 13,
+   "c": "+140",
+   "l": 2,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "",
+   "fc": []
+  },
+  {
+   "n": "Anne Fiot",
+   "s": "F",
+   "g": 13,
+   "c": "+140",
+   "l": 2,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "",
+   "fc": []
+  },
+  {
+   "n": "Marie Tessier",
+   "s": "F",
+   "g": 13,
+   "c": "+141",
+   "l": 2,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "",
+   "fc": []
+  },
+  {
+   "n": "Rémy Piton",
+   "s": "M",
+   "g": 13,
+   "c": "+142",
+   "l": 2,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "",
+   "fc": []
+  },
+  {
+   "n": "Marie Poilen",
+   "s": "F",
+   "g": 13,
+   "c": "+142",
+   "l": 2,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "",
+   "fc": []
+  },
+  {
+   "n": "Clément Lamy",
+   "s": "M",
+   "g": 13,
+   "c": "+143",
+   "l": 2,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "",
+   "fc": []
+  },
+  {
+   "n": "Anne Tillant",
+   "s": "F",
+   "g": 13,
+   "c": "+143",
+   "l": 2,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "",
+   "fc": []
+  },
+  {
+   "n": "Pierre Gaudin",
+   "s": "M",
+   "g": 13,
+   "c": "+145",
+   "l": 2,
+   "by": 1633,
+   "dy": 1686,
+   "b": [
+    [
+     "About 1633",
+     "Burgundy, France"
+    ]
+   ],
+   "d": [
+    [
+     "Before 1686",
+     "Riviere-Saint Jean, Acadia"
+    ]
+   ],
+   "st": "",
+   "fc": [
+    "He married Jeanne Rousselier on 13 Oct 1654 at Montréal."
+   ]
+  },
+  {
+   "n": "Jeanne Rousselier",
+   "s": "F",
+   "g": 13,
+   "c": "+145",
+   "l": 2,
+   "by": 1636,
+   "dy": null,
+   "b": [
+    [
+     "About 1636",
+     "Moëze, Rochefort, France"
+    ]
+   ],
+   "d": [],
+   "st": "",
+   "fc": []
+  },
+  {
+   "n": "François Guérin",
+   "s": "M",
+   "g": 13,
+   "c": "+146",
+   "l": 2,
+   "by": 1635,
+   "dy": 1670,
+   "b": [
+    [
+     "About 1635",
+     "Martaize, Loudon, France"
+    ]
+   ],
+   "d": [
+    [
+     "About 1670",
+     "Port-Royal, Acadia"
+    ]
+   ],
+   "st": "",
+   "fc": [
+    "He married Anne Blanchard about 1658 at Port-Royal."
+   ]
+  },
+  {
+   "n": "Anne Blanchard",
+   "s": "F",
+   "g": 13,
+   "c": "+146",
+   "l": 2,
+   "by": 1645,
+   "dy": null,
+   "b": [
+    [
+     "About 1645",
+     "Port-Royal, Acadia"
+    ]
+   ],
+   "d": [],
+   "st": "",
+   "fc": []
+  },
+  {
+   "n": "Pierre Martin",
+   "s": "M",
+   "g": 13,
+   "c": "+148",
+   "l": 2,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "",
+   "fc": []
+  },
+  {
+   "n": "Catherine Vigneau",
+   "s": "F",
+   "g": 13,
+   "c": "+148",
+   "l": 2,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "",
+   "fc": []
+  },
+  {
+   "n": "Claude Gaudin",
+   "s": "M",
+   "g": 14,
+   "c": "+170",
+   "l": 2,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "",
+   "fc": []
+  },
+  {
+   "n": "Marie Bardin",
+   "s": "F",
+   "g": 14,
+   "c": "+170",
+   "l": 2,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "",
+   "fc": []
+  },
+  {
+   "n": "Louis Rousselier",
+   "s": "M",
+   "g": 14,
+   "c": "+171",
+   "l": 2,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "",
+   "fc": []
+  },
+  {
+   "n": "Isabelle Parisé",
+   "s": "F",
+   "g": 14,
+   "c": "+171",
+   "l": 2,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "",
+   "fc": []
+  },
+  {
+   "n": "Jérôme Guérin",
+   "s": "M",
+   "g": 14,
+   "c": "+172",
+   "l": 2,
+   "by": 1610,
+   "dy": null,
+   "b": [
+    [
+     "About 1610",
+     "Martaize, Loudon, France"
+    ]
+   ],
+   "d": [],
+   "st": "",
+   "fc": [
+    "He married Marie Blanchard about 1634 at Martaize."
+   ]
+  },
+  {
+   "n": "Marie Blanchard",
+   "s": "F",
+   "g": 14,
+   "c": "+172",
+   "l": 2,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "",
+   "fc": []
+  }
+ ],
+ "also": [
+  [
+   190,
+   "+16"
+  ],
+  [
+   191,
+   "+16"
+  ],
+  [
+   192,
+   "+17"
+  ],
+  [
+   193,
+   "+17"
+  ],
+  [
+   700,
+   "+26"
+  ],
+  [
+   701,
+   "+26"
+  ],
+  [
+   905,
+   "+36"
+  ],
+  [
+   906,
+   "+36"
+  ],
+  [
+   905,
+   "+53"
+  ],
+  [
+   906,
+   "+53"
+  ],
+  [
+   1233,
+   "+52"
+  ],
+  [
+   1234,
+   "+52"
+  ],
+  [
+   1430,
+   "+40"
+  ],
+  [
+   1431,
+   "+40"
+  ],
+  [
+   1235,
+   "+68"
+  ],
+  [
+   1236,
+   "+68"
+  ],
+  [
+   1458,
+   "+62"
+  ],
+  [
+   1459,
+   "+62"
+  ],
+  [
+   1845,
+   "+94"
+  ],
+  [
+   1846,
+   "+94"
+  ],
+  [
+   778,
+   "+99"
+  ],
+  [
+   779,
+   "+99"
+  ],
+  [
+   924,
+   "+101"
+  ],
+  [
+   1476,
+   "+102"
+  ],
+  [
+   877,
+   "+103"
+  ],
+  [
+   878,
+   "+103"
+  ],
+  [
+   2585,
+   "+104"
+  ],
+  [
+   2586,
+   "+104"
+  ],
+  [
+   875,
+   "+106"
+  ],
+  [
+   876,
+   "+106"
+  ],
+  [
+   879,
+   "+108"
+  ],
+  [
+   880,
+   "+108"
+  ],
+  [
+   1148,
+   "+112"
+  ],
+  [
+   1149,
+   "+112"
+  ],
+  [
+   826,
+   "+114"
+  ],
+  [
+   827,
+   "+114"
+  ],
+  [
+   458,
+   "+121"
+  ],
+  [
+   459,
+   "+121"
+  ],
+  [
+   1843,
+   "+122"
+  ],
+  [
+   1844,
+   "+122"
+  ],
+  [
+   806,
+   "+125"
+  ],
+  [
+   807,
+   "+125"
+  ],
+  [
+   738,
+   "+126"
+  ],
+  [
+   739,
+   "+126"
+  ],
+  [
+   1164,
+   "+134"
+  ],
+  [
+   1165,
+   "+134"
+  ],
+  [
+   1877,
+   "+173"
+  ],
+  [
+   1878,
+   "+173"
+  ]
+ ],
+ "bios": {
+  "13": [
+   [
+    "Lucien Armand Lausier was born on 5 or 6 August 1916 at Grand Isle, Maine, on the St. John River. His parents were Alexis Lausier and Julie Dionne.",
+    "His father died when he was six and his mother when he was 19. He married Anita Jandreau at St. Francis on 7 August 1939.",
+    "He died at Madawaska on 19 June 1999 and was buried at St. Thomas Aquinas Cemetery there."
+   ],
+   [
+    [
+     "Lucien Armand Lausier (Roy and Boucher family tree)",
+     "https://www.royandboucher.com/tng///getperson.php?personID=I6352&tree=T0001"
+    ],
+    [
+     "Armand Lausier, Social Security record (Maine Genealogy)",
+     "https://www.mainegenealogy.net/individual_social_security_record.asp?id=4gdt-61iuj"
+    ]
+   ]
+  ],
+  "14": [
+   [
+    "Anita Jandreau was born at St. Francis, Maine, on 27 July 1919, the daughter of Antoine Jandreau and Edith Boucher.",
+    "She married Lucien Lausier in 1939 and lived at Madawaska, where she died on 24 April 2001."
+   ],
+   [
+    [
+     "Antoine Hubert Jandreau (Find a Grave)",
+     "https://www.findagrave.com/memorial/164079906/antoine-hubert-jandreau"
+    ],
+    [
+     "Lucien Armand Lausier (Roy and Boucher family tree)",
+     "https://www.royandboucher.com/tng///getperson.php?personID=I6352&tree=T0001"
+    ]
+   ]
+  ],
+  "+0": [
+   [
+    "Alexis Lausier was born at Grand Isle on 6 July 1874, a son of Damase Lausier and Catherine Beaulieu. He married Julie Dionne about 1906.",
+    "He died at Grand Isle on 17 September 1922, at 48."
+   ],
+   [
+    [
+     "Alexis Lausier (Roy and Boucher family tree)",
+     "https://www.royandboucher.com/tng/getperson.php?personID=I1856&tree=T0002"
+    ],
+    [
+     "Lucien Armand Lausier (Roy and Boucher family tree)",
+     "https://www.royandboucher.com/tng///getperson.php?personID=I6352&tree=T0001"
+    ]
+   ]
+  ],
+  "+6": [
+   [
+    "Joseph Roy dit Lauzier came from Quebec to the St. John River and married Élisabeth Thibodeau at Saint-Basile on 18 November 1839.",
+    "In 1860 they lived at Grand Isle, Maine, with their children. The census taker heard the name as “Lasie”. In later years the family wrote it Lausier."
+   ],
+   [
+    [
+     "1860 census of Grand Isle (Upper St. John River Valley)",
+     "https://upperstjohn.com/1860/gi7.htm"
+    ]
+   ]
+  ],
+  "+8": [
+   [
+    "Antoine Hudon dit Beaulieu was born at Rivière-Ouelle, Quebec, on 23 January 1789 and married Marie-Anne Lévesque there on 7 May 1821.",
+    "They moved up to the St. John River, and he was buried at Saint-Basile, New Brunswick, after his death on 20 December 1874."
+   ],
+   [
+    [
+     "Antoine Hudon dit Beaulieu (Find a Grave)",
+     "https://www.findagrave.com/memorial/178654451/antoine-hudon_dit-beaulieu"
+    ]
+   ]
+  ],
+  "+78": [
+   [
+    "Édouard Jalbert was born at Saint-Jean-Port-Joli, Quebec, on 3 February 1809. He married Luce Vaillancourt there in 1827, and they moved to Rivière-du-Loup.",
+    "Between 1836 and 1839 they went up to the St. John River with their children and took a lot on the south bank, in what is now St. John Plantation, Maine. In 1844 he had 148 acres and had cleared six of them.",
+    "He died on 28 June 1881 and was buried at Fort Kent."
+   ],
+   [
+    [
+     "Édouard Jalbert and Luce Vaillancourt (Upper St. John River Valley)",
+     "https://upperstjohn.com/jalbert/d33.htm"
+    ]
+   ]
+  ],
+  "+70": [
+   [
+    "Honoré Bossé was born at Saint-Pascal, Quebec, in 1832 and married Marie-Salomée Jalbert at Frenchville, Maine, on 9 January 1855.",
+    "In 1860 he was a labourer with four small children, one of them the baby Madeleine, and lived beside his wife’s parents."
+   ],
+   [
+    [
+     "Marie-Salomée Jalbert and Honoré Bossé (Upper St. John River Valley)",
+     "https://upperstjohn.com/jalbert/d2214.htm"
+    ]
+   ]
+  ]
+ },
+ "note": {
+  "48": [
+   "Her parents were missing here. The 1860 census lists her as a baby with Honoré Bossé and Marie-Salomée Jalbert, and WikiTree names the same parents and her husband."
+  ],
+  "69": [
+   "An online index has an Étienne Dubé, born in 1780, marrying Anastasie Dubé at Saint-André on 31 August 1812. Your tree’s birth year of 1791 may be wrong."
+  ]
+ }
+}
