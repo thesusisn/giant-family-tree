@@ -330,6 +330,59 @@
    "fc": [
     "Doubtful link. She was entered as the Mary baptised at Shapwick, Dorset, on 16 July 1733, daughter of John and Frances Hancock. The same register has Mary, daughter of John and Frances Hancock, buried on 25 October 1733, so that child died as a baby."
    ]
+  },
+  "149": {
+   "by": 1765,
+   "b": [
+    [
+     "16 Mar 1765",
+     "Gross Brunau, , Danzig, Germany"
+    ]
+   ],
+   "d": [
+    [
+     "1 Dec 1847",
+     "Chortitza Colony, Ukraine"
+    ]
+   ]
+  },
+  "230": {
+   "st": "x",
+   "fc": [
+    "Doubtful link. Glenn Penner’s study of Peter Siemens found no record of his mother’s name. From the grandchildren’s names he thinks she was called Margaretha."
+   ]
+  },
+  "231": {
+   "n": "Julius Klassen",
+   "a": [
+    "Abraham Julius Klassen"
+   ],
+   "fc": [
+    "First name corrected from Abraham to Julius. The 1795 census uses Julius, and Glenn Penner’s study says Peter Siemens’s wife was a daughter of Julius and Catharina Klassen."
+   ]
+  },
+  "150": {
+   "n": "Katharina Klassen",
+   "a": [
+    "Katharina Abraham Klassen",
+    "Catharina Klassen"
+   ]
+  },
+  "232": {
+   "n": "Katharina (surname not known)",
+   "a": [
+    "Katherina Drabenik"
+   ],
+   "by": 1732,
+   "dy": null,
+   "b": [
+    [
+     "abt 1732",
+     ""
+    ]
+   ],
+   "d": [],
+   "fc": []
   }
  },
  "add": [
@@ -379,7 +432,8 @@
     "His death notice gives his age as 62, which fits 1826. His house was called Rostrevor, the name of a village near Kilkeel. No record yet states outright that the policeman and John’s father were the same man.",
     "An Ancestry family tree says he was born on 9 August 1826 at Seaforde, also in County Down. The passenger list is older and closer to him, so its birthplace is used here.",
     "That tree gives his parents as Francis Kerr and Mary Lingham, who settled in Québec. They are left out because no record ties them to him. He did name a son Francis.",
-    "His baptism may not survive. The oldest Presbyterian baptism registers for the Kilkeel area start in 1839, thirteen years after he was born."
+    "His baptism may not survive. The oldest Presbyterian baptism registers for the Kilkeel area start in 1839, thirteen years after he was born.",
+    "Leads, not proof: an index of County Down families lists a Thomas Kerr, flax grower, at Kilkeel in 1796, and an Andrew Kerr of Mourne Park, whose daughter was baptised at Mourne Presbyterian Church in 1843. No link to Henry is shown."
    ],
    "st": "c",
    "dy": 1889,
@@ -1568,7 +1622,9 @@
     "Martin Hamm was a miller. From 1849 he worked at Juschanlee, the model estate of Johann Cornies in the Molotschna colony, far from his family’s home at Einlage in Chortitza.",
     "Johann Cornies (1789 to 1848) was the best-known Mennonite reformer in Russia. Tsar Nicholas I gave him the land at Juschanlee in 1836, and he used it to try out new crops, trees and livestock.",
     "On 8 December 1853 Martin married Maria Cornies, Johann’s niece, on the estate. A colony list of 1859 shows them there with a son, Heinrich, 2, and a daughter, Maria, 4.",
-    "Their son Martin, born in 1869, could not train as a teacher because his father died young. He became a preacher and travelled as far as the Kuban. On 1 December 1919 Makhno’s men raided his village, Schönau in Zagradovka, and killed him and many others with sabres. Another son, David, born in 1864, continues the family line."
+    "Their son Martin, born in 1869, could not train as a teacher because his father died young. He became a preacher and travelled as far as the Kuban. On 1 December 1919 Makhno’s men raided his village, Schönau in Zagradovka, and killed him and many others with sabres. Another son, David, born in 1864, continues the family line.",
+    "The son Martin also kept a diary from 1908 until his death. He wrote that he did not want “to carry any other name except that of Christ”, and was baptised on condition that he did not have to join one church. The diary survives in an archive in Winnipeg, with an English translation made in 1997.",
+    "His own son, another Martin (1899 to 1982), left for Canada in 1926. He farmed in the Peace River country and preached at La Glace, Alberta. In 1971 he published his life story, which covers his childhood in Russia. The same archive holds an English version and two taped talks."
    ],
    [
     [
@@ -1578,6 +1634,14 @@
     [
      "Juschanlee, by Rita Dick (chortitza.org)",
      "https://chortitza.org/FB/rdick04.html"
+    ],
+    [
+     "Martin Hamm papers, with the diary of 1908 to 1919 (Centre for Mennonite Brethren Studies)",
+     "https://cmbs.mennonitebrethren.ca/personal_papers/hamm-martin-1899-1982/"
+    ],
+    [
+     "The Calm Before the Storm: Mennonite Brethren in Russia, 1900 to 1914 (Direction)",
+     "https://directionjournal.org/31/1/calm-before-storm-mennonite-brethren-in.html"
     ]
    ]
   ],
@@ -1776,6 +1840,49 @@
      "https://trove.nla.gov.au/newspaper/article/166864554"
     ]
    ]
+  ],
+  "149": [
+   [
+    "Peter Siemens was a carpenter from a village near Danzig. He was baptised at Rosenort in 1784 and married Catharina Klassen at Ellerwald on 3 October 1790. By 1795 they were in the Chortitza colony in South Russia, still waiting for a farm.",
+    "In 1800 the settlers chose him as their first elected district mayor, for a term that began in 1801. The early years had been hard: many deaths, stolen horses, and government directors who punished anyone who disobeyed. He stepped down at the end of 1804, then came back in 1808 and served five more terms. No one held the post for longer.",
+    "In 1814 he was accused of misusing public money. An official looked into it and cleared him. He tried to refuse another term in 1816 but was persuaded to stay. In 1839 he was given a silver medal. Photographs of it were printed in 2018.",
+    "His wife died in February 1843. The minister wrote in his diary that the couple had 10 children, 54 grandchildren and 6 great-grandchildren, and that 70 descendants came to the funeral. Peter died at half past twelve in the morning on 1 December 1847."
+   ],
+   [
+    [
+     "Peter Siemens, first Oberschulze of the Chortitza Colony, by Glenn Penner (Mennonite Historian, March 2018)",
+     "https://www.mennonitehistorian.ca/44.1.MHMar18.pdf"
+    ],
+    [
+     "Village officials of the Chortitza colony, 1801 to 1811 (chortitza.org)",
+     "https://chortitza.org/Dat/Schulz.htm"
+    ],
+    [
+     "Chortitza census, 1 September 1801",
+     "https://mgr.mennonitegenealogy.com/russia/Chortitza_Mennonite_Settlement_Census_September_1801.pdf"
+    ]
+   ]
+  ],
+  "139": [
+   [
+    "Johann Cornies moved from the Danzig area to Russia in 1804 with his wife Maria and four sons. The family settled at Orloff in the Molotschna colony.",
+    "A family history says he had been a sailor on merchant ships and had travelled as far as Africa and India. It also says he was in Lisbon in 1755, when an earthquake and a tidal wave destroyed the city. He would have been 14. No ship’s record has been found, so this is a family story.",
+    "He knew medicinal herbs and brought his medical books with him. The settlers called him “Ljekar”, the Russian word for a healer. His son Johann became the best-known Mennonite reformer in Russia. Another son, Heinrich, is your ancestor."
+   ],
+   [
+    [
+     "Cornies family, by a descendant (Cornies Genealogy)",
+     "https://cornies-genealogy.blogspot.com/2009/12/cornies-family.html"
+    ],
+    [
+     "Descendants of Johann Martin Cornies (chortitza.org)",
+     "https://chortitza.org/FB/jcorn.html"
+    ],
+    [
+     "Family histories held at the Centre for Mennonite Brethren Studies, Winnipeg",
+     "https://cmbs.mennonitebrethren.ca/genealogies/katie-peters-collection-unpublished-genealogies/"
+    ]
+   ]
   ]
  },
  "addbio": {
@@ -1918,7 +2025,8 @@
  "note": {
   "37": [
    "An online tree gives his parents as Demetrii Sullivan and Margrita Hanley. His marriage certificate names Bernard Sullivan and Mary Creegan, so that baptism belongs to someone else.",
-   "Checked again in December 2026. The New South Wales archives catalogue holds two files for him under any spelling tried: his probate, and his estate duty, paid on 8 March 1888. No newspaper notice, court case, inquest or crew list was found. Nothing found contradicts his certificates."
+   "Checked again in December 2026. The New South Wales archives catalogue holds two files for him under any spelling tried: his probate, and his estate duty, paid on 8 March 1888. No newspaper notice, court case, inquest or crew list was found. Nothing found contradicts his certificates.",
+   "New lead: a published history says the garrison orders of 31 December 1872 name every man of the disbanded infantry, 5 officers and 131 others, each due six months’ pay. If Dominick is on that list, he was in the infantry. No copy has been found online."
   ],
   "21": [
    "His partners are now better known. Sydney Frederick Ford was born in Newtown, Sydney, on 10 February 1882, according to WikiTree. His notice in the Sydney Morning Herald of 20 May 1943 calls him “of D. S. Ford Printers”. George Raynor Ford died at 20 Burlington Road, Homebush, on 24 July 1949."
@@ -1958,6 +2066,34 @@
   ],
   "161": [
    "The Atlas left Portsmouth on 23 January 1816 with 194 men, after a delay from bad winds and dysentery. Seven died on the way."
+  ],
+  "149": [
+   "Birth date set to 16 March 1765, which Glenn Penner took from the church register. Other sites say 7 or 16 April."
+  ],
+  "150": [
+   "The middle name Abraham was dropped, because her father was Julius Klassen. Penner gives her birth year as 1768."
+  ],
+  "232": [
+   "The death date in the family file, 18 February 1843, belongs to her daughter Katharina, so I took it out. No source found gives the surname Drabenik. The 1795 census has her as a widow of 63."
+  ],
+  "139": [
+   "His first wife was Catharina Epp, who died in 1785, according to the published Cornies genealogy. Maria Claassen was his second wife.",
+   "A typed 187-page Cornies family history is kept in Winnipeg."
+  ],
+  "29": [
+   "His brother Martin’s diary of 1908 to 1919 survives, with family letters, at the Centre for Mennonite Brethren Studies in Winnipeg (volume 965). There is an English translation. It has not been read for this tree, and it is the best place to look for David."
+  ],
+  "137": [
+   "Two typed histories of his descendants are kept in Winnipeg, in a Hamm collection of 163 pages."
+  ],
+  "17": [
+   "A typed history of the descendants of Peter Wiens and Eva Abrahams is kept in Winnipeg."
+  ],
+  "2553": [
+   "A typed 75-page history of the descendants of Cornelius Voth and Helena Duerks is kept in Winnipeg."
+  ],
+  "31": [
+   "He had an earlier wife, it seems: a family history in Winnipeg follows the descendants of Johann Warkentin (1858 to 1943) of Blumstein and Mrs Helena Isaak, born Plett, who died in 1888. Katharina was born in 1893, so she is from his later marriage."
   ]
  },
  "stories": [
@@ -2083,6 +2219,39 @@
     21
    ],
    "x": "Daniel Ford, a printer from Kent, brought Jane, little William and baby Emily to Sydney on the new iron ship Pericles. The voyage took about eleven weeks, and eight babies died on board. The Fords all arrived safely, and William grew up to run the family printing firm."
+  },
+  {
+   "y": "1755",
+   "t": "The boy in Lisbon",
+   "p": [
+    139
+   ],
+   "x": "A family history says Johann Cornies went to sea and was in Lisbon in 1755, when an earthquake and a tidal wave destroyed the city. Later he settled in Russia, where people came to him for herbal medicine."
+  },
+  {
+   "y": "1800",
+   "t": "The carpenter who became mayor",
+   "p": [
+    149
+   ],
+   "x": "The settlers at Chortitza elected Peter Siemens, a carpenter, as their first district mayor. He served longer than anyone else, was cleared of misusing public money, and received a silver medal in 1839."
+  },
+  {
+   "y": "1843",
+   "t": "Seventy at the funeral",
+   "p": [
+    150,
+    149
+   ],
+   "x": "When Catharina Siemens was buried in February 1843, the minister noted that she and Peter had 54 grandchildren. Seventy of their descendants came."
+  },
+  {
+   "y": "1908",
+   "t": "The preacher’s diary",
+   "p": [
+    53
+   ],
+   "x": "Martin Hamm, a son of the miller, began a diary in 1908 and kept it until Makhno’s men killed him in 1919. It survives in Winnipeg with family letters and an English translation."
   }
  ]
 }

@@ -4,7 +4,7 @@
 "y": "1592",
 "t": "The mason of Tourouvre",
 "p": [
-1125
+1124
 ],
 "i": 62,
 "x": "Jean Guyon was baptised at Tourouvre on 18 September 1592 and became a master mason. In 1615 he built a stone stair of 31 steps for the church tower there, and his biographers say it still stands. In March 1634 he and Zacharie Cloutier signed on to work in New France."
@@ -13,8 +13,8 @@
 "y": "1601",
 "t": "An apothecary marries in Paris",
 "p": [
-414,
-415
+413,
+414
 ],
 "i": 553,
 "x": "Louis Hébert, a grocer and apothecary, married Marie Rollet at Saint-Sulpice on 19 February 1601. He first crossed the Atlantic in 1606, on a one-year contract worth 100 livres. The family later became some of the first French settlers of Québec."
@@ -23,8 +23,8 @@
 "y": "1618",
 "t": "The interpreter who lived with the Nipissing",
 "p": [
-1776,
-1570
+1775,
+1569
 ],
 "x": "Jean Nicolet of Cherbourg reached New France in 1618, travelling with Champlain. He was sent to live among the Algonquin and then the Nipissing to learn their languages. He had a daughter with a Nipissing woman whose name was not written down. You descend from that daughter, Euphrosine."
 },
@@ -32,8 +32,8 @@
 "y": "1621",
 "t": "Champlain comes to the wedding",
 "p": [
-378,
-379
+377,
+378
 ],
 "i": 34,
 "x": "Guillaume Couillard, a ship’s carpenter from Saint-Servan, married Guillemette Hébert at Québec on 26 August 1621, with Samuel de Champlain present. It is the first entry in the surviving registers of Notre-Dame de Québec. In the spring of 1628 he became the first settler there to use a plough."
@@ -42,7 +42,7 @@
 "y": "1642",
 "t": "Three years among the Mohawk",
 "p": [
-1105
+1104
 ],
 "i": 134,
 "x": "Guillaume Couture was captured with the Jesuits Isaac Jogues and René Goupil in August 1642. Half of one index finger was cut off, and he was given to the family of a man he had killed. They adopted him. He learned the language, won their respect and came home in 1645 to work on a peace treaty. This is the record of his marriage in 1649."
@@ -51,8 +51,8 @@
 "y": "1644",
 "t": "Marie Olivier Sylvestre marries Martin Prévost",
 "p": [
-1560,
-1559
+1559,
+1558
 ],
 "i": 107,
 "x": "She was born Ouchistauichkoue Manitouabeouich and raised by Olivier Le Tardif, who had her taught by the Ursulines. On 3 November 1644 she married Martin Prévost at Québec. Their biographies call it the first recorded marriage in Canada between an Indigenous person and a French settler. A Jesuit paper of 1661 calls her Algonquin. Others have said Huron or Abenaki."
@@ -61,9 +61,9 @@
 "y": "1665",
 "t": "The soldiers land by night",
 "p": [
-1489,
-1345,
-1588
+1488,
+1344,
+1587
 ],
 "x": "Several of your ancestors came as soldiers with the Carignan-Salières regiment in the summer of 1665. Jean Soucy landed at Québec in the night of 18 to 19 August, on a ship from Brouage. Many of these men stayed, took land and married."
 },
@@ -71,8 +71,8 @@
 "y": "1669",
 "t": "Catherine Baillon brings a thousand livres",
 "p": [
-971,
-970
+970,
+969
 ],
 "x": "Catherine Baillon, daughter of a minor nobleman, signed her marriage contract with Jacques Miville on 19 October 1669. They married at Notre-Dame de Québec on 12 November. She is the ancestor who links you to the French kings, by six routes in this tree."
 },
@@ -80,7 +80,7 @@
 "y": "1670",
 "t": "Two contracts in one autumn",
 "p": [
-387
+386
 ],
 "x": "Élisabeth-Agnès Lefebvre reached Québec on 31 July 1670 with goods worth 200 livres and a gift of 50 livres from the king. She signed a marriage contract in August and cancelled it in September. On 14 October she married a different man, François Thibault."
 },
@@ -88,8 +88,8 @@
 "y": "1688",
 "t": "Husband and wife in one burial entry",
 "p": [
-970,
-971
+969,
+970
 ],
 "i": 388,
 "x": "Jacques Miville and Catherine Baillon died within hours of each other on 27 January 1688, during a smallpox epidemic that is said to have killed 1,400 people in the colony that winter. The priest at Rivière-Ouelle recorded them together."
@@ -98,7 +98,7 @@
 "y": "1695",
 "t": "An oath to the English king",
 "p": [
-829
+828
 ],
 "i": 416,
 "x": "Pierre Thibodeau, a miller, was one of the pioneers of Acadia. In 1690 the English took Port-Royal and forced the settlers to swear loyalty. This oath is dated 16 August 1695."
@@ -107,7 +107,7 @@
 "y": "1733",
 "t": "The schooner in the storm",
 "p": [
-257
+256
 ],
 "x": "Françoise Paré and her husband François Caron drowned on 4 November 1733, when their schooner sank in a storm on the St. Lawrence near Berthier. The parish register says five people from the wreck were buried in the same grave the next day."
 },
@@ -115,13 +115,21 @@
 "y": "1755",
 "t": "Running from the deportation",
 "p": [
+276,
 277,
-278,
-345,
-281
+344,
+280
 ],
 "i": 498,
 "x": "The British began expelling the Acadians in 1755. Jean-Baptiste Cyr and Marguerite Cormier fled up the Saint John River and were prisoners there with 11 children in 1763. Marguerite Thibodeau’s husband was shipped to Georgia alone. By 1756 he had made it back as far as New York, where he was arrested. The picture is Marguerite Cormier’s baptism in 1718."
+},
+{
+"y": "1755",
+"t": "The boy in Lisbon",
+"p": [
+136
+],
+"x": "A family history says Johann Cornies went to sea and was in Lisbon in 1755, when an earthquake and a tidal wave destroyed the city. Later he settled in Russia, where people came to him for herbal medicine."
 },
 {
 "y": "1790",
@@ -141,6 +149,14 @@
 "x": "William Davis was sent to Sydney on the Royal Admiral, a ship with gaol fever on board. The voyage took 181 days. Of the 300 prisoners, 43 died, and so did the surgeon. William landed alive on 20 November 1800."
 },
 {
+"y": "1800",
+"t": "The carpenter who became mayor",
+"p": [
+146
+],
+"x": "The settlers at Chortitza elected Peter Siemens, a carpenter, as their first district mayor. He served longer than anyone else, was cleared of misusing public money, and received a silver medal in 1839."
+},
+{
 "y": "1806",
 "t": "Sentenced to hang, sent to Sydney",
 "p": [
@@ -154,7 +170,7 @@
 "p": [
 86,
 87,
-2322
+2321
 ],
 "x": "Martin Hamm, a tailor, married landowner Peter Ens’s daughter at Einlage in the Chortitza colony on 9 February 1809. Her family had come with the first settlers in 1789."
 },
@@ -171,7 +187,7 @@
 "y": "1820",
 "t": "The Bullers leave Prussia",
 "p": [
-2326,
+2325,
 61
 ],
 "x": "Jacob Buller was about 60 when he moved from Prussia to Russia and took farm no. 9 at Alexanderwohl. His son Benjamin was five."
@@ -187,6 +203,15 @@
 "x": "William Faulkner ran the Punch Bowl Inn on the Liverpool Road near Sydney until at least 1844. He was probably a convict who came on the Atlas in 1816, and Elizabeth’s father. No record yet proves they are all one man."
 },
 {
+"y": "1843",
+"t": "Seventy at the funeral",
+"p": [
+147,
+146
+],
+"x": "When Catharina Siemens was buried in February 1843, the minister noted that she and Peter had 54 grandchildren. Seventy of their descendants came."
+},
+{
 "y": "1845",
 "t": "A farmer’s wedding in Maine",
 "p": [
@@ -199,8 +224,8 @@
 "y": "1847",
 "t": "From Green to Thomas",
 "p": [
-2316,
-2317
+2315,
+2316
 ],
 "x": "John Green, a die sinker’s son, married Ellen Dunning at Harborne in England in 1847. They left for Australia and he became John Thomas. His granddaughter Alice married a Sydney printer."
 },
@@ -228,9 +253,9 @@
 "y": "1855",
 "t": "The policemen who refused to work",
 "p": [
+2313,
 2314,
-2315,
-2099
+2098
 ],
 "x": "Henry Kerr, a Liverpool policeman from County Down, was one of about 98 officers recruited for Sydney. When the Exodus landed, 79 of them refused to start because they said the promises about housing had been broken."
 },
@@ -255,8 +280,8 @@
 "y": "1877",
 "t": "A printer sails to Sydney",
 "p": [
-2313,
-2098,
+2312,
+2097,
 21
 ],
 "x": "Daniel Ford, a printer from Kent, brought Jane, little William and baby Emily to Sydney on the new iron ship Pericles. The voyage took about eleven weeks, and eight babies died on board. The Fords all arrived safely, and William grew up to run the family printing firm."
@@ -265,9 +290,9 @@
 "y": "1878",
 "t": "A wedding at St Andrew’s Cathedral",
 "p": [
-2314,
-2099,
-2100
+2313,
+2098,
+2099
 ],
 "x": "On 10 July 1878 John Kerr, whose father Henry lived at Strawberry Hill, married Annetta Thomas of Forest Lodge. They were Beatrice Ford’s grandparents."
 },
@@ -276,9 +301,17 @@
 "t": "D. S. Ford, printer",
 "p": [
 21,
-2313
+2312
 ],
 "x": "William Lawrence Ford and three relatives took on the family printing firm in Sydney in June 1903. The Ford Printery name lasted in Reservoir Street until about 1990."
+},
+{
+"y": "1908",
+"t": "The preacher’s diary",
+"p": [
+53
+],
+"x": "Martin Hamm, a son of the miller, began a diary in 1908 and kept it until Makhno’s men killed him in 1919. It survives in Winnipeg with family letters and an English translation."
 },
 {
 "y": "1919",
@@ -296,7 +329,7 @@
 "t": "How you got here",
 "b": [
 "You come from four families that had nothing to do with each other for most of their history. The Hamms were Mennonites in what is now Ukraine. The Sullivans were in Sydney. The Depreys and Lausiers were French-speaking farmers on the river between Maine and New Brunswick.",
-"This tree holds 6,794 of your direct ancestors. The oldest dates reach back to about 1500. The story below follows the people whose lives left the most behind."
+"This tree holds 6,793 of your direct ancestors. The oldest dates reach back to about 1500. The story below follows the people whose lives left the most behind."
 ]
 },
 {
@@ -305,7 +338,7 @@
 "i": 34,
 "c": "The marriage entry of Guillaume Couillard and Guillemette Hébert, 1621",
 "b": [
-"On your mother’s side you go back to some of the first French households in Canada. [Louis Hébert|414] sold medicines and groceries in Paris before he left for the colony. His daughter [Guillemette|379] married a ship’s carpenter, [Guillaume Couillard|378], in 1621, with Champlain among the guests.",
+"On your mother’s side you go back to some of the first French households in Canada. [Louis Hébert|413] sold medicines and groceries in Paris before he left for the colony. His daughter [Guillemette|378] married a ship’s carpenter, [Guillaume Couillard|377], in 1621, with Champlain among the guests.",
 "When the English took Québec in 1629, theirs was the only complete family that agreed to stay. Champlain left two Indigenous girls he had adopted, Charité and Espérance, in their care."
 ]
 },
@@ -315,8 +348,8 @@
 "i": 107,
 "c": "The marriage entry of Martin Prévost and Marie Olivier Sylvestre, 1644",
 "b": [
-"[Jean Nicolet|1776] lived for years among the Nipissing and came back with a daughter. [Guillaume Couture|1105] was taken prisoner in 1642, adopted by a Mohawk family and sent home three years later as a man both sides trusted.",
-"In 1644 [Marie Olivier Sylvestre|1560] married [Martin Prévost|1559]. She and the unnamed Nipissing woman are the Indigenous ancestors this tree can point to. The rest of their families is almost entirely unrecorded."
+"[Jean Nicolet|1775] lived for years among the Nipissing and came back with a daughter. [Guillaume Couture|1104] was taken prisoner in 1642, adopted by a Mohawk family and sent home three years later as a man both sides trusted.",
+"In 1644 [Marie Olivier Sylvestre|1559] married [Martin Prévost|1558]. She and the unnamed Nipissing woman are the Indigenous ancestors this tree can point to. The rest of their families is almost entirely unrecorded."
 ]
 },
 {
@@ -325,7 +358,7 @@
 "i": 388,
 "c": "Jacques Miville and Catherine Baillon, buried in January 1688",
 "b": [
-"[Catherine Baillon|971] had noble relatives in France and a dowry of 1,000 livres. She married [Jacques Miville|970] in 1669. In the 1681 census they had four children at home, two guns and seven cattle.",
+"[Catherine Baillon|970] had noble relatives in France and a dowry of 1,000 livres. She married [Jacques Miville|969] in 1669. In the 1681 census they had four children at home, two guns and seven cattle.",
 "They died within hours of each other in January 1688, probably of smallpox. Through her, published research and WikiTree take your line back to the French kings."
 ]
 },
@@ -333,9 +366,9 @@
 "k": "Royal lines · 742–1272",
 "t": "How you connect to kings",
 "b": [
-"Two women who crossed to New France carry your best royal lines. [Catherine Baillon|971] descends from Philip II of France and Charlemagne. [Marguerite Boileau|1114], whose family became Acadian, descends from Henry III of England.",
-"A third woman, [Anne Couvent|1761], also descends from kings. The missing link in her line was [Sara LaPointe|44]. An index of her 1852 marriage in Saint-André now names her parents. Lines like these are common: one estimate says about 84 percent of a sample of Québec couples from 1939 and 1940 have one. [See each line|royal]",
-"Several others did not hold up. Charles Garnier has royal ancestors, but he is not yours, so I took his branch out. [Olivier Morel|1573] is yours, but has no proven royal line. The baronets of Albyns and a princess of Hesse-Homburg were also behind wrong links, and are out too.",
+"Two women who crossed to New France carry your best royal lines. [Catherine Baillon|970] descends from Philip II of France and Charlemagne. [Marguerite Boileau|1113], whose family became Acadian, descends from Henry III of England.",
+"A third woman, [Anne Couvent|1760], also descends from kings. The missing link in her line was [Sara LaPointe|44]. An index of her 1852 marriage in Saint-André now names her parents. Lines like these are common: one estimate says about 84 percent of a sample of Québec couples from 1939 and 1940 have one. [See each line|royal]",
+"Several others did not hold up. Charles Garnier has royal ancestors, but he is not yours, so I took his branch out. [Olivier Morel|1572] is yours, but has no proven royal line. The baronets of Albyns and a princess of Hesse-Homburg were also behind wrong links, and are out too.",
 "The tree now follows these lines past the kings, as far back as WikiTree goes: 66 generations. The main royal families are well known to historians, but I did not check each medieval link, and about 750 people sit behind a link that is uncertain or has clashing dates. Before about the year 600, records and legend run together, so those names are kept but marked as too early to prove."
 ]
 },
@@ -345,7 +378,7 @@
 "i": 538,
 "c": "A land grant on the upper Saint John River, 15 October 1790",
 "b": [
-"Your Acadian ancestors farmed around Port-Royal, Grand-Pré and Beaubassin until the British began deporting them in 1755. Several of your families escaped by going up the Saint John River. [Jean-Baptiste Cyr|277] and [Marguerite Cormier|278] were held as prisoners there with 11 children.",
+"Your Acadian ancestors farmed around Port-Royal, Grand-Pré and Beaubassin until the British began deporting them in 1755. Several of your families escaped by going up the Saint John River. [Jean-Baptiste Cyr|276] and [Marguerite Cormier|277] were held as prisoners there with 11 children.",
 "They cleared new land, lost it to Loyalist settlers and moved upriver once more to Madawaska. In 1842 the border was drawn along that river, which is why your Maine relatives spoke French."
 ]
 },
@@ -363,9 +396,9 @@
 "b": [
 "Your English ancestors did not come together, and most did not choose to come. [William Davis|156] came as a convict in 1800 on the Royal Admiral, where 43 of 300 prisoners died. [Mary Geer|157] came in 1806 on the William Pitt after 223 days at sea. [William Faulkner|158] was probably a convict on the Atlas in 1816. His wife [Sarah|159] probably followed four years later as a free passenger on a ship of women convicts.",
 "Later families came as free people. [George Henry Stevens|105], a lime burner and shopkeeper from Lyme Regis, brought his wife [Sarah Poole|106] and their children. Their daughter [Catharine|66] married [Henry Lees|65], from a village near Lechlade in the Cotswolds, in 1853. The ships for these families have not been found.",
-"[John Green|2316] and [Ellen Dunning|2317] left Birmingham after their wedding in 1847. They went first to Williamstown near Melbourne, where Ellen had relatives, and John changed his surname to Thomas. By 1857 they were in Sydney.",
-"The last two families had a trade to offer. Henry Kerr was a policeman in Liverpool, born at Kilkeel in County Down. In 1855 he was recruited for the Sydney police and sailed on the Exodus with Jane, from Cumberland, and two small sons. [John Kerr|2099] was probably born after they arrived.",
-"Daniel Ford was a printer from Kent. He came on the Pericles in 1877 with [Jane|2098], their son [William|21], who was born in Greenwich, and a baby girl. William married John Kerr’s daughter in 1906, and [Beatrice|10] was their child."
+"[John Green|2315] and [Ellen Dunning|2316] left Birmingham after their wedding in 1847. They went first to Williamstown near Melbourne, where Ellen had relatives, and John changed his surname to Thomas. By 1857 they were in Sydney.",
+"The last two families had a trade to offer. Henry Kerr was a policeman in Liverpool, born at Kilkeel in County Down. In 1855 he was recruited for the Sydney police and sailed on the Exodus with Jane, from Cumberland, and two small sons. [John Kerr|2098] was probably born after they arrived.",
+"Daniel Ford was a printer from Kent. He came on the Pericles in 1877 with [Jane|2097], their son [William|21], who was born in Greenwich, and a baby girl. William married John Kerr’s daughter in 1906, and [Beatrice|10] was their child."
 ]
 },
 {
@@ -373,7 +406,7 @@
 "t": "A soldier from Louth, a servant from Cavan",
 "b": [
 "Margaret’s voyage is on record. The Devonport left Plymouth on 2 May 1868 with a 17-year-old servant from Cavan named Margaret McNeill, almost certainly her, who could read and write. It reached Sydney after 90 days and went into quarantine.",
-"[Dominick Sullivan|37] was a soldier in Sydney and [Margaret McNeil|38] a servant when they married at St Patrick’s, Church Hill, on 5 September 1872. He was from County Louth and she was from County Cavan. The certificate names their parents too: [Bernard Sullivan|2094] and [Mary Creegan|2095], [David McNeil|2096] and [Margaret Fagan|2097].",
+"[Dominick Sullivan|37] was a soldier in Sydney and [Margaret McNeil|38] a servant when they married at St Patrick’s, Church Hill, on 5 September 1872. He was from County Louth and she was from County Cavan. The certificate names their parents too: [Bernard Sullivan|2093] and [Mary Creegan|2094], [David McNeil|2095] and [Margaret Fagan|2096].",
 "Dominick died in Sydney on 3 September 1887. Margaret died at Paddington in January 1898."
 ]
 },
@@ -381,7 +414,8 @@
 "k": "South Russia · 1789",
 "t": "From the Vistula to the steppe",
 "b": [
-"The Hamms, Wienses and Siemenses were Mennonites from the wet farmland near Danzig. From 1789 many of them moved to new colonies in what is now Ukraine. [Peter Siemens|146] became the first district mayor of the Chortitza colony.",
+"The Hamms, Wienses and Siemenses were Mennonites from the wet farmland near Danzig. From 1789 many of them moved to new colonies in what is now Ukraine. [Peter Siemens|146], a carpenter, became the first elected mayor of the Chortitza colony and served longer than anyone else.",
+"[Martin Hamm|53] ran the mill on the model estate of Johann Cornies and married his niece. Her grandfather, [Johann Cornies the elder|136], was the colony’s herbal healer and, by family tradition, a former sailor. Martin’s son and namesake was a preacher who kept a diary until he was killed in the raid of 1919. The diary survives.",
 "In 1913 [Johann Hamm|7] was born at Schoenau and [Elizabeth Wiens|8] at Kleefeld, three months apart. Both families ended up in western Canada, and both of them died in Vernon, British Columbia."
 ]
 }
@@ -407,24 +441,24 @@
 72,
 112,
 173,
-508,
-692,
-971,
-1319,
-1606,
-1803,
-2610,
-2617,
-2630,
-2642,
-2653,
-2671,
-2694,
-2729,
-2781,
-2850,
-2921,
-3017
+507,
+691,
+970,
+1318,
+1605,
+1802,
+2609,
+2616,
+2629,
+2641,
+2652,
+2670,
+2693,
+2728,
+2780,
+2849,
+2920,
+3016
 ]
 },
 {
@@ -447,24 +481,24 @@
 85,
 132,
 202,
-299,
-571,
-796,
-1114,
-1448,
-1688,
-1872,
-1988,
-2033,
-2647,
-2659,
-2676,
-2702,
-2736,
-2791,
-2863,
-2941,
-3052
+298,
+570,
+795,
+1113,
+1447,
+1687,
+1871,
+1987,
+2032,
+2646,
+2658,
+2675,
+2701,
+2735,
+2790,
+2862,
+2940,
+3051
 ]
 },
 {
@@ -487,33 +521,33 @@
 73,
 115,
 177,
-664,
-934,
-1266,
-1549,
-1761,
-1924,
-2013,
-2052,
-2076,
-2651,
-2665,
-2686,
-2717,
-2765,
-2831,
-2901,
-2988,
-3112,
-3223,
-3372,
-3556,
-3819
+663,
+933,
+1265,
+1548,
+1760,
+1923,
+2012,
+2051,
+2075,
+2650,
+2664,
+2685,
+2716,
+2764,
+2830,
+2900,
+2987,
+3111,
+3222,
+3371,
+3555,
+3818
 ]
 }
 ],
 "stat": {
-"": 269,
+"": 268,
 "c": 36,
 "v": 273,
 "r": 157,
@@ -524,11 +558,11 @@
 "bad": [],
 "img": false,
 "pick": [
-971,
-378,
-1560,
-1105,
+970,
+377,
+1559,
+1104,
 157
 ],
-"out": 425
+"out": 426
 }
