@@ -114,6 +114,31 @@
    50.81,
    -2.476,
    "Cerne Abbas"
+  ],
+  "Greenwich, London, England": [
+   51.48,
+   0.0,
+   "Greenwich"
+  ],
+  "Kent, England": [
+   51.2,
+   0.7,
+   "Kent"
+  ],
+  "Kilkeel, County Down, Ireland": [
+   54.06,
+   -6.0,
+   "Kilkeel"
+  ],
+  "Cumberland, England": [
+   54.7,
+   -3.2,
+   "Cumberland"
+  ],
+  "Neutral Bay, New South Wales, Australia": [
+   -33.83,
+   151.22,
+   null
   ]
  },
  "edit": {
@@ -142,8 +167,33 @@
    ],
    "fc": [
     "His death date is from the state archives. Probate was granted on 7 March 1940. The file is not online, so the link rests on his name, his Reservoir Street address and family papers about the printing firm.",
-    "George Raynor Ford (died 24 July 1949) and Sydney Frederick Ford (died 17 May 1943) owned the firm and the land with him. They were very likely his brothers.",
-    "The Ancestry tree says they married in Sydney in 1906."
+    "Emily, Sydney Frederick (died 17 May 1943) and George Raynor (died 24 July 1949) owned the firm with him. They were very likely his sister and brothers.",
+    "The Ancestry tree says they married in Sydney in 1906.",
+    "His birth in Greenwich in 1875 comes from the family. The 1877 passenger list gives his age as 3, which points to 1874 or 1875, and his birthplace as Surrey. Greenwich was then in Kent, next to the Surrey border."
+   ],
+   "by": 1875,
+   "b": [
+    [
+     "1875",
+     "Greenwich, London, England"
+    ]
+   ],
+   "sib": [
+    [
+     "Emily Charlotte Francis Ford",
+     1877,
+     null
+    ],
+    [
+     "Sydney Frederick Ford",
+     1882,
+     1943
+    ],
+    [
+     "George Raynor Ford",
+     null,
+     1949
+    ]
    ]
   },
   "22": {
@@ -166,8 +216,18 @@
    ]
   },
   "2380": {
+   "by": 1856,
+   "st": "c",
+   "b": [
+    [
+     "abt 1856",
+     "Kent, England"
+    ]
+   ],
    "fc": [
-    "Known from a captioned family photo, which makes her William’s mother. Ford is her married name. Her maiden name is not known."
+    "Known from a captioned family photo, which makes her William’s mother. The passenger list of the Pericles, 1877, has Jane Ford, 21, from Kent, with Daniel and William.",
+    "If her age on the list is right, she was about 18 or 19 when William was born.",
+    "Ford is her married name. Her maiden name is not known. William’s English birth entry should give it."
    ]
   },
   "2381": {
@@ -176,7 +236,7 @@
    "b": [
     [
      "4 Sep 1856",
-     "Finvoy, County Antrim, Ireland"
+     "New South Wales, Australia"
     ]
    ],
    "d": [
@@ -187,9 +247,21 @@
    ],
    "fc": [
     "Death: a John Kerr, aged 52, died on 9 April 1908 at his home at 173 Miller Street, North Sydney, according to the Sydney Mail. The street name is hard to read. An Ancestry tree says 10 April. The age is close, so this is very likely him.",
-    "His birth date comes from the same Ancestry tree."
+    "His birth date comes from the same Ancestry tree. It says he was born at Finvoy, County Antrim. That is probably wrong, because his parents and older brothers had reached Sydney in July 1855. No birth record found yet."
    ],
-   "st": "c"
+   "st": "c",
+   "sib": [
+    [
+     "William Kerr",
+     1852,
+     null
+    ],
+    [
+     "Francis Kerr",
+     1853,
+     null
+    ]
+   ]
   },
   "2382": {
    "n": "Annetta Ellen Thomas",
@@ -277,11 +349,18 @@
     "D. S. Ford"
    ],
    "fc": [
-    "Probably William’s father, not proven. D. S. Ford was a printer at 98 Hay Street, Sydney, by 1898. In 1903 the firm still had his name, and William was one of its owners. The state archives hold the probate file of a Daniel Seigel Ford who died on 25 May 1899.",
-    "Emily Charlotte Francis Ford also ran the firm in 1903. How she fits with Daniel and Jane is not known yet.",
-    "Checked again in December 2026. The state archives and WikiTree name no parents or birthplace for him, and no newspaper death notice was found. If Sydney Frederick Ford was his son, the family was living in Newtown in February 1882.",
-    "Emily Charlotte Francis Ford owned the printing firm in 1903. She may have been a daughter and not a widow. Some online trees have an Emily Charlotte F. Ford, born about 1878, who married Lawrence Hunt. This is not proved."
-   ]
+    "The passenger list of the Pericles, 1877, has Daniel Ford, 32, a printer from Kent, with Jane, 21, William, 3, and baby Emily. The names, the trade and the ages all fit this family. No record yet states outright that he was William’s father.",
+    "His parents are not known yet. Greenwich was part of Kent until 1889, so the family may have come from there.",
+    "The state archives hold the probate file of Daniel Seigel Ford, who died on 25 May 1899. Duty on his estate was paid on 10 August 1899."
+   ],
+   "by": 1845,
+   "b": [
+    [
+     "abt 1845",
+     "Kent, England"
+    ]
+   ],
+   "st": "c"
   },
   {
    "n": "Henry Kerr",
@@ -291,35 +370,46 @@
    "by": 1826,
    "b": [
     [
-     "9 Aug 1826",
-     "Seaforde, County Down, Ireland"
+     "abt 1826",
+     "Kilkeel, County Down, Ireland"
     ]
    ],
    "fc": [
-    "The 1878 marriage notice names him as John’s father and says he was of Strawberry Hill, Sydney. So he had left Ireland by then.",
-    "His birth date and place come from an Ancestry family tree. No record found yet.",
-    "That tree gives his parents as Francis Kerr and Mary Lingham, who settled in Québec. They are left out here. A researcher of that family lists three children and could not say whether a Henry was theirs."
+    "The passenger list of the Exodus, 1855, has Henry Kerr, 29, a policeman from Kilkeel, County Down, with Jane, 29, William, 2, and Francis, 1. John was Henry’s third son, so he fits as the next child.",
+    "His death notice gives his age as 62, which fits 1826. His house was called Rostrevor, the name of a village near Kilkeel. No record yet states outright that the policeman and John’s father were the same man.",
+    "An Ancestry family tree says he was born on 9 August 1826 at Seaforde, also in County Down. The passenger list is older and closer to him, so its birthplace is used here.",
+    "That tree gives his parents as Francis Kerr and Mary Lingham, who settled in Québec. They are left out because no record ties them to him. He did name a son Francis."
    ],
-   "st": "c"
+   "st": "c",
+   "dy": 1889,
+   "d": [
+    [
+     "2 Feb 1889",
+     "Neutral Bay, New South Wales, Australia"
+    ]
+   ]
   },
   {
    "n": "Jane Thompson",
    "s": "F",
    "g": 6,
    "c": 2381,
-   "by": 1830,
+   "by": 1826,
    "b": [
     [
-     "1830",
-     "Finvoy, County Antrim, Ireland"
+     "abt 1826",
+     "Cumberland, England"
     ]
    ],
    "a": [
     "Jane Tomson"
    ],
    "fc": [
-    "From an Ancestry family tree. The 1878 marriage notice names only John’s father. No record found yet."
-   ]
+    "The passenger list of the Exodus, 1855, has Henry Kerr’s wife Jane, 29, from Cumberland in England.",
+    "The surname Thompson comes only from an Ancestry family tree. That tree says she was born in 1830 at Finvoy, County Antrim, which does not match the list.",
+    "No record of her marriage has been found. It was probably in or near Liverpool before 1853."
+   ],
+   "st": "c"
   },
   {
    "n": "John Green",
@@ -407,7 +497,8 @@
    ],
    "fc": [
     "From an Ancestry family tree. No record found yet.",
-    "The Ancestry tree says they married on 9 July 1815 at Aston."
+    "The Ancestry tree says they married on 9 July 1815 at Aston.",
+    "Corsley marriages give three couples who could be his parents: David Dunning and Jane Clarke (1781), Robert Dunning and Rebecca Gerritt (1784), and John Dunning and Sarah Hunt (1785). The surviving baptisms have gaps, so none is proven."
    ]
   },
   {
@@ -1375,7 +1466,7 @@
   "10": [
    [
     "Beatrice May Ford was born on 20 April 1913 in Australia, a daughter of William Lawrence Ford, a Sydney printer, and Alice Annetta Kerr.",
-    "Her father’s family ran the printing firm D. S. Ford, first in Hay Street and later in Reservoir Street, Surry Hills. Her mother’s parents were John Kerr, from County Antrim in Ireland, and Annetta Thomas, born in Sydney. Through them her uncles and aunt were Henry, Arthur and Violet Kerr.",
+    "Her father’s family ran the printing firm D. S. Ford, first in Hay Street and later in Reservoir Street, Surry Hills. Her mother’s parents were John Kerr, a policeman’s son, and Annetta Thomas, born in Sydney. Through them her uncles and aunt were Henry, Arthur and Violet Kerr.",
     "She lost her grandmother Annetta in August 1939 and her father that November. She married Alban John Sullivan in Mosman in 1941.",
     "She died on 23 October 1999 at Seaforth, New South Wales, aged 86."
    ],
@@ -1396,12 +1487,16 @@
   ],
   "21": [
    [
-    "William Lawrence Ford was a Sydney printer. In June 1903 he, Sydney Frederick Ford, George Raynor Ford and Emily Charlotte Francis Ford were registered as the owners of D. S. Ford, general printer, at 729 George Street.",
+    "William Lawrence Ford was born in Greenwich in 1875. He came to Sydney as a small boy on the Pericles, which arrived on 5 December 1877. He became a printer like Daniel. In June 1903 he, Sydney Frederick Ford, George Raynor Ford and Emily Charlotte Francis Ford were registered as the owners of D. S. Ford, general printer, at 729 George Street.",
     "He married Alice Annetta Kerr in 1906. In 1922 and 1924 he, Sydney and George registered the title to land in Reservoir Street, Surry Hills, where the printery stood. He lived in Mosman in 1923 and 1930.",
     "He died on 23 November 1939. The Reservoir Street building was damaged by fire in February 1952. The coroner’s index says it still belonged to the estates of the three men.",
     "The Ford Printery name was still in use at 44 to 50 Reservoir Street around 1990."
    ],
    [
+    [
+     "Passenger list of the Pericles, 5 December 1877, page 146 (NSW State Archives)",
+     "https://search.records.nsw.gov.au/primo-explore/fulldisplay?docid=INDEX3100712&context=L&vid=61SRA&lang=en_US"
+    ],
     [
      "Register of Firms: D S Ford, general printer, 30 June 1903 (NSW State Archives)",
      "https://search.records.nsw.gov.au/primo-explore/search?vid=61SRA&lang=en_US&query=any,contains,Emily%20Charlotte%20Ford"
@@ -1460,6 +1555,10 @@
     [
      "Looking for the father of John Green (RootsChat)",
      "https://www.rootschat.com/forum/index.php?topic=225703.0"
+    ],
+    [
+     "Deed naming John Thomas, Ellen Thomas and Annetta Kerr, 1892 (NSW State Archives)",
+     "https://search.records.nsw.gov.au/primo-explore/search?vid=61SRA&lang=en_US&query=any,contains,Annetta%20Kerr"
     ]
    ]
   ],
@@ -1534,7 +1633,7 @@
   ],
   "2381": [
    [
-    "John Kerr was the third son of Henry Kerr of Strawberry Hill, Sydney. On 10 July 1878 he married Annetta Ellen Thomas at St Andrew’s Cathedral, Sydney. Dean Cowper performed the wedding.",
+    "John Kerr was the third son of Henry Kerr, a policeman who had come from Liverpool in 1855. He was probably the first of the family born in Australia. On 10 July 1878 he married Annetta Ellen Thomas at St Andrew’s Cathedral, Sydney. Dean Cowper performed the wedding.",
     "They had at least four children: Henry, Alice, Violet and Arthur."
    ],
    [
@@ -1661,14 +1760,38 @@
      "https://www.wikitree.com/wiki/Godwin-2604"
     ]
    ]
+  ],
+  "2380": [
+   [
+    "Jane was from Kent in England. At 21 she sailed to Sydney with her husband Daniel Ford, a printer, and two small children. Their ship, the Pericles, arrived on 5 December 1877."
+   ],
+   [
+    [
+     "Passenger list of the Pericles, 5 December 1877, page 146 (NSW State Archives)",
+     "https://search.records.nsw.gov.au/primo-explore/fulldisplay?docid=INDEX3100712&context=L&vid=61SRA&lang=en_US"
+    ],
+    [
+     "Arrival of the Pericles, 1877 (Trove)",
+     "https://trove.nla.gov.au/newspaper/article/166864554"
+    ]
+   ]
   ]
  },
  "addbio": {
   "+0": [
    [
-    "D. S. Ford was a printer at 98 Hay Street, Sydney, by 1898. A Daniel Seigel Ford died in Sydney on 25 May 1899. A city heritage report lists the printer at 96 Hay Street from 1903 to 1905 as Daniel S. Ford, which must be the firm and not the man if he had died by then."
+    "Daniel Ford was a printer from Kent in England. In 1877, aged 32, he sailed from Plymouth on the Pericles with his wife Jane, their son William and their baby Emily. They reached Sydney on 5 December 1877. The list says Daniel and Jane belonged to the Church of England and could both read and write.",
+    "By 1898 he had his own printing shop at 98 Hay Street, Sydney. He died on 25 May 1899. Four years later William, Sydney, George and Emily were registered as the owners of D. S. Ford, and the firm kept his name for decades."
    ],
    [
+    [
+     "Passenger list of the Pericles, 5 December 1877, page 146 (NSW State Archives)",
+     "https://search.records.nsw.gov.au/primo-explore/fulldisplay?docid=INDEX3100712&context=L&vid=61SRA&lang=en_US"
+    ],
+    [
+     "Arrival of the Pericles, 1877 (Trove)",
+     "https://trove.nla.gov.au/newspaper/article/166864554"
+    ],
     [
      "Probate of Daniel Seigel Ford, 1899 (NSW State Archives)",
      "https://search.records.nsw.gov.au/primo-explore/search?vid=61SRA&lang=en_US&query=any,contains,Seigel%20Ford"
@@ -1716,9 +1839,40 @@
   ],
   "+1": [
    [
-    "Henry Kerr was living at Strawberry Hill, now the Strawberry Hills part of Surry Hills in Sydney, when his third son John married at St Andrew’s Cathedral in July 1878."
+    "Henry Kerr came from Kilkeel, a fishing town in County Down under the Mourne Mountains. By November 1853 he was a police officer in Liverpool, England, living in Everton, when his son Francis was baptised at St Peter’s.",
+    "In 1855 the New South Wales government recruited about 98 policemen from British forces. Henry was one. He sailed from Liverpool on the Exodus with his wife Jane and two small sons, and arrived in Sydney on 26 July 1855.",
+    "The recruits felt cheated. They said the promises made in Britain about housing had been broken, and 79 of them refused to start work. The police chief printed a list of names and warned people not to hire them. Henry’s name seems to be on it, but that still has to be checked on the page itself.",
+    "A Henry Kerr was made a police sergeant in March 1862, probably him. By 1878 he lived at Strawberry Hill in Surry Hills. He died on 2 February 1889 at his house, Rostrevor, in Ben Boyd Road, Neutral Bay, aged 62."
    ],
    [
+    [
+     "Passenger list of the Exodus, 26 July 1855 (NSW State Archives)",
+     "https://search.records.nsw.gov.au/primo-explore/fulldisplay?docid=INDEX3100189&context=L&vid=61SRA&lang=en_US"
+    ],
+    [
+     "Baptism of Francis Kerr, St Peter, Liverpool, 24 November 1853 (Lancashire OnLine Parish Clerks)",
+     "https://www.lan-opc.org.uk/Liverpool/Liverpool-Central/stpeter/baptisms_1853.html"
+    ],
+    [
+     "Policemen on the Exodus, 1 August 1855 (Trove)",
+     "https://trove.nla.gov.au/newspaper/article/704067"
+    ],
+    [
+     "Notice about the Exodus policemen, Sydney Morning Herald, 11 August 1855",
+     "https://trove.nla.gov.au/newspaper/article/12972800"
+    ],
+    [
+     "The police of Sydney 1788-1862 (Australian Institute of Criminology)",
+     "https://www.aic.gov.au/sites/default/files/2020-05/the-police-of-sydney-1788-1862.pdf"
+    ],
+    [
+     "Police sergeants appointed, NSW Police Gazette, 5 March 1862",
+     "https://trove.nla.gov.au/newspaper/article/252046407"
+    ],
+    [
+     "Death of Henry Kerr, Sydney Morning Herald, 14 February 1889",
+     "https://trove.nla.gov.au/newspaper/article/13714068"
+    ],
     [
      "Marriage of John Kerr and Annetta Ellen Thomas, Australian Town and Country Journal, 27 July 1878",
      "https://trove.nla.gov.au/newspaper/article/70593365"
@@ -1739,6 +1893,21 @@
      "https://www.opcdorset.org/CerneAbbasFiles/CerneAbbasBaps1653-1699PR.htm"
     ]
    ]
+  ],
+  "+2": [
+   [
+    "Jane was from Cumberland in the north-west of England. She married Henry Kerr, a policeman, and had two sons in Liverpool, William and Francis. In 1855 the family sailed to Sydney on the Exodus, when the boys were 2 and 1. Both she and Henry could read and write."
+   ],
+   [
+    [
+     "Passenger list of the Exodus, 26 July 1855 (NSW State Archives)",
+     "https://search.records.nsw.gov.au/primo-explore/fulldisplay?docid=INDEX3100189&context=L&vid=61SRA&lang=en_US"
+    ],
+    [
+     "Baptism of Francis Kerr, St Peter, Liverpool, 24 November 1853 (Lancashire OnLine Parish Clerks)",
+     "https://www.lan-opc.org.uk/Liverpool/Liverpool-Central/stpeter/baptisms_1853.html"
+    ]
+   ]
   ]
  },
  "note": {
@@ -1747,16 +1916,14 @@
    "Checked again in December 2026. The New South Wales archives catalogue holds two files for him under any spelling tried: his probate, and his estate duty, paid on 8 March 1888. No newspaper notice, court case, inquest or crew list was found. Nothing found contradicts his certificates."
   ],
   "21": [
-   "His partners are now better known. Sydney Frederick Ford was born in Newtown, Sydney, on 10 February 1882, according to WikiTree. His notice in the Sydney Morning Herald of 20 May 1943 calls him “of D. S. Ford Printers”. George Raynor Ford died at 20 Burlington Road, Homebush, on 24 July 1949. Neither notice, as far as it could be read, names their parents."
-  ],
-  "2380": [
-   "Checked again in December 2026: no record found yet gives her maiden name. William’s birth or marriage certificate should name her."
+   "His partners are now better known. Sydney Frederick Ford was born in Newtown, Sydney, on 10 February 1882, according to WikiTree. His notice in the Sydney Morning Herald of 20 May 1943 calls him “of D. S. Ford Printers”. George Raynor Ford died at 20 Burlington Road, Homebush, on 24 July 1949."
   ],
   "2381": [
    "Two newspapers of 1878 confirm the wedding date of 10 July 1878 and the church."
   ],
   "2382": [
-   "The marriage notice calls her the eldest daughter of John Thomas of Forest Lodge, Sydney."
+   "The marriage notice calls her the eldest daughter of John Thomas of Forest Lodge, Sydney.",
+   "A Sydney property deed of 1892 names John Thomas, Ellen Thomas and Annetta Kerr together, which supports the family link."
   ],
   "107": [
    "Death corrected from 1876 to 7 March 1871. Two Sydney newspapers printed the notice, and his age of 68 fits a birth in 1803.",
@@ -1891,6 +2058,26 @@
     66
    ],
    "x": "George Henry Stevens had made lime and cement at Lyme Regis and in London. In May 1854 he opened the first post office at St Leonards, now North Sydney, for £12 a year. He kept it until his health failed in 1870."
+  },
+  {
+   "y": "1855",
+   "t": "The policemen who refused to work",
+   "p": [
+    "+1",
+    "+2",
+    2381
+   ],
+   "x": "Henry Kerr, a Liverpool policeman from County Down, was one of about 98 officers recruited for Sydney. When the Exodus landed, 79 of them refused to start because they said the promises about housing had been broken."
+  },
+  {
+   "y": "1877",
+   "t": "A printer sails to Sydney",
+   "p": [
+    "+0",
+    2380,
+    21
+   ],
+   "x": "Daniel Ford, a printer from Kent, brought Jane, little William and baby Emily to Sydney on the new iron ship Pericles. The voyage took about eleven weeks, and eight babies died on board. The Fords all arrived safely, and William grew up to run the family printing firm."
   }
  ]
 }

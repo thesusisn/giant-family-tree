@@ -225,6 +225,16 @@
 "x": "George Henry Stevens had made lime and cement at Lyme Regis and in London. In May 1854 he opened the first post office at St Leonards, now North Sydney, for £12 a year. He kept it until his health failed in 1870."
 },
 {
+"y": "1855",
+"t": "The policemen who refused to work",
+"p": [
+2314,
+2315,
+2099
+],
+"x": "Henry Kerr, a Liverpool policeman from County Down, was one of about 98 officers recruited for Sydney. When the Exodus landed, 79 of them refused to start because they said the promises about housing had been broken."
+},
+{
 "y": "1868",
 "t": "Ninety days on the Devonport",
 "p": [
@@ -240,6 +250,16 @@
 38
 ],
 "x": "Dominick Sullivan, a soldier from County Louth, married Margaret McNeil, a servant from County Cavan, at St Patrick’s, Church Hill, in Sydney on 5 September 1872. Both were children of farmers."
+},
+{
+"y": "1877",
+"t": "A printer sails to Sydney",
+"p": [
+2313,
+2098,
+21
+],
+"x": "Daniel Ford, a printer from Kent, brought Jane, little William and baby Emily to Sydney on the new iron ship Pericles. The voyage took about eleven weeks, and eight babies died on board. The Fords all arrived safely, and William grew up to run the family printing firm."
 },
 {
 "y": "1878",
@@ -338,12 +358,14 @@
 ]
 },
 {
-"k": "England to Sydney · 1800–1854",
+"k": "England to Sydney · 1800–1877",
 "t": "How your English families got to Sydney",
 "b": [
 "Your English ancestors did not come together, and most did not choose to come. [William Davis|156] came as a convict in 1800 on the Royal Admiral, where 43 of 300 prisoners died. [Mary Geer|157] came in 1806 on the William Pitt after 223 days at sea. [William Faulkner|158] was probably a convict on the Atlas in 1816. His wife [Sarah|159] probably followed four years later as a free passenger on a ship of women convicts.",
 "Later families came as free people. [George Henry Stevens|105], a lime burner and shopkeeper from Lyme Regis, brought his wife [Sarah Poole|106] and their children. Their daughter [Catharine|66] married [Henry Lees|65], from a village near Lechlade in the Cotswolds, in 1853. The ships for these families have not been found.",
-"[John Green|2316] and [Ellen Dunning|2317] left Birmingham after their wedding in 1847. They went first to Williamstown near Melbourne, where Ellen had relatives, and John changed his surname to Thomas. By 1857 they were in Sydney."
+"[John Green|2316] and [Ellen Dunning|2317] left Birmingham after their wedding in 1847. They went first to Williamstown near Melbourne, where Ellen had relatives, and John changed his surname to Thomas. By 1857 they were in Sydney.",
+"The last two families had a trade to offer. Henry Kerr was a policeman in Liverpool, born at Kilkeel in County Down. In 1855 he was recruited for the Sydney police and sailed on the Exodus with Jane, from Cumberland, and two small sons. [John Kerr|2099] was probably born after they arrived.",
+"Daniel Ford was a printer from Kent. He came on the Pericles in 1877 with [Jane|2098], their son [William|21], who was born in Greenwich, and a baby girl. William married John Kerr’s daughter in 1906, and [Beatrice|10] was their child."
 ]
 },
 {
@@ -491,8 +513,8 @@
 }
 ],
 "stat": {
-"": 272,
-"c": 33,
+"": 269,
+"c": 36,
 "v": 273,
 "r": 157,
 "w": 5081,
