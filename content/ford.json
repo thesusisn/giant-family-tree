@@ -176,7 +176,9 @@
    ],
    "fc": [
     "Probably William’s father, not proven. D. S. Ford was a printer at 98 Hay Street, Sydney, by 1898. In 1903 the firm still had his name, and William was one of its owners. The state archives hold the probate file of a Daniel Seigel Ford who died on 25 May 1899.",
-    "Emily Charlotte Francis Ford also ran the firm in 1903. How she fits with Daniel and Jane is not known yet."
+    "Emily Charlotte Francis Ford also ran the firm in 1903. How she fits with Daniel and Jane is not known yet.",
+    "Checked again in December 2026. The state archives and WikiTree name no parents or birthplace for him, and no newspaper death notice was found. If Sydney Frederick Ford was his son, the family was living in Newtown in February 1882.",
+    "Emily Charlotte Francis Ford owned the printing firm in 1903. She may have been a daughter and not a widow. Some online trees have an Emily Charlotte F. Ford, born about 1878, who married Lawrence Hunt. This is not proved."
    ]
   },
   {
@@ -326,6 +328,29 @@
     "That tree gives her father as a William Humphries born in 1780. He would have been about 15, so he is left out.",
     "The Ancestry tree says they married on 9 July 1815 at Aston."
    ]
+  },
+  {
+   "n": "Louise Rousseau",
+   "s": "F",
+   "g": 10,
+   "c": 280,
+   "l": 3,
+   "b": [
+    [
+     "20 Mar 1682",
+     "Saint-Laurent, Île d'Orléans, Québec, Canada"
+    ]
+   ],
+   "d": [
+    [
+     "1 Oct 1759",
+     "Montmagny, Quebec, Canada"
+    ]
+   ],
+   "by": 1682,
+   "dy": 1759,
+   "st": "w",
+   "wt": "Rousseau-46"
   }
  ],
  "bios": {
@@ -463,7 +488,14 @@
  },
  "note": {
   "37": [
-   "An online tree gives his parents as Demetrii Sullivan and Margrita Hanley. His marriage certificate names Bernard Sullivan and Mary Creegan, so that baptism belongs to someone else."
+   "An online tree gives his parents as Demetrii Sullivan and Margrita Hanley. His marriage certificate names Bernard Sullivan and Mary Creegan, so that baptism belongs to someone else.",
+   "Checked again in December 2026. The New South Wales archives catalogue holds two files for him under any spelling tried: his probate, and his estate duty, paid on 8 March 1888. No newspaper notice, court case, inquest or crew list was found. Nothing found contradicts his certificates."
+  ],
+  "21": [
+   "His partners are now better known. Sydney Frederick Ford was born in Newtown, Sydney, on 10 February 1882, according to WikiTree. His notice in the Sydney Morning Herald of 20 May 1943 calls him “of D. S. Ford Printers”. George Raynor Ford died at 20 Burlington Road, Homebush, on 24 July 1949. Neither notice, as far as it could be read, names their parents."
+  ],
+  "2380": [
+   "Checked again in December 2026: no record found yet gives her maiden name. William’s birth or marriage certificate should name her."
   ]
  },
  "stories": [

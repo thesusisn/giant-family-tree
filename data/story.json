@@ -16,7 +16,7 @@
 521,
 522
 ],
-"i": 565,
+"i": 553,
 "x": "Louis Hébert, a grocer and apothecary, married Marie Rollet at Saint-Sulpice on 19 February 1601. He first crossed the Atlantic in 1606, on a one-year contract worth 100 livres. The family later became some of the first French settlers of Québec."
 },
 {
@@ -44,7 +44,7 @@
 "p": [
 1346
 ],
-"i": 135,
+"i": 134,
 "x": "Guillaume Couture was captured with the Jesuits Isaac Jogues and René Goupil in August 1642. Half of one index finger was cut off, and he was given to the family of a man he had killed. They adopted him. He learned the language, won their respect and came home in 1645 to work on a peace treaty. This is the record of his marriage in 1649."
 },
 {
@@ -54,7 +54,7 @@
 1822,
 1821
 ],
-"i": 108,
+"i": 107,
 "x": "She was born Ouchistauichkoue Manitouabeouich and raised by Olivier Le Tardif, who had her taught by the Ursulines. On 3 November 1644 she married Martin Prévost at Québec. Their biographies call it the first recorded marriage in Canada between an Indigenous person and a French settler. A Jesuit paper of 1661 calls her Algonquin. Others have said Huron or Abenaki."
 },
 {
@@ -91,7 +91,7 @@
 1211,
 1212
 ],
-"i": 396,
+"i": 388,
 "x": "Jacques Miville and Catherine Baillon died within hours of each other on 27 January 1688, during a smallpox epidemic that is said to have killed 1,400 people in the colony that winter. The priest at Rivière-Ouelle recorded them together."
 },
 {
@@ -100,7 +100,7 @@
 "p": [
 1054
 ],
-"i": 424,
+"i": 416,
 "x": "Pierre Thibodeau, a miller, was one of the pioneers of Acadia. In 1690 the English took Port-Royal and forced the settlers to swear loyalty. This oath is dated 16 August 1695."
 },
 {
@@ -120,7 +120,7 @@
 385,
 296
 ],
-"i": 509,
+"i": 498,
 "x": "The British began expelling the Acadians in 1755. Jean-Baptiste Cyr and Marguerite Cormier fled up the Saint John River and were prisoners there with 11 children in 1763. Marguerite Thibodeau’s husband was shipped to Georgia alone. By 1756 he had made it back as far as New York, where he was arrested. The picture is Marguerite Cormier’s baptism in 1718."
 },
 {
@@ -129,7 +129,7 @@
 "p": [
 192
 ],
-"i": 550,
+"i": 538,
 "x": "After the American Revolution, Loyalist settlers took over land the Acadian families had cleared on the lower Saint John River. Pierre Cyr’s family moved upriver to Madawaska. This land grant is dated 15 October 1790."
 },
 {
@@ -191,7 +191,7 @@
 "t": "How you got here",
 "b": [
 "You come from four families that had nothing to do with each other for most of their history. The Hamms were Mennonites in what is now Ukraine. The Sullivans were in Sydney. The Depreys and Lausiers were French-speaking farmers on the river between Maine and New Brunswick.",
-"This tree holds 6,934 of your direct ancestors. The oldest dates reach back to about 1500. The story below follows the people whose lives left the most behind."
+"This tree holds 6,935 of your direct ancestors. The oldest dates reach back to about 1500. The story below follows the people whose lives left the most behind."
 ]
 },
 {
@@ -207,7 +207,7 @@
 {
 "k": "New France · 1642",
 "t": "Captives and interpreters",
-"i": 108,
+"i": 107,
 "c": "The marriage entry of Martin Prévost and Marie Olivier Sylvestre, 1644",
 "b": [
 "[Jean Nicolet|2046] lived for years among the Nipissing and came back with a daughter. [Guillaume Couture|1346] was taken prisoner in 1642, adopted by a Mohawk family and sent home three years later as a man both sides trusted.",
@@ -217,7 +217,7 @@
 {
 "k": "Rivière-Ouelle · 1669",
 "t": "A nobleman’s daughter on a farm",
-"i": 396,
+"i": 388,
 "c": "Jacques Miville and Catherine Baillon, buried in January 1688",
 "b": [
 "[Catherine Baillon|1212] had noble relatives in France and a dowry of 1,000 livres. She married [Jacques Miville|1211] in 1669. In the 1681 census they had four children at home, two guns and seven cattle.",
@@ -237,7 +237,7 @@
 {
 "k": "Acadia · 1755",
 "t": "The people who would not leave",
-"i": 550,
+"i": 538,
 "c": "A land grant on the upper Saint John River, 15 October 1790",
 "b": [
 "Your Acadian ancestors farmed around Port-Royal, Grand-Pré and Beaubassin until the British began deporting them in 1755. Several of your families escaped by going up the Saint John River. [Jean-Baptiste Cyr|292] and [Marguerite Cormier|293] were held as prisoners there with 11 children.",
@@ -297,18 +297,18 @@
 1573,
 1870,
 2073,
-2607,
-2614,
-2628,
-2640,
-2651,
-2669,
-2692,
-2727,
-2779,
-2848,
-2920,
-3016
+2608,
+2615,
+2629,
+2641,
+2652,
+2670,
+2693,
+2728,
+2780,
+2849,
+2921,
+3017
 ]
 },
 {
@@ -340,15 +340,15 @@
 2142,
 2264,
 2313,
-2645,
-2657,
-2674,
-2700,
-2734,
-2789,
-2861,
-2940,
-3051
+2646,
+2658,
+2675,
+2701,
+2735,
+2790,
+2862,
+2941,
+3052
 ]
 },
 {
@@ -380,29 +380,29 @@
 2293,
 2334,
 2358,
-2649,
-2663,
-2684,
-2715,
-2763,
-2829,
-2899,
-2987,
-3111,
-3222,
-3371,
-3555,
-3819
+2650,
+2664,
+2685,
+2716,
+2764,
+2830,
+2900,
+2988,
+3112,
+3223,
+3372,
+3556,
+3820
 ]
 }
 ],
 "stat": {
-"": 213,
+"": 212,
 "c": 9,
-"v": 274,
+"v": 273,
 "r": 4,
-"x": 1003,
-"w": 5061,
+"x": 1028,
+"w": 5039,
 "m": 370
 },
 "bad": [
@@ -444,7 +444,9 @@
 341,
 580,
 581,
-114
+114,
+464,
+465
 ],
 "img": false
 }

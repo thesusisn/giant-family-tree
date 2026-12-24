@@ -44,7 +44,7 @@ for k,c in al:
     if c!=p['c'] and c not in p.setdefault('also',[]):p['also'].append(c)
 # a closer route was found: hang the person there, keep the old route as a second one
 for w,c in CH['move']:
-    i=key[w];o=P[i]['c'];P[i]['c']=c;P[i].setdefault('also',[]).append(o);todo=[(i,P[c]['g']+1)]
+    c=at(c);i=key[w];o=P[i]['c'];P[i]['c']=c;P[i].setdefault('also',[]).append(o);todo=[(i,P[c]['g']+1)]
     while todo:
         j,g=todo.pop();P[j]['g']=g;todo+=[(k,g+1) for k,q in enumerate(P) if k and q['c']==j]
 for i,p in enumerate(P):assert i==0 or P[p['c']]['g']==p['g']-1,(i,p['n'],p['g'],P[p['c']]['g'])
@@ -70,6 +70,10 @@ d['s']=dict(collections.Counter(p['st'] for p in P[1:]))
 by={}
 for i,p in enumerate(P):
     if p.get('wt') and p['st'] in('v','w'):by.setdefault(u(p['wt']),i)
+# what a fresh comparison with WikiTree showed (scripts/audit.py)
+for w,n in json.load(open('content/audit.json')).items():
+    for p in P:
+        if u(p.get('wt'))==w and p['st'] in('v','w','m'):p['fc']=p['fc']+[t for t in n if t not in p['fc']]
 # places: merge names that sit on the same spot
 PL=[];ix={}
 def place(s):

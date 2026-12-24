@@ -10,10 +10,15 @@
   ]
  },
  "note": {
-  "24": "Your tree gives her parents as Bruno Madore and Sara LaPointe. No online record found yet names them. Her 1878 marriage in northern Maine may."
+  "24": "Your tree gives her parents as Bruno Madore and Sara LaPointe. No online record found yet names them. Her 1878 marriage in northern Maine may.",
+  "409": "Your tree lists this person twice, here and one generation closer, with the same dates. It is one person.",
+  "478": "Your tree lists this person twice, here and one generation closer, with the same dates. It is one person.",
+  "479": "Your tree lists this person twice, here and one generation closer, with the same dates. It is one person."
  },
  "doubt": {
-  "114": "Probably not Antoine’s mother. Her husband was François Badaillac dit Laplante of Yamaska. Antoine was a Labourlière dit Laplante, a different family from Kamouraska with the same nickname."
+  "114": "Probably not Antoine’s mother. Her husband was François Badaillac dit Laplante of Yamaska. Antoine was a Labourlière dit Laplante, a different family from Kamouraska with the same nickname.",
+  "464": "Probably not Pierre Arbour’s father. The census shows Pierre as a fisherman from Saint-Jean-de-Luz, near Bayonne in France, who reached Île Saint-Jean in 1720. This man’s family lived at Neuville in Québec. WikiTree’s Acadian project removed parents like these because no source supports them.",
+  "465": "Probably not Pierre Arbour’s mother. The census shows Pierre as a fisherman from Saint-Jean-de-Luz in France, and she lived at Neuville in Québec. No source connects them."
  },
  "fix": {
   "44": {
@@ -54,6 +59,27 @@
    "fc": [
     "Born on 28 January 1797 at Rivière-Ouelle, daughter of Pierre-Bernard Lévesque and Marie-Anne Hudon. She married Antoine on 21 June 1824 at Kamouraska, according to Nos Origines."
    ]
+  },
+  "280": {
+   "wt": "Proulx-62",
+   "st": "v",
+   "d": [
+    [
+     "3 Apr 1751",
+     "Montmagny, Quebec, Canada"
+    ]
+   ],
+   "dy": 1751,
+   "fc": [
+    "Death corrected. Your tree and Find a Grave say 27 October 1790. WikiTree and a Geneanet tree say 3 April 1751 at Montmagny, with burial the next day. His parents and his marriage to Claire Joly on 11 November 1727 agree in both."
+   ]
+  },
+  "377": {
+   "wt": "Prou-100",
+   "st": "v",
+   "fc": [
+    "Son of Jean Prou and Jacquette Fournier, and husband of Louise Rousseau, according to WikiTree. Both families were already in the tree through another child."
+   ]
   }
  },
  "move": [
@@ -64,6 +90,22 @@
   [
    "Ouellet-637",
    71
+  ],
+  [
+   "Prou-36",
+   377
+  ],
+  [
+   "Fournier-84",
+   377
+  ],
+  [
+   "Rousseau-47",
+   "Rousseau-46"
+  ],
+  [
+   "Olivier-12",
+   "Rousseau-46"
   ]
  ]
 }
