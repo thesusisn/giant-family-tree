@@ -10,10 +10,89 @@
   ]
  },
  "note": {
-  "24": "Your tree gives her parents as Bruno Madore and Sara LaPointe. No online record found yet names them. Her 1878 marriage in northern Maine may.",
-  "409": "Your tree lists this person twice, here and one generation closer, with the same dates. It is one person.",
-  "478": "Your tree lists this person twice, here and one generation closer, with the same dates. It is one person.",
-  "479": "Your tree lists this person twice, here and one generation closer, with the same dates. It is one person."
+  "24": [
+   "Your tree gives her parents as Bruno Madore and Sara LaPointe. No online record found yet names them. Her 1878 marriage in northern Maine may."
+  ],
+  "409": [
+   "Your tree lists this person twice, here and one generation closer, with the same dates. It is one person."
+  ],
+  "478": [
+   "Your tree lists this person twice, here and one generation closer, with the same dates. It is one person."
+  ],
+  "479": [
+   "Your tree lists this person twice, here and one generation closer, with the same dates. It is one person."
+  ],
+  "53": [
+   "He was a miller on the Juschanlee estate from 1849, and still there in 1859 with his wife Maria, son Heinrich and daughter Maria. The colony listed him both years among people living outside it.",
+   "The published Cornies family history also names him, his wife Maria Cornies and their children."
+  ],
+  "29": [
+   "The published Cornies family history lists him as a son of Martin Hamm and Maria Cornies, with his wife Suzanna Peters and son David (1890 to 1953)."
+  ],
+  "86": [
+   "The colony’s register dates his marriage to 9 February 1809, not 1804. The 1816 census calls him a tailor at Einlage, aged 32."
+  ],
+  "89": [
+   "He is in the 1808 census aged 2, and in 1835 at Orloff, farm no. 5, aged 28, with his wife Margaretha and children Heinrich, 4, and Maria, 2."
+  ],
+  "139": [
+   "His death year is unclear. Most sources say 1814, but the 1835 census says he died in 1823. He came to Russia in 1804 and lived at Orloff, farm no. 5."
+  ],
+  "147": [
+   "Franz Thiessen, 18, is in the 1795 census of Neuendorf with his mother Elisabeth and stepfather Ahrend Friesen."
+  ],
+  "149": [
+   "He was a carpenter, and head of the whole Chortitza colony at the time of the 1801 census."
+  ],
+  "231": [
+   "In the 1795 census his widow Katharina, 63, lives with Peter Siemens. It calls her late husband Julius Klassen, so his first name may be Julius."
+  ],
+  "157": [
+   "The 1835 census says he came to Russia in 1819 and died in 1828. Your tree has 1826."
+  ],
+  "97": [
+   "A carpenter at Tiegenhagen, farm no. 8. He came to Russia in 1803 and was 63 in the 1835 census."
+  ],
+  "99": [
+   "He came to Russia in 1819 and had farm no. 10 at Wernersdorf from 1824. The 1835 census lists him, 47, with his wife Judith and three children."
+  ],
+  "57": [
+   "The 1835 census lists him at Blumstein, farm no. 19, aged 46. He came to Russia in 1816."
+  ],
+  "137": [
+   "The 1789 land list has him at Laakendorf with 24 Morgen, about 13 hectares. He married four times."
+  ],
+  "219": [
+   "A miller at Schönhorst, listed there in the censuses of 1795, 1801 and 1814."
+  ],
+  "399": [
+   "No source found for a Hamm from Sweden. The oldest Hamm the Mennonite encyclopedia mentions is Urban Ham, at Orlofferfelde in West Prussia in 1601."
+  ],
+  "2563": [
+   "Sources disagree on his father’s first name, Hans or Berent. The dates match, so it is probably one man."
+  ],
+  "2552": [
+   "The Mennonite encyclopedia says he was born on 23 December 1832 at Friedensdorf, and led the Zagradovka church from 1874 until he resigned in 1895."
+  ],
+  "63": [
+   "The state archives list his estate: Thomas Lambert Young of Paddington, died 10 April 1884. Duty was not paid until 1902."
+  ],
+  "104": [
+   "She and James lived at Liberty Plains on the Liverpool Road. A William Faulkner kept the Punch Bowl Inn on that road from 1838 to 1844, and may be her father."
+  ],
+  "161": [
+   "He may be the William Faulkner who held the licence of the Punch Bowl Inn on the Liverpool Road from 1838 to 1844. His daughter lived on the same road and he is buried beside it at Enfield. The licence lists do not give an age or family, so this is not proven."
+  ],
+  "162": [
+   "She may be the Sarah Faulkner who came on the Wellington in 1820. In 1823 that Sarah protested that she had been falsely accused of selling spirits without a licence, and in 1824 she was assigned a convict servant."
+  ],
+  "159": [
+   "Land: descendants’ research says he leased 40 acres at Castle Hill, on the road to Dural, for a shilling a year. He had to farm 12 of them. The archives also hold a petition he sent in December 1825.",
+   "His pardon is dated 31 January 1816, under both names, William Davis and William Brown. In 1830 he was sexton of St Philip’s Church in Sydney, according to a descendant."
+  ],
+  "160": [
+   "She was one of the first members of the first Baptist church in Sydney, in 1831, according to a descendant’s research."
+  ]
  },
  "doubt": {
   "114": "Probably not Antoine’s mother. Her husband was François Badaillac dit Laplante of Yamaska. Antoine was a Labourlière dit Laplante, a different family from Kamouraska with the same nickname.",
@@ -80,6 +159,101 @@
    "fc": [
     "Son of Jean Prou and Jacquette Fournier, and husband of Louise Rousseau, according to WikiTree. Both families were already in the tree through another child."
    ]
+  },
+  "88": {
+   "st": "c",
+   "fc": [
+    "The colony’s register says Martin Hamm married landowner Peter Ensz’s daughter on 9 February 1809. It calls her Magdalena, but the censuses of 1811, 1814 and 1816 list her as Helena. Published trees say 1804, which cannot be right: in 1808 both were still single.",
+    "In 1808 a Helena Ens, 21, was a servant at Franz Thiessen’s farm in Neuendorf. The census editors think she is this Helena."
+   ]
+  },
+  "228": {
+   "n": "Anna Loewen",
+   "a": [
+    "Christina Reimer (wrong)"
+   ],
+   "by": 1751,
+   "dy": null,
+   "b": [
+    [
+     "abt 1751",
+     "Prussia"
+    ]
+   ],
+   "d": [],
+   "st": "c",
+   "fc": [
+    "Corrected. Your tree had Christina Reimer, who married a different Jacob Loewen in 1793. The 1795 census lists Christina’s mother as Anna Loewen, a widow aged 44, and she was still alive in 1814.",
+    "Her maiden name is unproven. Chortitza.org calls Jacob’s wife Justina Bückert."
+   ]
+  },
+  "54": {
+   "by": 1833,
+   "b": [
+    [
+     "abt 1833",
+     "Ohrloff, Molotschna, Ukraine, Russia"
+    ]
+   ],
+   "st": "c",
+   "fc": [
+    "Corrected from 1836. She was 2 in the 1835 census of Orloff and 25 in 1859.",
+    "She was a niece of Johann Cornies, the Mennonite reformer. She married Martin Hamm on 8 December 1853 at Juschanlee, his model estate."
+   ]
+  },
+  "601": {
+   "d": [
+    [
+     "25 Jun 1657",
+     "Gomeldon, Wiltshire, England"
+    ]
+   ],
+   "dy": 1657,
+   "wt": "Tutt-984",
+   "st": "w",
+   "fc": [
+    "Matched to Thomas Tutt of Idmiston, whose baptism names his father John. Your tree had his death as 1694, when he would have been 96.",
+    "His link to his daughter’s home at Portslade, about 100 km away, is still unproven."
+   ]
+  },
+  "645": {
+   "n": "John Tutt",
+   "by": 1570,
+   "dy": 1636,
+   "b": [
+    [
+     "1570",
+     ""
+    ]
+   ],
+   "d": [
+    [
+     "3 Jul 1636",
+     "Gomeldon, Wiltshire, England"
+    ]
+   ],
+   "wt": "Tutt-987",
+   "st": "w"
+  },
+  "2564": {
+   "b": [
+    [
+     "13 Aug 1714",
+     "Dorposch, Culm, West Prussia"
+    ]
+   ],
+   "fc": [
+    "Corrected birthplace. She was born at Dorposch near Culm in West Prussia, not in Thuringia in Germany. She married Peter Ratzlaff on 25 November 1730."
+   ]
+  },
+  "53": {
+   "st": "c"
+  },
+  "86": {
+   "st": "c"
+  },
+  "89": {
+   "st": "c"
   }
  },
  "move": [

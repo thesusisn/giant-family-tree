@@ -43,6 +43,7 @@
 ["Quebec",46.812,-71.215],
 ["Montmagny",46.98,-70.555],
 ["Vistula Delta",54.13,18.99],
+["Einlage",47.88,35.13],
 ["Elbing",54.16,19.4],
 ["Parramatta",-33.815,151.003],
 ["Chambers Street",-33.879,151.184],
@@ -200,6 +201,7 @@
 ["Pijnacker",52.02,4.429],
 ["Barendrecht",51.857,4.535],
 ["Wivelsfield",50.973,-0.09],
+["Gomeldon",51.128,-1.744],
 ["Boreham",51.199,-2.166],
 ["West Hanningfield",51.667,0.5],
 ["Melbourn",52.081,0.015],
@@ -503,8 +505,13 @@
 ["Brenkenhofswald",52.86,15.7],
 ["Driesen",52.84,15.83],
 ["Schwetz",53.41,18.44],
-["Kulm",53.35,18.42],
+["Dorposch",53.33,18.45],
 ["Seaforde",54.32,-5.83],
 ["Harborne",52.46,-1.95],
-["Corsley",51.21,-2.25]
+["Corsley",51.21,-2.25],
+["Deutsch Konopat",53.42,18.38],
+["Alexanderwohl",47.13,35.75],
+["Przechowka",53.41,18.42],
+["Rudnerweide",46.93,35.99],
+["Woodford",51.125,-1.83]
 ]

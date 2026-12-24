@@ -32,7 +32,7 @@ for x in X.get('scans',[]):
     if x['file']=='ds-ford.webp':x['who']=[21,n0];x['t']='“Over 40 years in the printing trade”: D.S. Ford, Reservoir Street, Sydney, 1925'
 CH=json.load(open('content/checks.json'))
 for i,(w,n) in CH['match'].items():P[int(i)].update(wt=w,st='v');P[int(i)].setdefault('fc',[]).append(n)
-for i,n in CH['note'].items():P[int(i)].setdefault('fc',[]).append(n)
+for i,n in CH['note'].items():P[int(i)].setdefault('fc',[]).extend(n)
 for i,e in CH['fix'].items():P[int(i)].update(e)
 key={}
 for i,p in enumerate(P):

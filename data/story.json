@@ -141,6 +141,34 @@
 "x": "Mary Geer was sentenced to hang at Horsham, Sussex, on 28 July 1804 for housebreaking. She had pleaded not guilty. The court changed it to transportation for life, and she reached Sydney on the William Pitt in 1806. If she is the Mary Geere baptised at Henfield in April 1790, she was 14 at her trial. Other papers say 15 or 17. Her son James, your ancestor, was born at Parramatta three years after she landed."
 },
 {
+"y": "1809",
+"t": "Hamm meets Ens",
+"p": [
+86,
+88,
+2604
+],
+"x": "Martin Hamm, a tailor, married landowner Peter Ens’s daughter at Einlage in the Chortitza colony on 9 February 1809. Her family had come with the first settlers in 1789."
+},
+{
+"y": "1820",
+"t": "The Bullers leave Prussia",
+"p": [
+2608,
+61
+],
+"x": "Jacob Buller was about 60 when he moved from Prussia to Russia and took farm no. 9 at Alexanderwohl. His son Benjamin was five."
+},
+{
+"y": "1838",
+"t": "The Punch Bowl Inn",
+"p": [
+161,
+104
+],
+"x": "A William Faulkner ran the Punch Bowl Inn on the Liverpool Road near Sydney. He may be Elizabeth’s father: she lived on the same road, and her father is buried beside it at Enfield."
+},
+{
 "y": "1845",
 "t": "A farmer’s wedding in Maine",
 "p": [
@@ -157,6 +185,16 @@
 2599
 ],
 "x": "John Green, a die sinker’s son, married Ellen Dunning at Harborne in England in 1847. They left for Australia and he became John Thomas. His granddaughter Alice married a Sydney printer."
+},
+{
+"y": "1853",
+"t": "The miller of Juschanlee",
+"p": [
+53,
+54,
+89
+],
+"x": "Martin Hamm ran the mill at Juschanlee, the model estate of the reformer Johann Cornies. On 8 December 1853 he married Johann’s niece Maria there. Johann had been given the land by Tsar Nicholas I."
 },
 {
 "y": "1868",
@@ -183,6 +221,15 @@
 2595
 ],
 "x": "William Lawrence Ford and three relatives took on the family printing firm in Sydney in June 1903. The Ford Printery name lasted in Reservoir Street until about 1990."
+},
+{
+"y": "1919",
+"t": "The raid on Schönau",
+"p": [
+53,
+29
+],
+"x": "Martin Hamm, a preacher and brother of David Hamm, was killed with many of his neighbours on 1 December 1919, when Makhno’s men raided Schönau in Zagradovka during the Russian Civil War."
 }
 ],
 "chapters": [
@@ -191,7 +238,7 @@
 "t": "How you got here",
 "b": [
 "You come from four families that had nothing to do with each other for most of their history. The Hamms were Mennonites in what is now Ukraine. The Sullivans were in Sydney. The Depreys and Lausiers were French-speaking farmers on the river between Maine and New Brunswick.",
-"This tree holds 6,935 of your direct ancestors. The oldest dates reach back to about 1500. The story below follows the people whose lives left the most behind."
+"This tree holds 6,978 of your direct ancestors. The oldest dates reach back to about 1500. The story below follows the people whose lives left the most behind."
 ]
 },
 {
@@ -297,18 +344,18 @@
 1573,
 1870,
 2073,
-2608,
-2615,
-2629,
-2641,
-2652,
-2670,
-2693,
-2728,
-2780,
-2849,
-2921,
-3017
+2651,
+2658,
+2672,
+2684,
+2695,
+2713,
+2736,
+2771,
+2823,
+2892,
+2964,
+3060
 ]
 },
 {
@@ -340,15 +387,15 @@
 2142,
 2264,
 2313,
-2646,
-2658,
-2675,
+2689,
 2701,
-2735,
-2790,
-2862,
-2941,
-3052
+2718,
+2744,
+2778,
+2833,
+2905,
+2984,
+3095
 ]
 },
 {
@@ -380,29 +427,29 @@
 2293,
 2334,
 2358,
-2650,
-2664,
-2685,
-2716,
-2764,
-2830,
-2900,
-2988,
-3112,
-3223,
-3372,
-3556,
-3820
+2693,
+2707,
+2728,
+2759,
+2807,
+2873,
+2943,
+3031,
+3155,
+3266,
+3415,
+3599,
+3863
 ]
 }
 ],
 "stat": {
-"": 212,
-"c": 9,
+"": 215,
+"c": 19,
 "v": 273,
-"r": 4,
+"r": 14,
 "x": 1028,
-"w": 5039,
+"w": 5059,
 "m": 370
 },
 "bad": [

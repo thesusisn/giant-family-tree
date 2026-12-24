@@ -54,6 +54,61 @@
    -33.8688,
    151.2093,
    null
+  ],
+  "Einlage, Chortitza, South Russia": [
+   47.88,
+   35.13,
+   "Einlage"
+  ],
+  "Deutsch Konopat, Schwetz, West Prussia": [
+   53.42,
+   18.38,
+   "Deutsch Konopat"
+  ],
+  "Przechowka, Schwetz, West Prussia": [
+   53.41,
+   18.42,
+   "Przechowka"
+  ],
+  "Alexanderwohl, Molotschna, South Russia": [
+   47.13,
+   35.75,
+   "Alexanderwohl"
+  ],
+  "Dorposch, Culm, West Prussia": [
+   53.33,
+   18.45,
+   "Dorposch"
+  ],
+  "Rudnerweide, Molotschna, South Russia": [
+   46.93,
+   35.99,
+   "Rudnerweide"
+  ],
+  "Heubuden, Gross Werder, West Prussia": [
+   54.05,
+   19.01,
+   "Heubuden"
+  ],
+  "Fletching, Sussex, England": [
+   50.994,
+   0.034,
+   "Fletching"
+  ],
+  "Gomeldon, Wiltshire, England": [
+   51.128,
+   -1.744,
+   "Gomeldon"
+  ],
+  "Woodford, Wiltshire, England": [
+   51.125,
+   -1.83,
+   "Woodford"
+  ],
+  "Henfield, Sussex, England": [
+   50.93,
+   -0.27,
+   "Henfield"
   ]
  },
  "edit": {
@@ -351,6 +406,892 @@
    "dy": 1759,
    "st": "w",
    "wt": "Rousseau-46"
+  },
+  {
+   "n": "Peter Ens",
+   "s": "M",
+   "g": 8,
+   "c": 88,
+   "l": 0,
+   "by": 1761,
+   "dy": null,
+   "b": [
+    [
+     "abt 1761",
+     "Prussia"
+    ]
+   ],
+   "d": [],
+   "st": "c",
+   "fc": [
+    "A landowner at Einlage. The 1795 census lists Peter, 34, with Helena, 30, and children Peter, 6, Helena, 8, Maria, 3, and Abraham, a baby. He came with the first settlers in 1789.",
+    "The colony’s register for 9 February 1809 says Martin Hamm married the daughter of landowner Peter Ensz."
+   ],
+   "wt": "Ens-72"
+  },
+  {
+   "n": "Helena Neufeldt",
+   "s": "F",
+   "g": 8,
+   "c": 88,
+   "l": 0,
+   "by": 1765,
+   "dy": null,
+   "b": [
+    [
+     "abt 1765",
+     "Prussia"
+    ]
+   ],
+   "d": [],
+   "st": "c",
+   "fc": [
+    "Listed as Peter Ens’s wife in 1795, aged 30, in 1801, aged 36, and in 1808, aged 43. WikiTree gives her death as 1804, which the 1808 census rules out."
+   ],
+   "wt": "Neufeldt-15"
+  },
+  {
+   "n": "Franz Thiessen",
+   "s": "M",
+   "g": 9,
+   "c": 147,
+   "l": 0,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "c",
+   "fc": [
+    "Elisabeth Fast’s first husband. He had died by 1795, when his son Franz, 18, was living with her and her second husband, Ahrend Friesen, at Neuendorf."
+   ]
+  },
+  {
+   "n": "Elisabeth Fast",
+   "s": "F",
+   "g": 9,
+   "c": 147,
+   "l": 0,
+   "by": 1755,
+   "dy": null,
+   "b": [
+    [
+     "abt 1755",
+     "Prussia"
+    ]
+   ],
+   "d": [],
+   "st": "c",
+   "fc": [
+    "In the 1795 census of Neuendorf she is 40, the wife of Ahrend Friesen. Her son Franz Thiessen, 18, is listed from her first marriage. Her maiden name comes from chortitza.org, not from the census."
+   ]
+  },
+  {
+   "n": "Jacob Buller",
+   "s": "M",
+   "g": 7,
+   "c": 61,
+   "l": 0,
+   "by": 1760,
+   "dy": 1836,
+   "b": [
+    [
+     "25 Nov 1760",
+     "Deutsch Konopat, Schwetz, West Prussia"
+    ]
+   ],
+   "d": [
+    [
+     "10 Jun 1836",
+     "Alexanderwohl, Molotschna, South Russia"
+    ]
+   ],
+   "st": "w",
+   "fc": [
+    "He moved from Prussia to Russia in 1820 and took farm no. 9 at Alexanderwohl."
+   ],
+   "wt": "Buller-561"
+  },
+  {
+   "n": "Elisabeth Ratzlaff",
+   "s": "F",
+   "g": 7,
+   "c": 61,
+   "l": 0,
+   "by": 1795,
+   "dy": 1867,
+   "b": [
+    [
+     "11 May 1795",
+     "Przechowka, Schwetz, West Prussia"
+    ]
+   ],
+   "d": [
+    [
+     "24 Apr 1867",
+     ""
+    ]
+   ],
+   "st": "w",
+   "fc": [
+    "Jacob Buller’s third wife. They married about 1814, the year before Benjamin was born."
+   ],
+   "wt": "Ratzlaff-183"
+  },
+  {
+   "n": "Peter Buller",
+   "s": "M",
+   "g": 8,
+   "c": "+13",
+   "l": 0,
+   "by": 1731,
+   "dy": 1800,
+   "b": [
+    [
+     "4 Sep 1731",
+     "West Prussia"
+    ]
+   ],
+   "d": [
+    [
+     "26 Nov 1800",
+     "West Prussia"
+    ]
+   ],
+   "st": "w",
+   "fc": [],
+   "wt": "Buller-944"
+  },
+  {
+   "n": "Lencke Tesmer",
+   "s": "F",
+   "g": 8,
+   "c": "+13",
+   "l": 0,
+   "by": 1741,
+   "dy": null,
+   "b": [
+    [
+     "12 May 1741",
+     "West Prussia"
+    ]
+   ],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "Named as Jacob’s mother in the notes to his WikiTree page. The page itself links a Sarcke Schmidt born in 1774, who was younger than Jacob, so she is left out."
+   ]
+  },
+  {
+   "n": "Hinrich Ratzlaff",
+   "s": "M",
+   "g": 8,
+   "c": "+14",
+   "l": 0,
+   "by": 1742,
+   "dy": 1805,
+   "b": [
+    [
+     "8 Dec 1742",
+     ""
+    ]
+   ],
+   "d": [
+    [
+     "7 Jan 1805",
+     "Schwetz, West Prussia"
+    ]
+   ],
+   "st": "w",
+   "fc": [],
+   "wt": "Ratzlaff-187"
+  },
+  {
+   "n": "Maricke Becker",
+   "s": "F",
+   "g": 8,
+   "c": "+14",
+   "l": 0,
+   "by": 1760,
+   "dy": 1800,
+   "b": [
+    [
+     "5 Jul 1760",
+     "Glugowko, Schwetz, West Prussia"
+    ]
+   ],
+   "d": [
+    [
+     "7 Apr 1800",
+     ""
+    ]
+   ],
+   "st": "w",
+   "fc": [],
+   "wt": "Becker-11108"
+  },
+  {
+   "n": "Jeorge Buller",
+   "s": "M",
+   "g": 9,
+   "c": "+15",
+   "l": 0,
+   "by": 1706,
+   "dy": null,
+   "b": [
+    [
+     "abt 1706",
+     "Prussia"
+    ]
+   ],
+   "d": [],
+   "st": "w",
+   "fc": [
+    "He married Elscke Schmidt on 10 October 1725."
+   ],
+   "wt": "Buller-929"
+  },
+  {
+   "n": "Elscke Schmidt",
+   "s": "F",
+   "g": 9,
+   "c": "+15",
+   "l": 0,
+   "by": 1706,
+   "dy": null,
+   "b": [
+    [
+     "12 Oct 1706",
+     "Prussia"
+    ]
+   ],
+   "d": [],
+   "st": "w",
+   "fc": [],
+   "wt": "Schmidt-19823"
+  },
+  {
+   "n": "George Buller",
+   "s": "M",
+   "g": 10,
+   "c": "+19",
+   "l": 0,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "He and Dina Thoms are the earliest Bullers in the Przechowka church book. Family researchers trace the name to Switzerland and a Heinrich Bühler born about 1580. That step is not proven, so it is left out."
+   ]
+  },
+  {
+   "n": "Dina Thoms",
+   "s": "F",
+   "g": 10,
+   "c": "+19",
+   "l": 0,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "From the church book of the old Mennonite congregation at Przechowka, as indexed at chortitza.org."
+   ]
+  },
+  {
+   "n": "Kasper Schmidt",
+   "s": "M",
+   "g": 10,
+   "c": "+20",
+   "l": 0,
+   "by": 1664,
+   "dy": 1733,
+   "b": [
+    [
+     "abt 1664",
+     "Deutsch Konopat, Schwetz, West Prussia"
+    ]
+   ],
+   "d": [
+    [
+     "abt 1733",
+     "Deutsch Konopat, Schwetz, West Prussia"
+    ]
+   ],
+   "st": "w",
+   "fc": [],
+   "wt": "Schmidt-19442"
+  },
+  {
+   "n": "Sarcke Becker",
+   "s": "F",
+   "g": 10,
+   "c": "+20",
+   "l": 0,
+   "by": 1664,
+   "dy": null,
+   "b": [
+    [
+     "abt 1664",
+     "Deutsch Konopat, Schwetz, West Prussia"
+    ]
+   ],
+   "d": [],
+   "st": "w",
+   "fc": [],
+   "wt": "Becker-12340"
+  },
+  {
+   "n": "Cornelius Voth",
+   "s": "M",
+   "g": 9,
+   "c": 2555,
+   "l": 0,
+   "by": 1720,
+   "dy": null,
+   "b": [
+    [
+     "24 Sep 1720",
+     "Prussia"
+    ]
+   ],
+   "d": [],
+   "st": "",
+   "fc": [
+    "Maricke Ratzlaff’s husband in the Mennonite family database used by chortitza.org. No register entry seen."
+   ]
+  },
+  {
+   "n": "Susanna",
+   "s": "F",
+   "g": 8,
+   "c": 2553,
+   "l": 0,
+   "by": 1770,
+   "dy": null,
+   "b": [
+    [
+     "7 Jun 1770",
+     ""
+    ]
+   ],
+   "d": [],
+   "st": "",
+   "fc": [
+    "Her surname is not recorded. Named as Cornelius Voth’s wife in the Mennonite family database used by chortitza.org."
+   ]
+  },
+  {
+   "n": "Margaretha Wiebe",
+   "s": "F",
+   "g": 6,
+   "c": 32,
+   "l": 0,
+   "by": 1836,
+   "dy": 1900,
+   "b": [
+    [
+     "26 Aug 1836",
+     "Rudnerweide, Molotschna, South Russia"
+    ]
+   ],
+   "d": [
+    [
+     "1 Nov 1900",
+     "Nikolaifeld, Zagradovka, South Russia"
+    ]
+   ],
+   "st": "w",
+   "fc": [
+    "Elder Wilhelm Voth’s wife. The Mennonite encyclopedia says they had seven children but names only Johann. She is Katharina’s mother if Katharina was the elder’s daughter, which no record seen yet proves.",
+    "WikiTree gives her birthday as 26 April. The other sources say 26 August."
+   ],
+   "wt": "Wiebe-517"
+  },
+  {
+   "n": "Johann Jacob Wiebe",
+   "s": "M",
+   "g": 7,
+   "c": "+27",
+   "l": 0,
+   "by": 1800,
+   "dy": 1879,
+   "b": [
+    [
+     "7 Apr 1800",
+     "Schönsee, Gross Werder, West Prussia"
+    ]
+   ],
+   "d": [
+    [
+     "13 Feb 1879",
+     "South Russia"
+    ]
+   ],
+   "st": "w",
+   "fc": [
+    "He moved from Prussia to the Molotschna colony in 1828 with his wife and two sons."
+   ],
+   "wt": "Wiebe-1009"
+  },
+  {
+   "n": "Agatha Wall",
+   "s": "F",
+   "g": 7,
+   "c": "+27",
+   "l": 0,
+   "by": 1801,
+   "dy": 1869,
+   "b": [
+    [
+     "6 Jul 1801",
+     "Zeyersvorderkampen, West Prussia"
+    ]
+   ],
+   "d": [
+    [
+     "1869",
+     "South Russia"
+    ]
+   ],
+   "st": "w",
+   "fc": [],
+   "wt": "Wall-5503"
+  },
+  {
+   "n": "Jacob Wiebe",
+   "s": "M",
+   "g": 8,
+   "c": "+28",
+   "l": 0,
+   "by": 1745,
+   "dy": 1807,
+   "b": [
+    [
+     "16 Nov 1745",
+     "Schönsee, Gross Werder, West Prussia"
+    ]
+   ],
+   "d": [
+    [
+     "13 Nov 1807",
+     "Heubuden, Gross Werder, West Prussia"
+    ]
+   ],
+   "st": "",
+   "fc": [
+    "From the family pages at chortitza.org. No register entry seen."
+   ]
+  },
+  {
+   "n": "Margaretha Matthies",
+   "s": "F",
+   "g": 8,
+   "c": "+28",
+   "l": 0,
+   "by": 1753,
+   "dy": 1831,
+   "b": [
+    [
+     "19 Apr 1753",
+     "Leske, Gross Werder, West Prussia"
+    ]
+   ],
+   "d": [
+    [
+     "13 Nov 1831",
+     "Heubuden, Gross Werder, West Prussia"
+    ]
+   ],
+   "st": "",
+   "fc": [
+    "From the family pages at chortitza.org. No register entry seen."
+   ]
+  },
+  {
+   "n": "Peter Wiebe",
+   "s": "M",
+   "g": 9,
+   "c": "+30",
+   "l": 0,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "",
+   "fc": [
+    "From the family pages at chortitza.org. No register entry seen."
+   ]
+  },
+  {
+   "n": "Judith Klaassen",
+   "s": "F",
+   "g": 9,
+   "c": "+30",
+   "l": 0,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "",
+   "fc": [
+    "From the family pages at chortitza.org. No register entry seen."
+   ]
+  },
+  {
+   "n": "Jacob Matthies",
+   "s": "M",
+   "g": 9,
+   "c": "+31",
+   "l": 0,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "",
+   "fc": [
+    "From the family pages at chortitza.org. No register entry seen."
+   ]
+  },
+  {
+   "n": "Susanne Dyck",
+   "s": "F",
+   "g": 9,
+   "c": "+31",
+   "l": 0,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "",
+   "fc": [
+    "From the family pages at chortitza.org. No register entry seen."
+   ]
+  },
+  {
+   "n": "Tobias Sparling",
+   "s": "M",
+   "g": 11,
+   "c": 2564,
+   "l": 0,
+   "by": 1675,
+   "dy": null,
+   "b": [
+    [
+     "abt 1675",
+     ""
+    ]
+   ],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "From the church book of the old Mennonite congregation at Przechowka, as indexed at chortitza.org."
+   ],
+   "wt": "Sparlings-2"
+  },
+  {
+   "n": "Ancke Schellenberger",
+   "s": "F",
+   "g": 11,
+   "c": 2564,
+   "l": 0,
+   "by": 1678,
+   "dy": null,
+   "b": [
+    [
+     "18 Sep 1678",
+     "Dorposch, Culm, West Prussia"
+    ]
+   ],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "From the church book of the old Mennonite congregation at Przechowka, as indexed at chortitza.org."
+   ]
+  },
+  {
+   "n": "Tobias Schellenberger",
+   "s": "M",
+   "g": 12,
+   "c": "+37",
+   "l": 0,
+   "by": 1640,
+   "dy": 1697,
+   "b": [
+    [
+     "21 May 1640",
+     "Dorposch, Culm, West Prussia"
+    ]
+   ],
+   "d": [
+    [
+     "19 Apr 1697",
+     "Prussia"
+    ]
+   ],
+   "st": "r",
+   "fc": [
+    "From the church book of the old Mennonite congregation at Przechowka, as indexed at chortitza.org."
+   ]
+  },
+  {
+   "n": "Miss Schmidt",
+   "s": "F",
+   "g": 12,
+   "c": "+37",
+   "l": 0,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "Only her surname is recorded. From the church book of the old Mennonite congregation at Przechowka, as indexed at chortitza.org."
+   ]
+  },
+  {
+   "n": "Hans Ratzlaff",
+   "s": "M",
+   "g": 12,
+   "c": 2566,
+   "l": 0,
+   "by": 1630,
+   "dy": 1689,
+   "b": [
+    [
+     "abt 1630",
+     ""
+    ]
+   ],
+   "d": [
+    [
+     "abt 1689",
+     ""
+    ]
+   ],
+   "st": "r",
+   "fc": [
+    "From the church book of the old Mennonite congregation at Przechowka, as indexed at chortitza.org."
+   ]
+  },
+  {
+   "n": "Mr Ratzlaff",
+   "s": "M",
+   "g": 13,
+   "c": "+40",
+   "l": 0,
+   "by": 1590,
+   "dy": null,
+   "b": [
+    [
+     "abt 1590",
+     ""
+    ]
+   ],
+   "d": [],
+   "st": "",
+   "fc": [
+    "The first Ratzlaff. The Przechowka church book is said to describe him as a soldier in the Swedish army who laid down his sword to join the Mennonites. It gives no first name. This is an old church tradition, not a record from his time."
+   ]
+  },
+  {
+   "n": "Miss Voht",
+   "s": "F",
+   "g": 13,
+   "c": "+40",
+   "l": 0,
+   "by": 1611,
+   "dy": null,
+   "b": [
+    [
+     "abt 1611",
+     "Culm, West Prussia"
+    ]
+   ],
+   "d": [],
+   "st": "",
+   "fc": [
+    "Only her surname is recorded, and the date is an estimate."
+   ]
+  },
+  {
+   "n": "Robert Bowlden",
+   "s": "M",
+   "g": 10,
+   "c": 250,
+   "l": 1,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "Named with his wife Mary in the baptism of their daughter Mary at Henfield on 25 October 1761."
+   ]
+  },
+  {
+   "n": "Mary",
+   "s": "F",
+   "g": 10,
+   "c": 250,
+   "l": 1,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "Robert Bowlden’s wife. Her maiden name is not in the baptism entry."
+   ]
+  },
+  {
+   "n": "Joane Waters",
+   "s": "F",
+   "g": 15,
+   "c": 601,
+   "l": 1,
+   "by": 1576,
+   "dy": 1632,
+   "b": [
+    [
+     "5 Apr 1576",
+     "Woodford, Wiltshire, England"
+    ]
+   ],
+   "d": [
+    [
+     "1 Jul 1632",
+     ""
+    ]
+   ],
+   "st": "w",
+   "fc": [],
+   "wt": "Waters-13295"
+  },
+  {
+   "n": "Thomas Waters",
+   "s": "M",
+   "g": 16,
+   "c": "+45",
+   "l": 1,
+   "by": 1550,
+   "dy": 1593,
+   "b": [
+    [
+     "1550",
+     ""
+    ]
+   ],
+   "d": [
+    [
+     "1593",
+     "Woodford, Wiltshire, England"
+    ]
+   ],
+   "st": "w",
+   "fc": [],
+   "wt": "Waters-13296"
+  },
+  {
+   "n": "Alice",
+   "s": "F",
+   "g": 16,
+   "c": "+45",
+   "l": 1,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "w",
+   "fc": [
+    "Thomas Waters’s wife. Her surname is not known."
+   ],
+   "wt": "Unknown-748906"
+  },
+  {
+   "n": "John Banister",
+   "s": "M",
+   "g": 15,
+   "c": 2397,
+   "l": 1,
+   "by": 1592,
+   "dy": null,
+   "b": [
+    [
+     "5 May 1592",
+     "Fletching, Sussex, England"
+    ]
+   ],
+   "d": [],
+   "st": "w",
+   "fc": [
+    "He married Mary Welles on 26 October 1612."
+   ],
+   "wt": "Banister-34"
+  },
+  {
+   "n": "Mary Welles",
+   "s": "F",
+   "g": 15,
+   "c": 2397,
+   "l": 1,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "",
+   "fc": [
+    "Probably John’s mother. She married his father on 26 October 1612, and John was baptised in 1615. WikiTree links another woman, Elizabeth Bolling, which looks like a mix-up."
+   ]
+  },
+  {
+   "n": "John Banistare",
+   "s": "M",
+   "g": 16,
+   "c": "+48",
+   "l": 1,
+   "by": 1558,
+   "dy": 1615,
+   "b": [
+    [
+     "1558",
+     ""
+    ]
+   ],
+   "d": [
+    [
+     "1615",
+     ""
+    ]
+   ],
+   "st": "w",
+   "fc": [],
+   "wt": "Banistare-1"
+  },
+  {
+   "n": "Jone Ashefolde",
+   "s": "F",
+   "g": 16,
+   "c": "+48",
+   "l": 1,
+   "by": 1559,
+   "dy": 1592,
+   "b": [
+    [
+     "1559",
+     ""
+    ]
+   ],
+   "d": [
+    [
+     "1592",
+     ""
+    ]
+   ],
+   "st": "w",
+   "fc": [],
+   "wt": "Ashefolde-1"
   }
  ],
  "bios": {
@@ -436,6 +1377,36 @@
      "https://www.rootschat.com/forum/index.php?topic=225703.0"
     ]
    ]
+  ],
+  "53": [
+   [
+    "Martin Hamm was a miller. From 1849 he worked at Juschanlee, the model estate of Johann Cornies in the Molotschna colony, far from his family’s home at Einlage in Chortitza.",
+    "Johann Cornies (1789 to 1848) was the best-known Mennonite reformer in Russia. Tsar Nicholas I gave him the land at Juschanlee in 1836, and he used it to try out new crops, trees and livestock.",
+    "On 8 December 1853 Martin married Maria Cornies, Johann’s niece, on the estate. A colony list of 1859 shows them there with a son, Heinrich, 2, and a daughter, Maria, 4.",
+    "Their son Martin, born in 1869, could not train as a teacher because his father died young. He became a preacher and travelled as far as the Kuban. On 1 December 1919 Makhno’s men raided his village, Schönau in Zagradovka, and killed him and many others with sabres. Another son, David, born in 1864, continues the family line."
+   ],
+   [
+    [
+     "Descendants of Martin Cornies (chortitza.org)",
+     "https://chortitza.org/FB/jcorn.html"
+    ],
+    [
+     "Juschanlee, by Rita Dick (chortitza.org)",
+     "https://chortitza.org/FB/rdick04.html"
+    ]
+   ]
+  ],
+  "54": [
+   [
+    "Maria Cornies grew up at Orloff in the Molotschna colony. In the 1835 census she is 2 years old, living on farm no. 5 with her parents Heinrich and Margaretha and her brother Heinrich, 4.",
+    "Her uncle was Johann Cornies, the reformer who planned schools, farms and forests for the Mennonite colonies in Russia. Her grandfather Johann had brought the family from Prussia in 1804."
+   ],
+   [
+    [
+     "Descendants of Martin Cornies (chortitza.org)",
+     "https://chortitza.org/FB/jcorn.html"
+    ]
+   ]
   ]
  },
  "addbio": {
@@ -516,6 +1487,53 @@
     "+0"
    ],
    "x": "William Lawrence Ford and three relatives took on the family printing firm in Sydney in June 1903. The Ford Printery name lasted in Reservoir Street until about 1990."
+  },
+  {
+   "y": "1809",
+   "t": "Hamm meets Ens",
+   "p": [
+    86,
+    88,
+    "+9"
+   ],
+   "x": "Martin Hamm, a tailor, married landowner Peter Ens’s daughter at Einlage in the Chortitza colony on 9 February 1809. Her family had come with the first settlers in 1789."
+  },
+  {
+   "y": "1820",
+   "t": "The Bullers leave Prussia",
+   "p": [
+    "+13",
+    61
+   ],
+   "x": "Jacob Buller was about 60 when he moved from Prussia to Russia and took farm no. 9 at Alexanderwohl. His son Benjamin was five."
+  },
+  {
+   "y": "1838",
+   "t": "The Punch Bowl Inn",
+   "p": [
+    161,
+    104
+   ],
+   "x": "A William Faulkner ran the Punch Bowl Inn on the Liverpool Road near Sydney. He may be Elizabeth’s father: she lived on the same road, and her father is buried beside it at Enfield."
+  },
+  {
+   "y": "1853",
+   "t": "The miller of Juschanlee",
+   "p": [
+    53,
+    54,
+    89
+   ],
+   "x": "Martin Hamm ran the mill at Juschanlee, the model estate of the reformer Johann Cornies. On 8 December 1853 he married Johann’s niece Maria there. Johann had been given the land by Tsar Nicholas I."
+  },
+  {
+   "y": "1919",
+   "t": "The raid on Schönau",
+   "p": [
+    53,
+    29
+   ],
+   "x": "Martin Hamm, a preacher and brother of David Hamm, was killed with many of his neighbours on 1 December 1919, when Makhno’s men raided Schönau in Zagradovka during the Russian Civil War."
   }
  ]
 }
