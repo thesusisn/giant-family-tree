@@ -33,8 +33,8 @@
    "fc": [
     "Birth year: he was 25 in September 1872 and 27 in April 1875, so he was born about 1847 or 1848.",
     "Death: the state archives give 3 September 1887. His will or estate was granted probate on 16 February 1888.",
-    "Ship: not found. He is not in the index of assisted immigrants, and no Dominick Sullivan is named in the transcribed Sydney ship lists for 1862 to 1872, passengers or crew. Many of those lists give only an initial or a surname.",
-    "Lead, not proof: a D. O’Sullivan came from Auckland to Sydney in steerage on the Nevada on 13 December 1871, four months after the New South Wales Artillery was formed. The list gives no first name, age or birthplace.",
+    "Ship: not found. No Dominick Sullivan is in the assisted immigrant indexes for New South Wales or Queensland before his 1872 wedding, in Victoria’s index of arrivals and departures, or in the transcribed Sydney ship lists for 1862 to 1872. Many ship lists give only an initial or a surname.",
+    "New Zealand: possible, not shown. A D. O’Sullivan came from Auckland to Sydney in third class on the Nevada, on a list dated 15 December 1871, four months after the New South Wales Artillery was formed. The list gives no first name, age or birthplace. The Nevada also carried mail and passengers from Honolulu, so he may have boarded there instead.",
     "Army: the artillery’s roll from 1871 is at the Australian War Memorial in Canberra (AWM1, item 9/1). It has not been checked for him. He is not expected in the service book that is online, which starts in 1874.",
     "No baptism has been found in Louth yet."
    ],
@@ -187,12 +187,24 @@
      "https://search.records.nsw.gov.au/primo-explore/search?query=any,contains,Dominick%20Sullivan&vid=61SRA&lang=en_US"
     ],
     [
-     "Passenger list of the Nevada, 13 December 1871 (Mariners and Ships in Australian Waters)",
+     "Passenger list of the Nevada, December 1871 (Mariners and Ships in Australian Waters)",
      "https://marinersandships.com.au/1871/12/048nev.htm"
     ],
     [
      "Australian War Memorial, series AWM1",
      "https://www.awm.gov.au/collection/C247186"
+    ],
+    [
+     "Captain Blethen and the steamship Nevada (Maritime Heritage Project)",
+     "https://maritimeheritage.org/captains/blethenJH.html"
+    ],
+    [
+     "Assisted immigration to Queensland, 1848 to 1912",
+     "https://www.data.qld.gov.au/dataset/assisted-immigration-1848-to-1912"
+    ],
+    [
+     "Victoria’s unassisted passenger lists",
+     "https://prov.vic.gov.au/explore-collection/explore-topic/passenger-records-and-immigration/unassisted-passenger-lists"
     ]
    ]
   ],
