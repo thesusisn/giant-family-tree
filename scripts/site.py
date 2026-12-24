@@ -75,10 +75,14 @@ for p in P:
     if p.get('far'):p['c']=sp[p['c']];assert P[p['c']]['g']==p['g']-1,p['n']
 for k,c in DP['also']:
     if sp[c]!=P[sp[k]]['c']:P[sp[k]].setdefault('also',[]).append(sp[c])
-d['s']=dict(collections.Counter(p['st'] for p in P[1:]))
+import sane
+LG=sane.fix(P,json.load(open('content/sane.json')))
+if not pub:json.dump(LG,open('work/sane.log.json','w'),ensure_ascii=False,indent=0)
+print({k:v if isinstance(v,int) else len(v) for k,v in LG.items()})
+d['s']=dict(collections.Counter(p['st'] for p in P[1:] if not p.get('cut')))
 by={}
 for i,p in enumerate(P):
-    if p.get('wt') and p['st'] in('v','w'):by.setdefault(u(p['wt']),i)
+    if not p.get('cut') and p.get('wt') and p['st'] in('v','w'):by.setdefault(u(p['wt']),i)
 # what a fresh comparison with WikiTree showed (scripts/audit.py)
 for w,n in json.load(open('content/audit.json')).items():
     for p in P:
@@ -139,7 +143,7 @@ st=json.load(open('content/stories.json'));ch=json.load(open('content/chapters.j
 st+=X.get('stories',[]);st.sort(key=lambda s:s['y'])
 for c in X.get('chapters',[]):ch.insert(c.pop('at'),c)
 # leave out stories about people who turned out to be doubtful
-out_={u(p.get('wt')) for p in P if p['st']=='x'}-set(by);gone=[s for s in st if any(isinstance(k,str) and k in out_ for k in s['p'])];st=[s for s in st if s not in gone];print('stories left out',[(s['y'],s['t'],s['p']) for s in gone])
+out_={u(p.get('wt')) for p in P if p['st']=='x'}-set(by);gone=[s for s in st if any((isinstance(k,str) and k in out_) or (isinstance(k,int) and P[k].get('cut')) for k in s['p'])];st=[s for s in st if s not in gone];print('stories left out',[(s['y'],s['t'],s['p']) for s in gone])
 for s in st:
     miss=[k for k in s['p'] if isinstance(k,str) and k not in by];assert not miss,miss
     s['p']=[by[k] if isinstance(k,str) else k for k in s['p']]
@@ -149,7 +153,7 @@ for s in st:
 for c in ch:
     if c.get('i'):
         assert c['i'] in img,c['i'];c['i']=img[c['i']]
-    c['b']=[re.sub(r'\[([^|\]]+)\|([^\]]+)\]',lambda m:f"[{m[1]}|{m[2][1:] if m[2][0]=='#' else by[m[2]]}]",t).replace('{N}',format(len(P)-1,',')).replace('{johann}','[Johann Hamm|7]').replace('{elizabeth}','[Elizabeth Wiens|8]').replace('{deep}',str(max(p['g'] for p in P))).replace('{royal}','[See each line|royal]') for t in c['b']]
+    c['b']=[re.sub(r'\[([^|\]]+)\|([^\]]+)\]',lambda m:f"[{m[1]}|{m[2][1:] if m[2][0]=='#' else by[m[2]]}]",t).replace('{N}',format(sum(1 for p in P if not p.get('cut'))-1,',')).replace('{johann}','[Johann Hamm|7]').replace('{elizabeth}','[Elizabeth Wiens|8]').replace('{deep}',str(max(p['g'] for p in P if not p.get('cut')))).replace('{royal}','[See each line|royal]') for t in c['b']]
 def low(i):
     o=[]
     while i:o.append(i);i=P[i]['c']
@@ -164,4 +168,5 @@ if not pub:
     for n in range(0,len(R),20):
         rows=['"data:image/webp;base64,'+base64.b64encode(open(f'{sys.argv[1]}/{r[0]}' if r[7] else f'private/scans/{r[0]}','rb').read()).decode()+'"' for r in R[n:n+20]]
         open(f'private/site/img/p{n//20}.json','w').write('[\n'+',\n'.join(rows)+'\n]\n')
-print(len(P),'people',len(PL),'places',len(R),'records',{f:os.path.getsize(f'{out}/{f}')//1000 for f in os.listdir(out)})
+NP=sane.squeeze(out,P,[1212,450,1822,1346,160])
+print(NP,'people',len(PL),'places',len(R),'records',{f:os.path.getsize(f'{out}/{f}')//1000 for f in os.listdir(out)})

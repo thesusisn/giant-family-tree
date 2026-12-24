@@ -310,7 +310,7 @@ const summary = () => {
   const link = t => esc(t).replace(/\[([^|\]]+)\|(\w+)\]/g, (m, a, b) => b == 'royal' ? `<button class="link" data-royal>${a}</button>` : `<button class="link" data-p="${b}">${a}</button>`)
   $('sum').innerHTML = '<h1>The Hamm family</h1>' + ST.chapters.map((c, i) => `<section id="ch${i}"><span class="k">${esc(c.k)}</span><h2>${esc(c.t)}</h2>${c.i != null && ST.img ? `<figure><button data-r="${c.i}" aria-label="Open the record"><img data-i="${c.i}" alt="${esc(c.c)}"></button><figcaption>${esc(c.c)}</figcaption></figure>` : ''}${c.b.map(t => `<p>${link(t)}</p>`).join('')}</section>`).join('')
     + `<section id="ch${ST.chapters.length}"><span class="k">Fact check</span><h2>How sure is this?</h2><div class="facts">${[['v', 'from your tree, matched to WikiTree'], ['w', 'more, added from WikiTree'], ...(ST.stat.c ? [['c', 'shown by a certificate or public record']] : []), ...(ST.stat.r ? [['r', 'named in a parish register index']] : []), ['', 'not confirmed yet'], ['x', 'doubtful'], ['m', 'too early to prove']].map(([k, t]) => `<div><b>${(ST.stat[k] || 0).toLocaleString()}</b><span>${t}</span></div>`).join('')}</div>
-    <p>A match means a WikiTree profile agrees with your tree on name, dates and family. It does not mean I read the original record. The links below look wrong. Everyone behind them is marked doubtful.</p>${ST.bad.map(i => row(i)).join('')}
+    <p>A match means a WikiTree profile agrees with your tree on name, dates and family. It does not mean I read the original record.</p>${ST.out ? `<p>I checked every parent and child link by date. ${ST.out.toLocaleString()} people sat behind links that were wrong or impossible, such as a parent who died before the child was born. I took them out and left a note on the child.</p>` : ''}${ST.bad.length ? `<p>The links below look wrong. Everyone behind them is marked doubtful.</p>${ST.bad.map(i => row(i)).join('')}` : ''}
     <p style="margin-top:22px">Biographies and scans come from WikiTree and its volunteers. Map points are the town or parish, not the exact address.</p></section>`
   wire($('sum'))
   $('rail').innerHTML = [...ST.chapters.map(c => c.t), 'How sure is this?'].map((t, i) => `<a href="#summary" data-ch="${i}" aria-label="${esc(t)}" title="${esc(t)}"></a>`).join('')
@@ -330,7 +330,7 @@ let index
 const find = () => {
   const q = flat($('q').value).trim().split(/\s+/).filter(Boolean)
   index ||= P.map(p => flat([p.n, ...(p.a || [])].join(' ')))
-  if (!q.length) return $('res').innerHTML = [1212, 450, 1822, 1346, 160].filter(i => P[i]).map(i => row(i)).join('')
+  if (!q.length) return $('res').innerHTML = (ST.pick || []).filter(i => P[i]).map(i => row(i)).join('')
   const hit = P.map((p, i) => i).filter(i => q.every(w => index[i].includes(w) || String(P[i].by || '').startsWith(w))).sort((a, b) => P[a].g - P[b].g), pl = PL.map((p, i) => i).filter(i => q.every(w => flat(PL[i][0]).includes(w))).slice(0, 5)
   $('res').innerHTML = pl.map(i => `<button class="row" data-place="${i}"><span class="av s" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M10 17s5-4.6 5-9a5 5 0 0 0-10 0c0 4.4 5 9 5 9Z"/><circle cx="10" cy="8" r="1.5"/></svg></span><span><b>${esc(PL[i][0])}</b><small>Place</small></span></button>`).join('') + hit.slice(0, 60).map(i => row(i)).join('') + (hit.length > 60 ? `<p class="sub">Showing 60 of ${hit.length}. Type more to narrow it.</p>` : '') || '<p class="sub">Nobody and nowhere by that name.</p>'
 }

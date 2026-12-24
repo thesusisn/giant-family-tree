@@ -357,6 +357,41 @@
     "Julia Jendreau",
     "Julia Jandreau"
    ]
+  },
+  "2566": {
+   "n": "Hans Ratzlaff",
+   "a": [
+    "Berent Hans Ratzlaff"
+   ],
+   "b": [
+    [
+     "1 Jan 1661",
+     "Beckersitz, Schwetz, West Prussia, Germany"
+    ]
+   ],
+   "by": 1661
+  },
+  "2635": {
+   "dy": null,
+   "d": []
+  },
+  "2611": {
+   "d": [
+    [
+     "2 Feb 1799",
+     ""
+    ]
+   ],
+   "dy": 1799,
+   "fc": [
+    "The Przechowka church book gives her birth and death dates and her marriage to Peter Buller on 5 July 1758."
+   ]
+  },
+  "2620": {
+   "st": "r",
+   "fc": [
+    "No. 1068 in the Przechowka church book, the husband of Maricke Ratzlaff, living at Brenkenhoffswalde. The birth date is not in the book."
+   ]
   }
  },
  "add": [
@@ -1232,7 +1267,8 @@
    ],
    "st": "r",
    "fc": [
-    "Her son’s marriage in 1787 names her."
+    "Her son’s marriage in 1787 names her.",
+    "Her parents, and the Dutartre line behind her mother, come from the family pages at upperstjohn.com."
    ]
   },
   {
@@ -1341,13 +1377,24 @@
    "g": 8,
    "c": "+21",
    "l": 3,
-   "by": null,
-   "dy": null,
-   "b": [],
-   "d": [],
+   "by": 1723,
+   "dy": 1779,
+   "b": [
+    [
+     "abt 22 Jan 1723",
+     ""
+    ]
+   ],
+   "d": [
+    [
+     "25 Sep 1779",
+     ""
+    ]
+   ],
    "st": "",
    "fc": [
-    "From your Ancestry tree. I found the wedding of this couple in 1751 at Saint-Nicolas, but nothing that names them as Marie-Anne’s parents."
+    "From your Ancestry tree. I found the wedding of this couple in 1751 at Saint-Nicolas, but nothing that names them as Marie-Anne’s parents.",
+    "He married Marie-Marguerite Demers at Saint-Nicolas on 15 February 1751."
    ]
   },
   {
@@ -1413,17 +1460,17 @@
    "dy": 1772,
    "b": [
     [
-     "6 Apr 1746",
-     ""
+     "10 Apr 1746",
+     "Sainte-Anne-de-la-Pocatière, Bas-Saint-Laurent, Québec, Canada"
     ]
    ],
    "d": [
     [
      "7 Mar 1772",
-     ""
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
     ]
    ],
-   "st": "r",
+   "st": "w",
    "fc": [
     "Her marriage in 1765 is under the name Duplessis."
    ]
@@ -1539,13 +1586,13 @@
    "b": [
     [
      "24 Mar 1738",
-     ""
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
     ]
    ],
    "d": [
     [
      "6 Sep 1815",
-     ""
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
     ]
    ],
    "st": "r",
@@ -1571,8 +1618,11 @@
      ""
     ]
    ],
-   "st": "r",
-   "fc": []
+   "st": "w",
+   "fc": [
+    "She married Jean-Roch Lavoie at Rivière-Ouelle on 27 February 1764."
+   ],
+   "wt": "Bérubé-87"
   },
   {
    "n": "Noël-Joseph Blanchet",
@@ -1744,13 +1794,24 @@
    "g": 9,
    "c": "+30",
    "l": 3,
-   "by": null,
-   "dy": null,
-   "b": [],
-   "d": [],
+   "by": 1739,
+   "dy": 1811,
+   "b": [
+    [
+     "abt 1739",
+     ""
+    ]
+   ],
+   "d": [
+    [
+     "1811",
+     ""
+    ]
+   ],
    "st": "r",
    "fc": [
-    "Her son’s marriage in 1781 names her."
+    "Her son’s marriage in 1781 names her.",
+    "She married Jean-Nicolas Mongeon at Québec on 6 June 1757. He had been married before."
    ]
   },
   {
@@ -1759,13 +1820,24 @@
    "g": 9,
    "c": "+34",
    "l": 3,
-   "by": null,
-   "dy": null,
-   "b": [],
-   "d": [],
-   "st": "r",
+   "by": 1703,
+   "dy": 1802,
+   "b": [
+    [
+     "31 Oct 1703",
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "d": [
+    [
+     "1802",
+     ""
+    ]
+   ],
+   "st": "w",
    "fc": [
-    "His son’s marriage in 1762 names him."
+    "His son’s marriage in 1762 names him.",
+    "He married Marie-Madeleine Miville at La Pocatière on 3 May 1724. Sources say he died in 1802, close to 99 years old."
    ]
   },
   {
@@ -1774,14 +1846,25 @@
    "g": 9,
    "c": "+34",
    "l": 3,
-   "by": null,
-   "dy": null,
-   "b": [],
-   "d": [],
-   "st": "r",
+   "by": 1706,
+   "dy": 1769,
+   "b": [
+    [
+     "18 May 1706",
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "d": [
+    [
+     "1769",
+     ""
+    ]
+   ],
+   "st": "w",
    "fc": [
     "Her son’s marriage in 1762 names her."
-   ]
+   ],
+   "wt": "Miville_dite_Deschenes-1"
   },
   {
    "n": "Augustin Plourde",
@@ -1789,13 +1872,24 @@
    "g": 9,
    "c": "+35",
    "l": 3,
-   "by": null,
-   "dy": null,
-   "b": [],
-   "d": [],
+   "by": 1705,
+   "dy": 1756,
+   "b": [
+    [
+     "abt 1705",
+     ""
+    ]
+   ],
+   "d": [
+    [
+     "21 Apr 1756",
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
+    ]
+   ],
    "st": "r",
    "fc": [
-    "His daughter’s marriage in 1762 names him and says he had died."
+    "His daughter’s marriage in 1762 names him and says he had died.",
+    "He married Marie-Madeleine Lévesque at Rivière-Ouelle on 10 July 1728."
    ]
   },
   {
@@ -1820,16 +1914,23 @@
    "c": "+37",
    "l": 3,
    "by": 1702,
-   "dy": null,
+   "dy": 1780,
    "b": [
     [
-     "1702",
+     "31 Jan 1702",
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "d": [
+    [
+     "1780",
      ""
     ]
    ],
-   "d": [],
    "st": "r",
-   "fc": []
+   "fc": [
+    "He married Marie Paradis on 8 January 1727."
+   ]
   },
   {
    "n": "Marie Paradis",
@@ -1900,14 +2001,26 @@
    "g": 9,
    "c": "+48",
    "l": 3,
-   "by": null,
-   "dy": null,
-   "b": [],
-   "d": [],
-   "st": "r",
+   "by": 1707,
+   "dy": 1779,
+   "b": [
+    [
+     "6 Aug 1707",
+     "Montmagny, Québec"
+    ]
+   ],
+   "d": [
+    [
+     "17 Feb 1779",
+     "Saint-Roch-des-Aulnaies, L'Islet, Quebec, Canada"
+    ]
+   ],
+   "st": "w",
    "fc": [
-    "His son’s marriage in 1771 names him."
-   ]
+    "His son’s marriage in 1771 names him.",
+    "He married Xaintes Fortin at L'Islet on 19 November 1736."
+   ],
+   "wt": "Blanchet-224"
   },
   {
    "n": "Xaintes Fortin",
@@ -1915,9 +2028,14 @@
    "g": 9,
    "c": "+48",
    "l": 3,
-   "by": null,
+   "by": 1714,
    "dy": null,
-   "b": [],
+   "b": [
+    [
+     "abt 1714",
+     ""
+    ]
+   ],
    "d": [],
    "st": "r",
    "fc": [
@@ -2149,13 +2267,24 @@
    "g": 8,
    "c": "+73",
    "l": 2,
-   "by": null,
-   "dy": null,
-   "b": [],
-   "d": [],
+   "by": 1773,
+   "dy": 1848,
+   "b": [
+    [
+     "7 Mar 1773",
+     ""
+    ]
+   ],
+   "d": [
+    [
+     "8 May 1848",
+     ""
+    ]
+   ],
    "st": "r",
    "fc": [
-    "A farmer at Kamouraska. His daughter’s records name him."
+    "A farmer at Kamouraska. His daughter’s records name him.",
+    "He married Madeleine Lavoie at Kamouraska in 1802."
    ]
   },
   {
@@ -2164,13 +2293,24 @@
    "g": 8,
    "c": "+73",
    "l": 2,
-   "by": null,
-   "dy": null,
-   "b": [],
-   "d": [],
+   "by": 1784,
+   "dy": 1839,
+   "b": [
+    [
+     "16 Oct 1784",
+     ""
+    ]
+   ],
+   "d": [
+    [
+     "15 Mar 1839",
+     "Kamouraska, Québec, Canada"
+    ]
+   ],
    "st": "r",
    "fc": [
-    "Her daughter’s records name her."
+    "Her daughter’s records name her.",
+    "She was buried under the church floor at Kamouraska in March 1839."
    ]
   },
   {
@@ -4042,6 +4182,1003 @@
    "d": [],
    "st": "",
    "fc": []
+  },
+  {
+   "n": "Jacob Ratzlaff",
+   "s": "M",
+   "g": 9,
+   "c": 2612,
+   "l": 0,
+   "by": 1704,
+   "dy": 1758,
+   "b": [
+    [
+     "27 Nov 1704",
+     ""
+    ]
+   ],
+   "d": [
+    [
+     "Apr 1758",
+     ""
+    ]
+   ],
+   "st": "r",
+   "fc": [
+    "No. 31 in the Przechowka church book, begun in 1784. The elder who wrote it calls him “my grandfather”."
+   ]
+  },
+  {
+   "n": "Elscke Schmidt",
+   "s": "F",
+   "g": 9,
+   "c": 2612,
+   "l": 0,
+   "by": 1708,
+   "dy": null,
+   "b": [
+    [
+     "29 Oct 1708",
+     ""
+    ]
+   ],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "No. 838 in the Przechowka church book, begun in 1784. The elder who wrote it calls her “my grandmother”."
+   ]
+  },
+  {
+   "n": "Ehrenst Schmidt",
+   "s": "M",
+   "g": 10,
+   "c": "+183",
+   "l": 0,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "No. 785 in the Przechowka church book, begun in 1784."
+   ]
+  },
+  {
+   "n": "Mr Schmidt",
+   "s": "M",
+   "g": 11,
+   "c": "+184",
+   "l": 0,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "No. 783 in the Przechowka church book, begun in 1784. The first Schmidt there. His first name was already forgotten."
+   ]
+  },
+  {
+   "n": "Peter Becker",
+   "s": "M",
+   "g": 9,
+   "c": 2613,
+   "l": 0,
+   "by": 1732,
+   "dy": 1807,
+   "b": [
+    [
+     "7 Jan 1732",
+     "Zigus, West Prussia"
+    ]
+   ],
+   "d": [
+    [
+     "8 Oct 1807",
+     ""
+    ]
+   ],
+   "st": "r",
+   "fc": [
+    "No. 305 in the Przechowka church book, begun in 1784. He married Maricke Wedel on 3 November 1754 and later Ancke Unrau."
+   ]
+  },
+  {
+   "n": "Maricke Wedel",
+   "s": "F",
+   "g": 9,
+   "c": 2613,
+   "l": 0,
+   "by": 1738,
+   "dy": 1770,
+   "b": [
+    [
+     "2 Jun 1738",
+     ""
+    ]
+   ],
+   "d": [
+    [
+     "23 Dec 1770",
+     ""
+    ]
+   ],
+   "st": "r",
+   "fc": [
+    "No. 251 in the Przechowka church book, begun in 1784."
+   ]
+  },
+  {
+   "n": "Peter Becker",
+   "s": "M",
+   "g": 10,
+   "c": "+186",
+   "l": 0,
+   "by": 1687,
+   "dy": 1749,
+   "b": [
+    [
+     "24 Feb 1687",
+     "Deutsch Konopat, Schwetz, West Prussia"
+    ]
+   ],
+   "d": [
+    [
+     "5 Sep 1749",
+     ""
+    ]
+   ],
+   "st": "r",
+   "fc": [
+    "No. 292 in the Przechowka church book, begun in 1784. He married Trincke Ratzlaff on 24 September 1708."
+   ]
+  },
+  {
+   "n": "Trincke Ratzlaff",
+   "s": "F",
+   "g": 10,
+   "c": "+186",
+   "l": 0,
+   "by": 1691,
+   "dy": 1754,
+   "b": [
+    [
+     "29 Sep 1691",
+     ""
+    ]
+   ],
+   "d": [
+    [
+     "27 Dec 1754",
+     ""
+    ]
+   ],
+   "st": "r",
+   "fc": [
+    "No. XXXII in the Przechowka church book, begun in 1784. The book gives her age at death as 68, which does not fit her birth date."
+   ]
+  },
+  {
+   "n": "Hans Becker",
+   "s": "M",
+   "g": 11,
+   "c": "+188",
+   "l": 0,
+   "by": null,
+   "dy": null,
+   "b": [
+    [
+     "",
+     "Kokotzko, Culm, West Prussia"
+    ]
+   ],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "No. 2 in the Przechowka church book, begun in 1784. The first Becker there. He came from a Lutheran family and became a teacher and minister."
+   ]
+  },
+  {
+   "n": "Miss Unrau",
+   "s": "F",
+   "g": 11,
+   "c": "+188",
+   "l": 0,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "The church book gives only her surname, as the first wife of Hans Becker. It does not say which wife was Peter’s mother."
+   ]
+  },
+  {
+   "n": "Elder Berent Ratzlaff",
+   "s": "M",
+   "g": 11,
+   "c": "+189",
+   "l": 0,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "No. 24 in the Przechowka church book, begun in 1784. He was a teacher and elder and lived at Przechowka."
+   ]
+  },
+  {
+   "n": "Jacob Wedel",
+   "s": "M",
+   "g": 10,
+   "c": "+187",
+   "l": 0,
+   "by": 1713,
+   "dy": 1757,
+   "b": [
+    [
+     "1713",
+     ""
+    ]
+   ],
+   "d": [
+    [
+     "28 Jan 1757",
+     "Przechowka, Schwetz, West Prussia"
+    ]
+   ],
+   "st": "r",
+   "fc": [
+    "No. 219 in the Przechowka church book, begun in 1784."
+   ]
+  },
+  {
+   "n": "Trudcke Isaac",
+   "s": "F",
+   "g": 10,
+   "c": "+187",
+   "l": 0,
+   "by": 1705,
+   "dy": 1772,
+   "b": [
+    [
+     "1705",
+     "Dorposch, Culm, West Prussia"
+    ]
+   ],
+   "d": [
+    [
+     "Apr 1772",
+     ""
+    ]
+   ],
+   "st": "r",
+   "fc": [
+    "No. 549 in the Przechowka church book, begun in 1784. She was first married on 28 October 1725. Jacob Wedel was her second husband."
+   ]
+  },
+  {
+   "n": "Frantz Wedel",
+   "s": "M",
+   "g": 11,
+   "c": "+193",
+   "l": 0,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "No. 200 in the Przechowka church book, begun in 1784. He lived at Konopat."
+   ]
+  },
+  {
+   "n": "Mr Wedel",
+   "s": "M",
+   "g": 12,
+   "c": "+195",
+   "l": 0,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "No. 194 in the Przechowka church book, begun in 1784. His first name is not recorded."
+   ]
+  },
+  {
+   "n": "Jacob Isaac",
+   "s": "M",
+   "g": 11,
+   "c": "+194",
+   "l": 0,
+   "by": null,
+   "dy": null,
+   "b": [
+    [
+     "",
+     "Przechowka, Schwetz, West Prussia"
+    ]
+   ],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "No. 543 in the Przechowka church book, begun in 1784. He lived at Dorposch."
+   ]
+  },
+  {
+   "n": "Jacob Isaac",
+   "s": "M",
+   "g": 12,
+   "c": "+197",
+   "l": 0,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "No. 542 in the Przechowka church book, begun in 1784. The book says he was wealthy and married twice, and that his second wife came from a poor family."
+   ]
+  },
+  {
+   "n": "Jacob Tesmer",
+   "s": "M",
+   "g": 9,
+   "c": 2611,
+   "l": 0,
+   "by": 1689,
+   "dy": null,
+   "b": [
+    [
+     "28 Oct 1689",
+     ""
+    ]
+   ],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "No. 921 in the Przechowka church book, begun in 1784. He lived at Terespol and married Ancke Sparling in 1713. The book does not say if she was Lencke’s mother."
+   ]
+  },
+  {
+   "n": "Cornelius Voth",
+   "s": "M",
+   "g": 10,
+   "c": 2620,
+   "l": 0,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "No. 1050 in the Przechowka church book, begun in 1784. His wife was Sarcke Schmidt of Jeziorka, born in 1701. The book does not name her as his son’s mother."
+   ]
+  },
+  {
+   "n": "Hans Voth",
+   "s": "M",
+   "g": 11,
+   "c": "+200",
+   "l": 0,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "No. 1045 in the Przechowka church book, begun in 1784."
+   ]
+  },
+  {
+   "n": "Jacob Thoms",
+   "s": "M",
+   "g": 11,
+   "c": 2617,
+   "l": 0,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "No. 930 in the Przechowka church book, begun in 1784. He lived at Dorposch."
+   ]
+  },
+  {
+   "n": "Mr Thoms",
+   "s": "M",
+   "g": 12,
+   "c": "+202",
+   "l": 0,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "No. 20 in the Przechowka church book, begun in 1784. The family came from Moravia."
+   ]
+  },
+  {
+   "n": "Mr Sparling",
+   "s": "M",
+   "g": 12,
+   "c": 2631,
+   "l": 0,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "No. 18 in the Przechowka church book, begun in 1784. The first Sparling there. A son remembered getting lost as a small child in Danzig."
+   ]
+  },
+  {
+   "n": "Mr Schellenberger",
+   "s": "M",
+   "g": 13,
+   "c": 2633,
+   "l": 0,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "r",
+   "fc": [
+    "No. 16 in the Przechowka church book, begun in 1784. He lived in Moravia. Under persecution he turned Catholic, but he helped his son leave the country."
+   ]
+  },
+  {
+   "n": "Joseph Lavoie",
+   "s": "M",
+   "g": 9,
+   "c": "+46",
+   "l": 3,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "",
+   "fc": [
+    "Named as Jean-Roch’s father on Geni. I have not seen the register."
+   ]
+  },
+  {
+   "n": "Geneviève Miville dite Deschênes",
+   "s": "F",
+   "g": 9,
+   "c": "+46",
+   "l": 3,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "",
+   "fc": [
+    "Named as Jean-Roch’s mother on Geni. I have not seen the register."
+   ]
+  },
+  {
+   "n": "André Bérubé",
+   "s": "M",
+   "g": 9,
+   "c": "+47",
+   "l": 3,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "w",
+   "fc": []
+  },
+  {
+   "n": "Marie-Josephe Vézina",
+   "s": "F",
+   "g": 9,
+   "c": "+47",
+   "l": 3,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "w",
+   "fc": []
+  },
+  {
+   "n": "François Sirois dit Duplessis",
+   "s": "M",
+   "g": 9,
+   "c": "+41",
+   "l": 3,
+   "by": 1715,
+   "dy": 1780,
+   "b": [
+    [
+     "abt 1715",
+     ""
+    ]
+   ],
+   "d": [
+    [
+     "1780",
+     ""
+    ]
+   ],
+   "st": "w",
+   "fc": [
+    "WikiTree names him as the father. One Geneanet tree names Jean-Baptiste Sirois dit Duplessis and Marie-Josephte Pinel instead."
+   ],
+   "wt": "Sirois-161"
+  },
+  {
+   "n": "Marie-Anne Thiboutot",
+   "s": "F",
+   "g": 9,
+   "c": "+41",
+   "l": 3,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "w",
+   "fc": []
+  },
+  {
+   "n": "Pierre Boucher",
+   "s": "M",
+   "g": 9,
+   "c": "+43",
+   "l": 3,
+   "by": 1697,
+   "dy": null,
+   "b": [
+    [
+     "1697",
+     ""
+    ]
+   ],
+   "d": [],
+   "st": "",
+   "fc": [
+    "From a Boucher family website, which lists the marriage of 19 November 1770. Not checked in the register."
+   ]
+  },
+  {
+   "n": "Catherine Lizotte",
+   "s": "F",
+   "g": 9,
+   "c": "+43",
+   "l": 3,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "",
+   "fc": []
+  },
+  {
+   "n": "Nicolas-Claude Lizotte",
+   "s": "M",
+   "g": 10,
+   "c": "+56",
+   "l": 3,
+   "by": 1674,
+   "dy": 1708,
+   "b": [
+    [
+     "7 Feb 1674",
+     "Beauport, Québec"
+    ]
+   ],
+   "d": [
+    [
+     "27 Oct 1708",
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "st": "w",
+   "fc": [
+    "He married in 1701."
+   ]
+  },
+  {
+   "n": "Marie-Madeleine Mignier dite Lagacé",
+   "s": "F",
+   "g": 10,
+   "c": "+56",
+   "l": 3,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "w",
+   "fc": []
+  },
+  {
+   "n": "Pierre-Alphonse Blanchet",
+   "s": "M",
+   "g": 10,
+   "c": "+64",
+   "l": 3,
+   "by": 1672,
+   "dy": 1722,
+   "b": [
+    [
+     "6 Jul 1672",
+     ""
+    ]
+   ],
+   "d": [
+    [
+     "bef 22 Nov 1722",
+     "Montmagny, Québec"
+    ]
+   ],
+   "st": "w",
+   "fc": [],
+   "wt": "Blanchet-42"
+  },
+  {
+   "n": "Louise Gagné dite Bellavance",
+   "s": "F",
+   "g": 10,
+   "c": "+64",
+   "l": 3,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "w",
+   "fc": []
+  },
+  {
+   "n": "Noël Blanchet",
+   "s": "M",
+   "g": 11,
+   "c": "+216",
+   "l": 3,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "",
+   "fc": [
+    "Named as Pierre’s father in a Geneanet tree."
+   ]
+  },
+  {
+   "n": "Madeleine Valet",
+   "s": "F",
+   "g": 11,
+   "c": "+216",
+   "l": 3,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "",
+   "fc": []
+  },
+  {
+   "n": "Nicolas Mongeon",
+   "s": "M",
+   "g": 10,
+   "c": "+54",
+   "l": 3,
+   "by": 1678,
+   "dy": null,
+   "b": [
+    [
+     "1678",
+     ""
+    ]
+   ],
+   "d": [],
+   "st": "",
+   "fc": [
+    "From Geni and a Geneanet tree."
+   ]
+  },
+  {
+   "n": "Marie-Marguerite-Geneviève Chevalier",
+   "s": "F",
+   "g": 10,
+   "c": "+54",
+   "l": 3,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "",
+   "fc": []
+  },
+  {
+   "n": "Joseph-Eustache Demers",
+   "s": "M",
+   "g": 9,
+   "c": "+39",
+   "l": 3,
+   "by": 1704,
+   "dy": null,
+   "b": [
+    [
+     "1704",
+     ""
+    ]
+   ],
+   "d": [],
+   "st": "",
+   "fc": [
+    "From a Geneanet tree."
+   ]
+  },
+  {
+   "n": "Marie-Thérèse Boucher",
+   "s": "F",
+   "g": 9,
+   "c": "+39",
+   "l": 3,
+   "by": 1712,
+   "dy": null,
+   "b": [
+    [
+     "1712",
+     ""
+    ]
+   ],
+   "d": [],
+   "st": "",
+   "fc": [
+    "From a Geneanet tree."
+   ]
+  },
+  {
+   "n": "Nicolas-Dominique Lepage",
+   "s": "M",
+   "g": 8,
+   "c": "+81",
+   "l": 2,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "",
+   "fc": [
+    "From Geni."
+   ]
+  },
+  {
+   "n": "Marie-Madeleine Rioux",
+   "s": "F",
+   "g": 8,
+   "c": "+81",
+   "l": 2,
+   "by": 1721,
+   "dy": 1787,
+   "b": [
+    [
+     "1721",
+     ""
+    ]
+   ],
+   "d": [
+    [
+     "1787",
+     ""
+    ]
+   ],
+   "st": "",
+   "fc": [
+    "From Geni."
+   ]
+  },
+  {
+   "n": "Joseph-Augustin Dubé",
+   "s": "M",
+   "g": 9,
+   "c": "+44",
+   "l": 3,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "",
+   "fc": [
+    "Named as Joseph’s father on Geni. One database names a different man."
+   ]
+  },
+  {
+   "n": "Marie-Anne Soucy",
+   "s": "F",
+   "g": 9,
+   "c": "+44",
+   "l": 3,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "",
+   "fc": [
+    "From Geni."
+   ]
+  },
+  {
+   "n": "Alexis Lavoie",
+   "s": "M",
+   "g": 9,
+   "c": "+33",
+   "l": 3,
+   "by": 1695,
+   "dy": null,
+   "b": [
+    [
+     "18 Dec 1695",
+     "Riviere-du-Sud, Québec"
+    ]
+   ],
+   "d": [],
+   "st": "r",
+   "fc": []
+  },
+  {
+   "n": "Marie-Françoise Dutartre",
+   "s": "F",
+   "g": 9,
+   "c": "+33",
+   "l": 3,
+   "by": 1696,
+   "dy": 1724,
+   "b": [
+    [
+     "19 Oct 1696",
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "d": [
+    [
+     "8 Dec 1724",
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "st": "r",
+   "fc": []
+  },
+  {
+   "n": "François Dutartre",
+   "s": "M",
+   "g": 10,
+   "c": "+229",
+   "l": 3,
+   "by": 1670,
+   "dy": null,
+   "b": [
+    [
+     "abt 1670",
+     "Angers, Anjou, France"
+    ]
+   ],
+   "d": [],
+   "st": "r",
+   "fc": []
+  },
+  {
+   "n": "Marguerite Bouchard",
+   "s": "F",
+   "g": 10,
+   "c": "+229",
+   "l": 3,
+   "by": 1674,
+   "dy": 1724,
+   "b": [
+    [
+     "10 Mar 1674",
+     "Beaupré, Québec"
+    ]
+   ],
+   "d": [
+    [
+     "8 Feb 1724",
+     "Rivière-Ouelle, Kamouraska, Québec, Canada"
+    ]
+   ],
+   "st": "r",
+   "fc": []
+  },
+  {
+   "n": "Claude Dutartre",
+   "s": "M",
+   "g": 11,
+   "c": "+230",
+   "l": 3,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "r",
+   "fc": []
+  },
+  {
+   "n": "Marie Giloux",
+   "s": "F",
+   "g": 11,
+   "c": "+230",
+   "l": 3,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "r",
+   "fc": []
+  },
+  {
+   "n": "René Albert",
+   "s": "M",
+   "g": 10,
+   "c": 1434,
+   "l": 2,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "r",
+   "fc": []
+  },
+  {
+   "n": "Marie Clémenceau",
+   "s": "F",
+   "g": 10,
+   "c": 1434,
+   "l": 2,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "r",
+   "fc": []
+  },
+  {
+   "n": "Anne Bourdais",
+   "s": "F",
+   "g": 13,
+   "c": 1013,
+   "l": 3,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "r",
+   "fc": []
+  },
+  {
+   "n": "René Lereau",
+   "s": "M",
+   "g": 14,
+   "c": 1095,
+   "l": 3,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "r",
+   "fc": []
+  },
+  {
+   "n": "Marguerite Guillin",
+   "s": "F",
+   "g": 14,
+   "c": 1095,
+   "l": 3,
+   "by": null,
+   "dy": null,
+   "b": [],
+   "d": [],
+   "st": "r",
+   "fc": []
   }
  ],
  "also": [
@@ -4236,6 +5373,74 @@
   [
    1878,
    "+173"
+  ],
+  [
+   2635,
+   "+182"
+  ],
+  [
+   "+185",
+   2618
+  ],
+  [
+   2635,
+   "+192"
+  ],
+  [
+   1062,
+   "+214"
+  ],
+  [
+   1063,
+   "+214"
+  ],
+  [
+   913,
+   "+57"
+  ],
+  [
+   914,
+   "+57"
+  ],
+  [
+   1743,
+   "+58"
+  ],
+  [
+   1744,
+   "+58"
+  ],
+  [
+   274,
+   "+59"
+  ],
+  [
+   718,
+   "+59"
+  ],
+  [
+   913,
+   "+60"
+  ],
+  [
+   914,
+   "+60"
+  ],
+  [
+   1480,
+   "+61"
+  ],
+  [
+   1481,
+   "+61"
+  ],
+  [
+   1735,
+   "+228"
+  ],
+  [
+   1736,
+   "+228"
   ]
  ],
  "bios": {
@@ -4344,6 +5549,21 @@
   ],
   "69": [
    "An online index has an Étienne Dubé, born in 1780, marrying Anastasie Dubé at Saint-André on 31 August 1812. Your tree’s birth year of 1791 may be wrong."
+  ],
+  "2566": [
+   "The church book (no. 25) calls Peter’s father Hans, born on 1 January 1661. Berent, no. 24, was his brother."
+  ],
+  "2635": [
+   "No. 23 in the church book, a deacon and “a very wealthy man”. It gives him children from 1661 to 1704, so an estimated death in 1689 was wrong. The gap is so long that the book may have joined two men called Hans."
+  ],
+  "2612": [
+   "The church book (no. 58) confirms both of his dates and names his parents. He was made a minister in 1791. He married Trincke Isaac in 1764 and Maricke Becker in 1780."
+  ],
+  "2613": [
+   "The church book (no. 320) confirms her birth date and names her parents."
+  ],
+  "2610": [
+   "The church book (no. 359) confirms his birth and death dates and his marriage in 1758."
   ]
  }
 }
